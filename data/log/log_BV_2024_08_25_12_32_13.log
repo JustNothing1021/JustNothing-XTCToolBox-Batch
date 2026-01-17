@@ -1,0 +1,89 @@
+[记录日期       记录时间     ]  记录者               [PID]  类型： 内容
+[2024/08/25_12:32:13.50]  script_batversion.bat[未知] 信息：切换代码页到936（ANSI）......  
+[2024/08/25_12:32:13.51]  script_batversion.bat[未知] 信息：没什么事，就是占用一下文件而已，本次启动将会记录日志。  
+[2024/08/25_12:32:13.51]  script_batversion.bat[未知] 信息：从被启动附带的前三个参数（true，未知，21788）中分别获取启动预热窗口和adb服务的PID：[未知]，[21788]。  
+[2024/08/25_12:32:13.51]  script_batversion.bat[未知] 信息：将被启动附带的第四个参数（false）设置为详细启动信息变量：[false]。  
+[2024/08/25_12:32:13.51]  script_batversion.bat[未知] 信息：工具箱，启动！  
+[2024/08/25_12:32:13.51]  script_batversion.bat[未知] 调试：变量延迟已经开启。  
+[2024/08/25_12:32:13.51]  script_batversion.bat[未知] 信息：准备预读取文件......  
+[2024/08/25_12:32:13.51]  script_batversion.bat[未知] 调试：变量preloadtips（预读取提示文件）设置为[false]。  
+[2024/08/25_12:32:13.51]  script_batversion.bat[未知] 调试：变量loadedtips（已读取提示文件）设置为[false]。  
+[2024/08/25_12:32:13.52]  script_batversion.bat[未知] 信息：预读取完毕，设置正式启动时间为[12:32:13.51]。  
+[2024/08/25_12:32:13.52]  script_batversion.bat[未知] 信息：同步当前路径至文件extensions\data\current_directory......  
+[2024/08/25_12:32:13.52]  script_batversion.bat[未知] 详细调试： 更新启动动画：阶段-同步路径，进度-0.0，方块数量-0   
+[2024/08/25_12:32:13.52]  script_batversion.bat[未知] 详细调试： 更新动画：阶段-预设变量，进度-0.2，方块数量-0   
+[2024/08/25_12:32:13.52]  script_batversion.bat[未知] 信息：show_loaded_percent_sign存在，将展示加载动画，设置showstartcompletedpercent为[true]。  
+[2024/08/25_12:32:13.53]  script_batversion.bat[未知] 调试：重置变量numberofprop，numberofcontent，completed为[0] 。 
+[2024/08/25_12:32:13.53]  script_batversion.bat[未知] 信息：校验文件......  
+[2024/08/25_12:32:13.53]  script_batversion.bat[未知] 详细调试： 更新动画：阶段-计算读取进度，进度-0.6，方块数量-0   
+[2024/08/25_12:32:13.53]  script_batversion.bat[未知] 信息：从number_of_skills.txt中读取文本并作为变量numberofcontents（tips_in_script.txt中项目数量）的值：[64]。  
+[2024/08/25_12:32:13.53]  script_batversion.bat[未知] 信息：从number_of_props.txt中读取文本并作为变量numberofprops（options.ini中项目数量）的值：[14]。  
+[2024/08/25_12:32:13.54]  script_batversion.bat[未知] 信息：设置propnum（启动将要读取的项目数量）设为numberofcontents[64]和numberofprops[14]之和：[78]。  
+[2024/08/25_12:32:13.54]  script_batversion.bat[未知] 信息：但由于无需预加载提示资源包，只需要把propnum设为numberofprops[14]即可（当前设置为[14]）。  
+[2024/08/25_12:32:13.54]  script_batversion.bat[未知] 信息：将每一个项的占比设为万分之[714]（虽然变量名percentofaoption不是这意思但也无所谓了）。  
+[2024/08/25_12:32:13.54]  script_batversion.bat[未知] 信息：此次为正常启动，把主界面的小提示（a_little_tip）设置为[默认的，因为还没被设置（修改功能7-1-3来解决）]，以免没有读取提示资源包然后显示空的。  
+[2024/08/25_12:32:13.54]  script_batversion.bat[未知] 信息：获取当前窗口的PID（说明白点就是窗口标题是这个的）......  
+[2024/08/25_12:32:13.54]  script_batversion.bat[未知] 详细调试： 更新动画：阶段-获取PID，进度-1.3，方块数量-0   
+[2024/08/25_12:32:14.00]  script_batversion.bat[未知] 警告：PID读取失败，返回值为[0]。  
+[2024/08/25_12:32:14.00]  script_batversion.bat[未知] 信息：开始读取options.ini......  
+[2024/08/25_12:32:14.00]  script_batversion.bat[未知] 详细调试： 将完成的启动进度增加[714]（当前为714）   
+[2024/08/25_12:32:14.03]  script_batversion.bat[未知] 调试：将[ECHO]设置为[ECHO]。  
+[2024/08/25_12:32:14.03]  script_batversion.bat[未知] 详细调试： 将变量numberofprop（读取到的配置数量）自加1（当前为1）。   
+[2024/08/25_12:32:14.03]  script_batversion.bat[未知] 详细调试： 更新动画：阶段-读取options.ini（1/14），进度-7.4，方块数量-1   
+[2024/08/25_12:32:14.03]  script_batversion.bat[未知] 详细调试： 将完成的启动进度增加[714]（当前为1428）   
+[2024/08/25_12:32:14.06]  script_batversion.bat[未知] 调试：将[debugmode]设置为[false]。  
+[2024/08/25_12:32:14.06]  script_batversion.bat[未知] 详细调试： 将变量numberofprop（读取到的配置数量）自加1（当前为2）。   
+[2024/08/25_12:32:14.06]  script_batversion.bat[未知] 详细调试： 更新动画：阶段-读取options.ini（2/14），进度-14.28，方块数量-2   
+[2024/08/25_12:32:14.06]  script_batversion.bat[未知] 详细调试： 将完成的启动进度增加[714]（当前为2142）   
+[2024/08/25_12:32:14.09]  script_batversion.bat[未知] 调试：将[showskillcontent]设置为[false]。  
+[2024/08/25_12:32:14.09]  script_batversion.bat[未知] 详细调试： 将变量numberofprop（读取到的配置数量）自加1（当前为3）。   
+[2024/08/25_12:32:14.09]  script_batversion.bat[未知] 详细调试： 更新动画：阶段-读取options.ini（3/14），进度-21.42，方块数量-4   
+[2024/08/25_12:32:14.09]  script_batversion.bat[未知] 详细调试： 将完成的启动进度增加[714]（当前为2856）   
+[2024/08/25_12:32:14.12]  script_batversion.bat[未知] 调试：将[logging]设置为[true]。  
+[2024/08/25_12:32:14.12]  script_batversion.bat[未知] 详细调试： 将变量numberofprop（读取到的配置数量）自加1（当前为4）。   
+[2024/08/25_12:32:14.12]  script_batversion.bat[未知] 详细调试： 更新动画：阶段-读取options.ini（4/14），进度-28.56，方块数量-5   
+[2024/08/25_12:32:14.12]  script_batversion.bat[未知] 详细调试： 将完成的启动进度增加[714]（当前为3570）   
+[2024/08/25_12:32:14.15]  script_batversion.bat[未知] 调试：将[firststart]设置为[false]。  
+[2024/08/25_12:32:14.15]  script_batversion.bat[未知] 详细调试： 将变量numberofprop（读取到的配置数量）自加1（当前为5）。   
+[2024/08/25_12:32:14.15]  script_batversion.bat[未知] 详细调试： 更新动画：阶段-读取options.ini（5/14），进度-35.70，方块数量-7   
+[2024/08/25_12:32:14.15]  script_batversion.bat[未知] 详细调试： 将完成的启动进度增加[714]（当前为4284）   
+[2024/08/25_12:32:14.18]  script_batversion.bat[未知] 调试：将[lastupdate]设置为[2024/02/19_13:41:34]。  
+[2024/08/25_12:32:14.18]  script_batversion.bat[未知] 详细调试： 将变量numberofprop（读取到的配置数量）自加1（当前为6）。   
+[2024/08/25_12:32:14.18]  script_batversion.bat[未知] 详细调试： 更新动画：阶段-读取options.ini（6/14），进度-42.84，方块数量-8   
+[2024/08/25_12:32:14.18]  script_batversion.bat[未知] 详细调试： 将完成的启动进度增加[714]（当前为4998）   
+[2024/08/25_12:32:14.21]  script_batversion.bat[未知] 调试：将[versionname]设置为[1.1.4]。  
+[2024/08/25_12:32:14.21]  script_batversion.bat[未知] 详细调试： 将变量numberofprop（读取到的配置数量）自加1（当前为7）。   
+[2024/08/25_12:32:14.21]  script_batversion.bat[未知] 详细调试： 更新动画：阶段-读取options.ini（7/14），进度-49.98，方块数量-9   
+[2024/08/25_12:32:14.21]  script_batversion.bat[未知] 详细调试： 将完成的启动进度增加[714]（当前为5712）   
+[2024/08/25_12:32:14.24]  script_batversion.bat[未知] 调试：将[showeditor]设置为[true]。  
+[2024/08/25_12:32:14.24]  script_batversion.bat[未知] 详细调试： 将变量numberofprop（读取到的配置数量）自加1（当前为8）。   
+[2024/08/25_12:32:14.24]  script_batversion.bat[未知] 详细调试： 更新动画：阶段-读取options.ini（8/14），进度-57.12，方块数量-11   
+[2024/08/25_12:32:14.25]  script_batversion.bat[未知] 详细调试： 将完成的启动进度增加[714]（当前为6426）   
+[2024/08/25_12:32:14.27]  script_batversion.bat[未知] 调试：将[showstartcompletedpercent]设置为[true]。  
+[2024/08/25_12:32:14.27]  script_batversion.bat[未知] 详细调试： 将变量numberofprop（读取到的配置数量）自加1（当前为9）。   
+[2024/08/25_12:32:14.27]  script_batversion.bat[未知] 详细调试： 更新动画：阶段-读取options.ini（9/14），进度-64.26，方块数量-12   
+[2024/08/25_12:32:14.28]  script_batversion.bat[未知] 详细调试： 将完成的启动进度增加[714]（当前为7140）   
+[2024/08/25_12:32:14.30]  script_batversion.bat[未知] 调试：将[preloadtips]设置为[false]。  
+[2024/08/25_12:32:14.30]  script_batversion.bat[未知] 详细调试： 将变量numberofprop（读取到的配置数量）自加1（当前为10）。   
+[2024/08/25_12:32:14.30]  script_batversion.bat[未知] 详细调试： 更新动画：阶段-读取options.ini（10/14），进度-71.40，方块数量-14   
+[2024/08/25_12:32:14.31]  script_batversion.bat[未知] 详细调试： 将完成的启动进度增加[714]（当前为7854）   
+[2024/08/25_12:32:14.33]  script_batversion.bat[未知] 调试：将[furtherstartinformation]设置为[false]。  
+[2024/08/25_12:32:14.33]  script_batversion.bat[未知] 详细调试： 将变量numberofprop（读取到的配置数量）自加1（当前为11）。   
+[2024/08/25_12:32:14.33]  script_batversion.bat[未知] 详细调试： 更新动画：阶段-读取options.ini（11/14），进度-78.54，方块数量-15   
+[2024/08/25_12:32:14.34]  script_batversion.bat[未知] 详细调试： 将完成的启动进度增加[714]（当前为8568）   
+[2024/08/25_12:32:14.36]  script_batversion.bat[未知] 调试：将[startwithadmin]设置为[false]。  
+[2024/08/25_12:32:14.36]  script_batversion.bat[未知] 详细调试： 将变量numberofprop（读取到的配置数量）自加1（当前为12）。   
+[2024/08/25_12:32:14.37]  script_batversion.bat[未知] 详细调试： 更新动画：阶段-读取options.ini（12/14），进度-85.68，方块数量-17   
+[2024/08/25_12:32:14.37]  script_batversion.bat[未知] 详细调试： 将完成的启动进度增加[714]（当前为9282）   
+[2024/08/25_12:32:14.39]  script_batversion.bat[未知] 调试：将[noflashlight]设置为[true]。  
+[2024/08/25_12:32:14.39]  script_batversion.bat[未知] 详细调试： 将变量numberofprop（读取到的配置数量）自加1（当前为13）。   
+[2024/08/25_12:32:14.40]  script_batversion.bat[未知] 详细调试： 更新动画：阶段-读取options.ini（13/14），进度-92.82，方块数量-18   
+[2024/08/25_12:32:14.40]  script_batversion.bat[未知] 详细调试： 将完成的启动进度增加[714]（当前为9996）   
+[2024/08/25_12:32:14.42]  script_batversion.bat[未知] 调试：将[defaultcolor]设置为[07]。  
+[2024/08/25_12:32:14.42]  script_batversion.bat[未知] 详细调试： 将变量numberofprop（读取到的配置数量）自加1（当前为14）。   
+[2024/08/25_12:32:14.43]  script_batversion.bat[未知] 详细调试： 更新动画：阶段-读取options.ini（14/14），进度-99.96，方块数量-19   
+[2024/08/25_12:32:14.44]  script_batversion.bat[未知] 信息：logging为true，将会添加logging_sign。  
+[2024/08/25_12:32:14.44]  script_batversion.bat[未知] 信息：showstartcompletedpercent为true，将会添加show_loaded_percent_sign（有了也无所谓）。  
+[2024/08/25_12:32:14.44]  script_batversion.bat[未知] 信息：将变量numberofprop[14]写入number_of_props.txt。  
+[2024/08/25_12:32:14.44]  script_batversion.bat[未知] 详细调试： 计算得options.ini的读取过程占整个读取过程的万分之[10000]。   
+[2024/08/25_12:32:14.44]  script_batversion.bat[未知] 信息：无需加载提示资源包，直接跳转到等待进入......  

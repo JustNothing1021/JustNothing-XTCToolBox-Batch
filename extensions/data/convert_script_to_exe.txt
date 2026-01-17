@@ -1,0 +1,5 @@
+name=转换脚本到exe
+author=真的啥也不是啊
+version=1.0.0
+force_start_mode=3
+description=别看了，我懒得用手输指令所以搞了一个一键转换script_pyversion.py到exe的东西（要有pyinstaller才能用，直接在extensions文件夹里打开就行）

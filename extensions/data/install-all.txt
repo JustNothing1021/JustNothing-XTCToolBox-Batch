@@ -1,0 +1,4 @@
+name=安装全部应用
+author=真的啥也不是啊
+version=1.0.2
+description=在已root的手表中安装当前文件夹的所有apk安装包!

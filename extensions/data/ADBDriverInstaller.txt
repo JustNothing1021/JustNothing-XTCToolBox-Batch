@@ -1,0 +1,5 @@
+name=安装adb驱动
+author=真的啥也不是啊（转载）
+version=1.0.0
+force_start_mode=1
+description=打开之后会弹出一个窗口，把手表打开adb之后连上电脑，点击右下角的Install按钮就能安装ADB驱动了！

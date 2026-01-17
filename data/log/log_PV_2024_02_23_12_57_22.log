@@ -1,0 +1,894 @@
+日志是Python记录的，比Bat好用的多（虽然前几行还是用命令行做的） 
+格式：[时间]                            类型    记录者                      [PID]   信息
+[2024/02/23_12:57:22.847]   信息   script_pyversion.exe[26448]     工具箱，启动！(时间为1708664242.7459219,2024/02/23_12:57:22.745)
+[2024/02/23_12:57:22.875]   信息   script_pyversion.exe[26448]     读取data\defaultsettings_pyversion\started_times.txt作为启动次数......
+[2024/02/23_12:57:22.893]   信息   script_pyversion.exe[26448]     这是第43次启动了，加油，不要爆炸
+[2024/02/23_12:57:22.910]   信息   script_pyversion.exe[26448]     切换代码页到936（ANSI）......
+[2024/02/23_12:57:22.943]   信息   script_pyversion.exe[26448]     代码页切换完成。
+[2024/02/23_12:57:22.986]   信息   script_pyversion.exe[26448]     data\defaultsettings_pyversion\running_on_WIN11存在，设置为在win11上运行......
+[2024/02/23_12:57:23.012]   信息   script_pyversion.exe[26448]     同步当前路径(C:\Users\ljy09\Desktop\啥也不是的工具箱-1.1.3)至文件extensions\data\current_directory(1/2)......
+[2024/02/23_12:57:23.029]   极详   script_pyversion.exe[26448]     loadpercentui:更新动画，百分比：0.0，阶段：同步路径（1/2）
+[2024/02/23_12:57:23.055]   信息   script_pyversion.exe[26448]     同步路径至文件modules\current_directory(2/2)......
+[2024/02/23_12:57:23.071]   极详   script_pyversion.exe[26448]     loadpercentui:更新动画，百分比：0.1，阶段：同步路径（2/2）
+[2024/02/23_12:57:23.096]   信息   script_pyversion.exe[26448]     开始读取options_python.ini......
+[2024/02/23_12:57:23.114]   极详   script_pyversion.exe[26448]     loadpercentui:更新动画，百分比：0.2，阶段：预读文件（1/1）
+[2024/02/23_12:57:23.148]   信息   script_pyversion.exe[26448]     此次启动不需要读取提示文本。
+[2024/02/23_12:57:23.174]   信息   script_pyversion.exe[26448]     此次启动不会检查文件。
+[2024/02/23_12:57:23.200]   详细   script_pyversion.exe[26448]     options_python.ini中的项目数：14（占比100）
+[2024/02/23_12:57:23.217]   信息   script_pyversion.exe[26448]     设置提示文本......
+[2024/02/23_12:57:23.234]   极详   script_pyversion.exe[26448]     loadpercentui:更新动画，百分比：0.4，阶段：读取options_python.ini（0/0）
+[2024/02/23_12:57:23.258]   信息   script_pyversion.exe[26448]     开始读取options_python.ini，时间戳:1708664243.242857
+[2024/02/23_12:57:23.276]   调试   script_pyversion.exe[26448]     readvariablefile:开始读取......
+[2024/02/23_12:57:23.302]   极详   script_pyversion.exe[26448]     readvariablefile:打开文件：options_python.ini......
+[2024/02/23_12:57:23.320]   极详   script_pyversion.exe[26448]     readvariablefile:读取文件......
+[2024/02/23_12:57:23.336]   极详   script_pyversion.exe[26448]     readvariablefile:重置进度......
+[2024/02/23_12:57:23.354]   极详   script_pyversion.exe[26448]     readvariablefile:设置每行的占比：6.666666666666667
+[2024/02/23_12:57:23.371]   极详   script_pyversion.exe[26448]     readvariablefile:更新动画......
+[2024/02/23_12:57:23.389]   极详   script_pyversion.exe[26448]     loadpercentui:更新动画，百分比：6.666666666666667，阶段：读取options_python.ini（1/15）
+[2024/02/23_12:57:23.416]   极详   script_pyversion.exe[26448]     readvariablefile:该行[第1行]格式不正确，跳过
+[2024/02/23_12:57:23.432]   极详   script_pyversion.exe[26448]     readvariablefile:更新动画......
+[2024/02/23_12:57:23.452]   极详   script_pyversion.exe[26448]     loadpercentui:更新动画，百分比：13.333333333333334，阶段：读取options_python.ini（2/15）
+[2024/02/23_12:57:23.475]   调试   script_pyversion.exe[26448]     readvariablefile:设置字典中的项目：debugmode:False
+[2024/02/23_12:57:23.493]   极详   script_pyversion.exe[26448]     readvariablefile:更新动画......
+[2024/02/23_12:57:23.510]   极详   script_pyversion.exe[26448]     loadpercentui:更新动画，百分比：20.0，阶段：读取options_python.ini（3/15）
+[2024/02/23_12:57:23.535]   调试   script_pyversion.exe[26448]     readvariablefile:设置字典中的项目：showskillcontent:True
+[2024/02/23_12:57:23.552]   极详   script_pyversion.exe[26448]     readvariablefile:更新动画......
+[2024/02/23_12:57:23.569]   极详   script_pyversion.exe[26448]     loadpercentui:更新动画，百分比：26.666666666666668，阶段：读取options_python.ini（4/15）
+[2024/02/23_12:57:23.597]   调试   script_pyversion.exe[26448]     readvariablefile:设置字典中的项目：logging:True
+[2024/02/23_12:57:23.615]   极详   script_pyversion.exe[26448]     readvariablefile:更新动画......
+[2024/02/23_12:57:23.632]   极详   script_pyversion.exe[26448]     loadpercentui:更新动画，百分比：33.333333333333336，阶段：读取options_python.ini（5/15）
+[2024/02/23_12:57:23.660]   调试   script_pyversion.exe[26448]     readvariablefile:设置字典中的项目：firststart:False
+[2024/02/23_12:57:23.678]   极详   script_pyversion.exe[26448]     readvariablefile:更新动画......
+[2024/02/23_12:57:23.696]   极详   script_pyversion.exe[26448]     loadpercentui:更新动画，百分比：40.0，阶段：读取options_python.ini（6/15）
+[2024/02/23_12:57:23.723]   调试   script_pyversion.exe[26448]     readvariablefile:设置字典中的项目：lastupdate:2024/02/05_16:46:02
+[2024/02/23_12:57:23.741]   极详   script_pyversion.exe[26448]     readvariablefile:更新动画......
+[2024/02/23_12:57:23.764]   极详   script_pyversion.exe[26448]     loadpercentui:更新动画，百分比：46.666666666666664，阶段：读取options_python.ini（7/15）
+[2024/02/23_12:57:23.790]   调试   script_pyversion.exe[26448]     readvariablefile:设置字典中的项目：versionname:1.1.4
+[2024/02/23_12:57:23.807]   极详   script_pyversion.exe[26448]     readvariablefile:更新动画......
+[2024/02/23_12:57:23.825]   极详   script_pyversion.exe[26448]     loadpercentui:更新动画，百分比：53.33333333333333，阶段：读取options_python.ini（8/15）
+[2024/02/23_12:57:23.851]   调试   script_pyversion.exe[26448]     readvariablefile:设置字典中的项目：showstartcompletedpercent:True
+[2024/02/23_12:57:23.868]   极详   script_pyversion.exe[26448]     readvariablefile:更新动画......
+[2024/02/23_12:57:23.885]   极详   script_pyversion.exe[26448]     loadpercentui:更新动画，百分比：59.99999999999999，阶段：读取options_python.ini（9/15）
+[2024/02/23_12:57:23.913]   调试   script_pyversion.exe[26448]     readvariablefile:设置字典中的项目：showeditor:True
+[2024/02/23_12:57:23.930]   极详   script_pyversion.exe[26448]     readvariablefile:更新动画......
+[2024/02/23_12:57:23.948]   极详   script_pyversion.exe[26448]     loadpercentui:更新动画，百分比：66.66666666666666，阶段：读取options_python.ini（10/15）
+[2024/02/23_12:57:23.973]   调试   script_pyversion.exe[26448]     readvariablefile:设置字典中的项目：preloadtips:False
+[2024/02/23_12:57:23.989]   极详   script_pyversion.exe[26448]     readvariablefile:更新动画......
+[2024/02/23_12:57:24.008]   极详   script_pyversion.exe[26448]     loadpercentui:更新动画，百分比：73.33333333333333，阶段：读取options_python.ini（11/15）
+[2024/02/23_12:57:24.034]   调试   script_pyversion.exe[26448]     readvariablefile:设置字典中的项目：furtherstartinformation:True
+[2024/02/23_12:57:24.051]   极详   script_pyversion.exe[26448]     readvariablefile:更新动画......
+[2024/02/23_12:57:24.069]   极详   script_pyversion.exe[26448]     loadpercentui:更新动画，百分比：80.0，阶段：读取options_python.ini（12/15）
+[2024/02/23_12:57:24.094]   调试   script_pyversion.exe[26448]     readvariablefile:设置字典中的项目：startwithadmin:False
+[2024/02/23_12:57:24.112]   极详   script_pyversion.exe[26448]     readvariablefile:更新动画......
+[2024/02/23_12:57:24.129]   极详   script_pyversion.exe[26448]     loadpercentui:更新动画，百分比：86.66666666666667，阶段：读取options_python.ini（13/15）
+[2024/02/23_12:57:24.155]   调试   script_pyversion.exe[26448]     readvariablefile:设置字典中的项目：checkfiles:False
+[2024/02/23_12:57:24.172]   极详   script_pyversion.exe[26448]     readvariablefile:更新动画......
+[2024/02/23_12:57:24.190]   极详   script_pyversion.exe[26448]     loadpercentui:更新动画，百分比：93.33333333333334，阶段：读取options_python.ini（14/15）
+[2024/02/23_12:57:24.215]   调试   script_pyversion.exe[26448]     readvariablefile:设置字典中的项目：noflashlight:False
+[2024/02/23_12:57:24.232]   极详   script_pyversion.exe[26448]     readvariablefile:更新动画......
+[2024/02/23_12:57:24.251]   极详   script_pyversion.exe[26448]     loadpercentui:更新动画，百分比：100.00000000000001，阶段：读取options_python.ini（15/15）
+[2024/02/23_12:57:24.279]   调试   script_pyversion.exe[26448]     readvariablefile:设置字典中的项目：defaultcolor:07
+[2024/02/23_12:57:24.298]   极详   script_pyversion.exe[26448]     readvariablefile:关闭文件......
+[2024/02/23_12:57:24.315]   调试   script_pyversion.exe[26448]     readvariablefile:顺利完成！
+[2024/02/23_12:57:24.332]   极详   script_pyversion.exe[26448]     loadpercentui:更新动画，百分比：100，阶段：解析数据（1/1）
+[2024/02/23_12:57:24.362]   信息   script_pyversion.exe[26448]     读取options_python.ini完毕，1.1020517349243164秒内读取了14条（12.703577841526153条/秒）
+[2024/02/23_12:57:24.399]   极详   script_pyversion.exe[26448]     loadpercentui:更新动画，百分比：100，阶段：更新启动进度（1/1）
+[2024/02/23_12:57:24.425]   信息   script_pyversion.exe[26448]     更新配置，此次启动不需要读取提示文本......
+[2024/02/23_12:57:24.444]   信息   script_pyversion.exe[26448]     更新配置，此次启动不会检查文件......
+[2024/02/23_12:57:24.469]   详细   script_pyversion.exe[26448]     options_python.ini中的项目数：14（占比100）
+[2024/02/23_12:57:24.494]   信息   script_pyversion.exe[26448]     logging为True，添加logging_sign(有了也没事)
+[2024/02/23_12:57:24.522]   信息   script_pyversion.exe[26448]     first_start_sign不存在，options_python.ini中firststart也为False，所以此次不为第一次启动。
+[2024/02/23_12:57:24.540]   信息   script_pyversion.exe[26448]     preloadtips=False，将会移除pre-load_tip_text_sign
+[2024/02/23_12:57:24.566]   极详   script_pyversion.exe[26448]     loadpercentui:更新动画，百分比：100，阶段：启动ADB服务（1/1）
+[2024/02/23_12:57:24.741]   调试   adb.exe[4628]                   runcommand:开始运行，类型为adb命令/一般命令拓展（未选择设备）。
+[2024/02/23_12:57:24.760]   调试   adb.exe[4628]                   runcommand:运行命令:[adb start-server]
+[2024/02/23_12:57:24.807]   输出   adb.exe[4628]                   	(无输出)
+[2024/02/23_12:57:24.824]   输出   adb.exe[4628]                   runcommand:-----------------------------------------
+[2024/02/23_12:57:24.842]   极详   script_pyversion.exe[26448]     loadpercentui:更新动画，百分比：100，阶段：启动完毕（1/1）
+[2024/02/23_12:57:24.869]   信息   script_pyversion.exe[26448]     启动完成！
+[2024/02/23_12:57:24.889]   信息   script_pyversion.exe[26448]     读取options_python.ini的速度：12.7036条/秒
+[2024/02/23_12:57:24.906]   信息   script_pyversion.exe[26448]     这速度算快的了
+[2024/02/23_12:57:24.932]   信息   script_pyversion.exe[26448]     在3秒后进入主菜单......
+[2024/02/23_12:57:27.995]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:57:27.974，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:57:28.016]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:57:28.048]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:57:30.598]   信息   script_pyversion.exe[26448]     用户输入了[1]
+[2024/02/23_12:57:30.621]   信息   script_pyversion.exe[26448]     转向基础知识板块......
+[2024/02/23_12:57:30.643]   信息   script_pyversion.exe[26448]     进入了基础知识板块（1）。
+[2024/02/23_12:57:32.029]   信息   script_pyversion.exe[26448]     进入了基础知识板块（1）中的关于连接设备（1）。
+[2024/02/23_12:57:32.051]   信息   script_pyversion.exe[26448]     展示第1页文本......
+[2024/02/23_12:57:32.362]   信息   script_pyversion.exe[26448]     展示第2页文本......
+[2024/02/23_12:57:32.502]   信息   script_pyversion.exe[26448]     进入了基础知识板块（1）。
+[2024/02/23_12:57:33.103]   信息   script_pyversion.exe[26448]     进入了基础知识板块（1）。
+[2024/02/23_12:57:34.031]   信息   script_pyversion.exe[26448]     进入了基础知识板块（1）中的关于root（3）。
+[2024/02/23_12:57:34.054]   信息   script_pyversion.exe[26448]     询问用户是否查看关于救砖的介绍......
+[2024/02/23_12:57:34.076]   极详   script_pyversion.exe[26448]     choose:请求用户输入......
+[2024/02/23_12:57:35.340]   极详   script_pyversion.exe[26448]     choose:用户输入了[yes]
+[2024/02/23_12:57:35.363]   极详   script_pyversion.exe[26448]     choose:寻找到了符合要求的项目,将会返回1
+[2024/02/23_12:57:35.390]   信息   script_pyversion.exe[26448]     加载关于救砖的介绍......
+[2024/02/23_12:57:35.958]   信息   script_pyversion.exe[26448]     询问用户是否继续（总之我家里已经有4块砖头，高兴）
+[2024/02/23_12:57:35.977]   极详   script_pyversion.exe[26448]     choose:请求用户输入......
+[2024/02/23_12:57:37.322]   极详   script_pyversion.exe[26448]     choose:用户输入了[yes]
+[2024/02/23_12:57:37.345]   极详   script_pyversion.exe[26448]     choose:寻找到了符合要求的项目,将会返回1
+[2024/02/23_12:57:37.369]   信息   script_pyversion.exe[26448]     他选择了继续？将会展示关于root的文本
+[2024/02/23_12:57:37.389]   信息   script_pyversion.exe[26448]     展示第1页文本
+[2024/02/23_12:57:38.652]   信息   script_pyversion.exe[26448]     展示第2页文本......
+[2024/02/23_12:57:40.020]   信息   script_pyversion.exe[26448]     展示第3页文本......
+[2024/02/23_12:57:41.183]   信息   script_pyversion.exe[26448]     展示第4页文本......
+[2024/02/23_12:57:41.203]   信息   script_pyversion.exe[26448]     完成，将会在暂停后返回菜单。
+[2024/02/23_12:57:42.159]   信息   script_pyversion.exe[26448]     进入了基础知识板块（1）。
+[2024/02/23_12:57:42.926]   信息   script_pyversion.exe[26448]     返回上一级......
+[2024/02/23_12:57:42.946]   信息   script_pyversion.exe[26448]     将输入错误的次数重置为0
+[2024/02/23_12:57:43.008]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:57:42.987，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:57:43.027]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:57:43.059]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:57:44.442]   信息   script_pyversion.exe[26448]     用户输入了[2]
+[2024/02/23_12:57:44.465]   信息   script_pyversion.exe[26448]     转向连接设备......
+[2024/02/23_12:57:44.485]   信息   script_pyversion.exe[26448]     进入了连接与检测设备板块（2）。
+[2024/02/23_12:57:45.451]   信息   script_pyversion.exe[26448]     进入了连接与检测设备板块（2）中的进行有线连接（1）。
+[2024/02/23_12:57:45.472]   信息   script_pyversion.exe[26448]     按任意键后开始连接......
+[2024/02/23_12:57:46.333]   信息   script_pyversion.exe[26448]     开始重启adb服务。
+[2024/02/23_12:57:46.355]   信息   script_pyversion.exe[26448]     关闭adb服务......
+[2024/02/23_12:57:46.523]   调试   adb.exe[4628]                   runcommand:开始运行，类型为adb命令/一般命令拓展（未选择设备）。
+[2024/02/23_12:57:46.546]   调试   adb.exe[4628]                   runcommand:运行命令:[adb kill-server]
+[2024/02/23_12:57:46.634]   输出   adb.exe[4628]                   	(无输出)
+[2024/02/23_12:57:46.657]   输出   adb.exe[4628]                   runcommand:-----------------------------------------
+[2024/02/23_12:57:46.679]   信息   script_pyversion.exe[26448]     开启adb服务......
+[2024/02/23_12:57:47.059]   调试   adb.exe[未知]                     runcommand:开始运行，类型为adb命令/一般命令拓展（未选择设备）。
+[2024/02/23_12:57:47.083]   调试   adb.exe[未知]                     runcommand:运行命令:[adb start-server]
+[2024/02/23_12:57:49.280]   输出   adb.exe[未知]                     	* daemon not running; starting now at tcp:5037
+[2024/02/23_12:57:49.313]   输出   adb.exe[未知]                     	* daemon started successfully
+[2024/02/23_12:57:49.340]   输出   adb.exe[未知]                     runcommand:-----------------------------------------
+[2024/02/23_12:57:49.364]   信息   script_pyversion.exe[26448]     断开所有连接......
+[2024/02/23_12:57:49.546]   调试   adb.exe[21592]                  runcommand:开始运行，类型为adb命令/一般命令拓展（未选择设备）。
+[2024/02/23_12:57:49.574]   调试   adb.exe[21592]                  runcommand:运行命令:[adb disconnect]
+[2024/02/23_12:57:49.631]   输出   adb.exe[21592]                  	disconnected everything
+[2024/02/23_12:57:49.654]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:57:49.680]   信息   script_pyversion.exe[26448]     检测当前连接......
+[2024/02/23_12:57:49.874]   调试   adb.exe[21592]                  runcommand:开始运行，类型为adb命令/一般命令拓展（未选择设备）。
+[2024/02/23_12:57:49.897]   调试   adb.exe[21592]                  runcommand:运行命令:[adb devices -l]
+[2024/02/23_12:57:49.955]   输出   adb.exe[21592]                  	List of devices attached
+[2024/02/23_12:57:49.976]   输出   adb.exe[21592]                  	2ec699e                device product:msm8937_32go_i32 model:Z12 device:msm8937_32go_i32 transport_id:1
+[2024/02/23_12:57:49.997]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:57:50.017]   信息   script_pyversion.exe[26448]     当前的设备列表：
+[2024/02/23_12:57:50.038]   信息   script_pyversion.exe[26448]     [1] 2ec699e                device product:msm8937_32go_i32 model:Z12 device:msm8937_32go_i32 transport_id:1
+[2024/02/23_12:57:50.056]   信息   script_pyversion.exe[26448]     全部完成，暂停。
+[2024/02/23_12:57:51.328]   信息   script_pyversion.exe[26448]     返回上一级......
+[2024/02/23_12:57:51.350]   信息   script_pyversion.exe[26448]     进入了连接与检测设备板块（2）。
+[2024/02/23_12:57:52.608]   信息   script_pyversion.exe[26448]     进入了连接与检测设备板块（2）中的选择设备（3）。
+[2024/02/23_12:57:52.632]   信息   script_pyversion.exe[26448]     检测当前连接......
+[2024/02/23_12:57:52.788]   调试   adb.exe[21592]                  runcommand:开始运行，类型为adb命令/一般命令拓展（未选择设备）。
+[2024/02/23_12:57:52.805]   调试   adb.exe[21592]                  runcommand:运行命令:[adb devices]
+[2024/02/23_12:57:52.870]   输出   adb.exe[21592]                  	List of devices attached
+[2024/02/23_12:57:52.888]   输出   adb.exe[21592]                  	2ec699e	device
+[2024/02/23_12:57:52.905]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:57:52.926]   信息   script_pyversion.exe[26448]     只有一个ADB设备，不需要操作
+[2024/02/23_12:57:52.950]   信息   script_pyversion.exe[26448]     当前的ADB设备：2ec699e	device
+[2024/02/23_12:57:53.551]   信息   script_pyversion.exe[26448]     进入了连接与检测设备板块（2）。
+[2024/02/23_12:57:55.375]   信息   script_pyversion.exe[26448]     进入了连接与检测设备板块（2）中的有线转无线连接（5）。
+[2024/02/23_12:57:55.400]   信息   script_pyversion.exe[26448]     读取设备ip......
+[2024/02/23_12:57:55.424]   调试   script_pyversion.exe[26448]     waitfordevice:等待设备连接......
+[2024/02/23_12:57:55.473]   调试   script_pyversion.exe[26448]     waitfordevice:已找到设备，开始执行......
+[2024/02/23_12:57:55.617]   调试   adb.exe[21592]                  runcommand:开始运行，类型为adb shell命令（未选择设备）。
+[2024/02/23_12:57:55.641]   调试   adb.exe[21592]                  runcommand:运行的shell命令:[ ifconfig wlan0]，写入[cache\running_shell_command.txt]
+[2024/02/23_12:57:55.661]   调试   adb.exe[21592]                  runcommand:运行命令:[adb shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/23_12:57:55.760]   输出   adb.exe[21592]                  runcommand:输出:
+[2024/02/23_12:57:55.785]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:57:55.820]   输出   adb.exe[21592]                  	wlan0     Link encap:Ethernet  HWaddr 74:d8:73:9c:16:0d  Driver wcnss_wlan
+[2024/02/23_12:57:55.841]   输出   adb.exe[21592]                  	          inet addr:192.168.1.9  Bcast:192.168.1.255  Mask:255.255.255.0 
+[2024/02/23_12:57:55.862]   输出   adb.exe[21592]                  	          inet6 addr: 2409:8a50:4cc:8050:57ea:f5ec:5900:53a4/64 Scope: Global
+[2024/02/23_12:57:55.883]   输出   adb.exe[21592]                  	          inet6 addr: fe80::1da8:f875:8e42:4548/64 Scope: Link
+[2024/02/23_12:57:55.903]   输出   adb.exe[21592]                  	          inet6 addr: 2409:8a50:4cc:8050:e099:f7b1:8784:d669/64 Scope: Global
+[2024/02/23_12:57:55.925]   输出   adb.exe[21592]                  	          UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
+[2024/02/23_12:57:55.946]   输出   adb.exe[21592]                  	          RX packets:21234 errors:0 dropped:0 overruns:0 frame:0 
+[2024/02/23_12:57:55.966]   输出   adb.exe[21592]                  	          TX packets:15243 errors:0 dropped:0 overruns:0 carrier:0 
+[2024/02/23_12:57:55.984]   输出   adb.exe[21592]                  	          collisions:0 txqueuelen:1000 
+[2024/02/23_12:57:56.002]   输出   adb.exe[21592]                  	          RX bytes:1863250 TX bytes:16488922 
+[2024/02/23_12:57:56.020]   输出   adb.exe[21592]                  	
+[2024/02/23_12:57:56.039]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:57:56.061]   信息   script_pyversion.exe[26448]     ip读取成功，为[192.168.1.9]。
+[2024/02/23_12:57:56.081]   信息   script_pyversion.exe[26448]     重启adb到端口5555......
+[2024/02/23_12:57:56.245]   调试   adb.exe[21592]                  runcommand:开始运行，类型为adb命令/一般命令拓展（未选择设备）。
+[2024/02/23_12:57:56.267]   调试   adb.exe[21592]                  runcommand:运行命令:[adb tcpip 5555]
+[2024/02/23_12:57:56.352]   输出   adb.exe[21592]                  	restarting in TCP mode port: 5555
+[2024/02/23_12:57:56.387]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:57:56.428]   信息   script_pyversion.exe[26448]     连接到192.168.1.9:5555......
+[2024/02/23_12:57:56.632]   调试   adb.exe[21592]                  runcommand:开始运行，类型为adb命令/一般命令拓展（未选择设备）。
+[2024/02/23_12:57:56.653]   调试   adb.exe[21592]                  runcommand:运行命令:[adb connect 192.168.1.9:5555]
+[2024/02/23_12:57:56.893]   输出   adb.exe[21592]                  	connected to 192.168.1.9:5555
+[2024/02/23_12:57:56.916]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:57:56.947]   信息   script_pyversion.exe[26448]     连接成功！
+[2024/02/23_12:57:56.990]   信息   script_pyversion.exe[26448]     将在按任意键后返回菜单......
+[2024/02/23_12:57:58.215]   信息   script_pyversion.exe[26448]     进入了连接与检测设备板块（2）。
+[2024/02/23_12:57:59.607]   信息   script_pyversion.exe[26448]     进入了连接与检测设备板块（2）中的选择设备（3）。
+[2024/02/23_12:57:59.632]   信息   script_pyversion.exe[26448]     检测当前连接......
+[2024/02/23_12:57:59.798]   调试   adb.exe[21592]                  runcommand:开始运行，类型为adb命令/一般命令拓展（未选择设备）。
+[2024/02/23_12:57:59.831]   调试   adb.exe[21592]                  runcommand:运行命令:[adb devices]
+[2024/02/23_12:57:59.884]   输出   adb.exe[21592]                  	List of devices attached
+[2024/02/23_12:57:59.904]   输出   adb.exe[21592]                  	2ec699e	device
+[2024/02/23_12:57:59.926]   输出   adb.exe[21592]                  	192.168.1.9:5555	device
+[2024/02/23_12:57:59.946]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:57:59.966]   信息   script_pyversion.exe[26448]     设备多于一个，将会进入选择界面。
+[2024/02/23_12:57:59.986]   信息   script_pyversion.exe[26448]     当前连接的设备列表：
+[2024/02/23_12:58:00.008]   信息   script_pyversion.exe[26448]     1.2ec699e	device
+[2024/02/23_12:58:00.033]   信息   script_pyversion.exe[26448]     2.192.168.1.9:5555	device
+[2024/02/23_12:58:00.055]   信息   script_pyversion.exe[26448]     请求用户选择设备代号......
+[2024/02/23_12:58:02.423]   信息   script_pyversion.exe[26448]     选择的设备：192.168.1.9:5555
+[2024/02/23_12:58:03.243]   信息   script_pyversion.exe[26448]     进入了连接与检测设备板块（2）。
+[2024/02/23_12:58:04.851]   信息   script_pyversion.exe[26448]     进入了连接与检测设备板块（2）中的进行无线连接（2）。
+[2024/02/23_12:58:04.870]   信息   script_pyversion.exe[26448]     设备聚焦已取消。
+[2024/02/23_12:58:04.889]   信息   script_pyversion.exe[26448]     读取上一次使用的adb的ip......
+[2024/02/23_12:58:04.928]   信息   script_pyversion.exe[26448]     读取的内容：[192.168.1.9:5555]
+[2024/02/23_12:58:06.156]   信息   script_pyversion.exe[26448]     用户输入了[]。
+[2024/02/23_12:58:06.179]   信息   script_pyversion.exe[26448]     用户没有输入，将会将本次ip设为上一次的ip......
+[2024/02/23_12:58:06.201]   信息   script_pyversion.exe[26448]     开始连接到192.168.1.9:5555......
+[2024/02/23_12:58:06.375]   调试   adb.exe[21592]                  runcommand:开始运行，类型为adb命令/一般命令拓展（未选择设备）。
+[2024/02/23_12:58:06.401]   调试   adb.exe[21592]                  runcommand:运行命令:[adb connect 192.168.1.9:5555]
+[2024/02/23_12:58:06.492]   输出   adb.exe[21592]                  	already connected to 192.168.1.9:5555
+[2024/02/23_12:58:06.513]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:58:06.537]   信息   script_pyversion.exe[26448]     应该是已经连接好了
+[2024/02/23_12:58:07.723]   信息   script_pyversion.exe[26448]     进入了连接与检测设备板块（2）。
+[2024/02/23_12:58:11.955]   信息   script_pyversion.exe[26448]     进入了连接与检测设备板块（2）中的断开所有连接（6）。
+[2024/02/23_12:58:11.974]   信息   script_pyversion.exe[26448]     断开所有连接......
+[2024/02/23_12:58:12.133]   调试   adb.exe[21592]                  runcommand:开始运行，类型为adb命令/一般命令拓展（未选择设备）。
+[2024/02/23_12:58:12.154]   调试   adb.exe[21592]                  runcommand:运行命令:[adb disconnect]
+[2024/02/23_12:58:12.207]   输出   adb.exe[21592]                  	disconnected everything
+[2024/02/23_12:58:12.228]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:58:12.253]   信息   script_pyversion.exe[26448]     将在按任意键后返回菜单......
+[2024/02/23_12:58:12.886]   信息   script_pyversion.exe[26448]     进入了连接与检测设备板块（2）。
+[2024/02/23_12:58:14.355]   信息   script_pyversion.exe[26448]     进入了连接与检测设备板块（2）中的检测当前连接（7）。
+[2024/02/23_12:58:14.378]   信息   script_pyversion.exe[26448]     在2秒后检测ADB设备......
+[2024/02/23_12:58:16.446]   信息   script_pyversion.exe[26448]     检测到设备2ec699e，状态：已连接
+[2024/02/23_12:58:16.466]   信息   script_pyversion.exe[26448]     连接正常！
+[2024/02/23_12:58:18.341]   信息   script_pyversion.exe[26448]     检测高通设备连接......
+[2024/02/23_12:58:18.693]   调试   lsusb.exe[未知]                   runcommand:开始运行，类型为adb命令/一般命令拓展（未选择设备）。
+[2024/02/23_12:58:18.715]   调试   lsusb.exe[未知]                   runcommand:运行命令:[lsusb]
+[2024/02/23_12:58:18.777]   输出   lsusb.exe[未知]                   	Qualcomm HS-USB MDM Diagnostics 90B8 (COM3)
+[2024/02/23_12:58:18.801]   输出   lsusb.exe[未知]                   runcommand:-----------------------------------------
+[2024/02/23_12:58:18.824]   信息   script_pyversion.exe[26448]     检测到的设备：Qualcomm HS-USB MDM Diagnostics 90B8 (COM3)
+[2024/02/23_12:58:18.846]   信息   script_pyversion.exe[26448]     检测到在90B8的设备
+[2024/02/23_12:58:18.869]   信息   script_pyversion.exe[26448]     将在按任意键后返回菜单......
+[2024/02/23_12:58:19.513]   信息   script_pyversion.exe[26448]     进入了连接与检测设备板块（2）。
+[2024/02/23_12:58:20.621]   信息   script_pyversion.exe[26448]     进入了连接与检测设备板块（2）中的查看设备信息（8）。
+[2024/02/23_12:58:20.644]   信息   script_pyversion.exe[26448]     获取设备基本信息......
+[2024/02/23_12:58:20.667]   调试   script_pyversion.exe[26448]     waitfordevice:等待设备连接......
+[2024/02/23_12:58:20.718]   调试   script_pyversion.exe[26448]     waitfordevice:已找到设备，开始执行......
+[2024/02/23_12:58:20.905]   调试   adb.exe[21592]                  runcommand:开始运行，类型为adb shell命令（未选择设备）。
+[2024/02/23_12:58:20.929]   调试   adb.exe[21592]                  runcommand:运行的shell命令:[ getprop ro.product.model]，写入[cache\running_shell_command.txt]
+[2024/02/23_12:58:20.965]   调试   adb.exe[21592]                  runcommand:运行命令:[adb shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/23_12:58:21.093]   输出   adb.exe[21592]                  runcommand:输出:
+[2024/02/23_12:58:21.130]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:58:21.173]   输出   adb.exe[21592]                  	Z12
+[2024/02/23_12:58:21.199]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:58:21.373]   调试   adb.exe[21592]                  runcommand:开始运行，类型为adb shell命令（未选择设备）。
+[2024/02/23_12:58:21.395]   调试   adb.exe[21592]                  runcommand:运行的shell命令:[ getprop ro.product.brand]，写入[cache\running_shell_command.txt]
+[2024/02/23_12:58:21.416]   调试   adb.exe[21592]                  runcommand:运行命令:[adb shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/23_12:58:21.524]   输出   adb.exe[21592]                  runcommand:输出:
+[2024/02/23_12:58:21.550]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:58:21.582]   输出   adb.exe[21592]                  	XTC
+[2024/02/23_12:58:21.603]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:58:21.790]   调试   adb.exe[21592]                  runcommand:开始运行，类型为adb shell命令（未选择设备）。
+[2024/02/23_12:58:21.808]   调试   adb.exe[21592]                  runcommand:运行的shell命令:[ getprop ro.product.current.softversion]，写入[cache\running_shell_command.txt]
+[2024/02/23_12:58:21.832]   调试   adb.exe[21592]                  runcommand:运行命令:[adb shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/23_12:58:21.931]   输出   adb.exe[21592]                  runcommand:输出:
+[2024/02/23_12:58:21.953]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:58:21.986]   输出   adb.exe[21592]                  	11.45.14
+[2024/02/23_12:58:22.006]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:58:22.142]   调试   adb.exe[21592]                  runcommand:开始运行，类型为adb shell命令（未选择设备）。
+[2024/02/23_12:58:22.172]   调试   adb.exe[21592]                  runcommand:运行的shell命令:[ getprop ro.build.version.release]，写入[cache\running_shell_command.txt]
+[2024/02/23_12:58:22.196]   调试   adb.exe[21592]                  runcommand:运行命令:[adb shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/23_12:58:22.307]   输出   adb.exe[21592]                  runcommand:输出:
+[2024/02/23_12:58:22.328]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:58:22.371]   输出   adb.exe[21592]                  	8.1.0
+[2024/02/23_12:58:22.391]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:58:22.548]   调试   adb.exe[21592]                  runcommand:开始运行，类型为adb shell命令（未选择设备）。
+[2024/02/23_12:58:22.570]   调试   adb.exe[21592]                  runcommand:运行的shell命令:[ getprop ro.build.version.sdk]，写入[cache\running_shell_command.txt]
+[2024/02/23_12:58:22.587]   调试   adb.exe[21592]                  runcommand:运行命令:[adb shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/23_12:58:22.687]   输出   adb.exe[21592]                  runcommand:输出:
+[2024/02/23_12:58:22.710]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:58:22.745]   输出   adb.exe[21592]                  	27
+[2024/02/23_12:58:22.767]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:58:22.800]   信息   script_pyversion.exe[26448]     当前获取的设备基本信息：设备型号：[Z12],设备厂商：[XTC],系统版本：[11.45.14],安卓版本：[8.1.0],安卓SDK：[27]
+[2024/02/23_12:58:22.823]   信息   script_pyversion.exe[26448]     版本号不错，和我的一样（bushi
+[2024/02/23_12:58:23.321]   信息   script_pyversion.exe[26448]     获取CPU信息......
+[2024/02/23_12:58:23.487]   调试   adb.exe[21592]                  runcommand:开始运行，类型为adb shell命令（未选择设备）。
+[2024/02/23_12:58:23.512]   调试   adb.exe[21592]                  runcommand:运行的shell命令:[ cat /proc/cpuinfo]，写入[cache\running_shell_command.txt]
+[2024/02/23_12:58:23.533]   调试   adb.exe[21592]                  runcommand:运行命令:[adb shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/23_12:58:23.631]   输出   adb.exe[21592]                  runcommand:输出:
+[2024/02/23_12:58:23.654]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:58:23.690]   输出   adb.exe[21592]                  	processor	: 0
+[2024/02/23_12:58:23.720]   输出   adb.exe[21592]                  	model name	: ARMv7 Processor rev 4 (v7l)
+[2024/02/23_12:58:23.743]   输出   adb.exe[21592]                  	BogoMIPS	: 38.40
+[2024/02/23_12:58:23.767]   输出   adb.exe[21592]                  	Features	: half thumb fastmult vfp edsp neon vfpv3 tls vfpv4 idiva idivt vfpd32 lpae evtstrm aes pmull sha1 sha2 crc32 
+[2024/02/23_12:58:23.787]   输出   adb.exe[21592]                  	CPU implementer	: 0x41
+[2024/02/23_12:58:23.808]   输出   adb.exe[21592]                  	CPU architecture: 7
+[2024/02/23_12:58:23.829]   输出   adb.exe[21592]                  	CPU variant	: 0x0
+[2024/02/23_12:58:23.852]   输出   adb.exe[21592]                  	CPU part	: 0xd03
+[2024/02/23_12:58:23.870]   输出   adb.exe[21592]                  	CPU revision	: 4
+[2024/02/23_12:58:23.889]   输出   adb.exe[21592]                  	
+[2024/02/23_12:58:23.909]   输出   adb.exe[21592]                  	processor	: 1
+[2024/02/23_12:58:23.926]   输出   adb.exe[21592]                  	model name	: ARMv7 Processor rev 4 (v7l)
+[2024/02/23_12:58:23.945]   输出   adb.exe[21592]                  	BogoMIPS	: 38.40
+[2024/02/23_12:58:23.964]   输出   adb.exe[21592]                  	Features	: half thumb fastmult vfp edsp neon vfpv3 tls vfpv4 idiva idivt vfpd32 lpae evtstrm aes pmull sha1 sha2 crc32 
+[2024/02/23_12:58:23.982]   输出   adb.exe[21592]                  	CPU implementer	: 0x41
+[2024/02/23_12:58:24.000]   输出   adb.exe[21592]                  	CPU architecture: 7
+[2024/02/23_12:58:24.020]   输出   adb.exe[21592]                  	CPU variant	: 0x0
+[2024/02/23_12:58:24.041]   输出   adb.exe[21592]                  	CPU part	: 0xd03
+[2024/02/23_12:58:24.058]   输出   adb.exe[21592]                  	CPU revision	: 4
+[2024/02/23_12:58:24.076]   输出   adb.exe[21592]                  	
+[2024/02/23_12:58:24.096]   输出   adb.exe[21592]                  	processor	: 2
+[2024/02/23_12:58:24.115]   输出   adb.exe[21592]                  	model name	: ARMv7 Processor rev 4 (v7l)
+[2024/02/23_12:58:24.133]   输出   adb.exe[21592]                  	BogoMIPS	: 38.40
+[2024/02/23_12:58:24.152]   输出   adb.exe[21592]                  	Features	: half thumb fastmult vfp edsp neon vfpv3 tls vfpv4 idiva idivt vfpd32 lpae evtstrm aes pmull sha1 sha2 crc32 
+[2024/02/23_12:58:24.171]   输出   adb.exe[21592]                  	CPU implementer	: 0x41
+[2024/02/23_12:58:24.189]   输出   adb.exe[21592]                  	CPU architecture: 7
+[2024/02/23_12:58:24.208]   输出   adb.exe[21592]                  	CPU variant	: 0x0
+[2024/02/23_12:58:24.229]   输出   adb.exe[21592]                  	CPU part	: 0xd03
+[2024/02/23_12:58:24.249]   输出   adb.exe[21592]                  	CPU revision	: 4
+[2024/02/23_12:58:24.267]   输出   adb.exe[21592]                  	
+[2024/02/23_12:58:24.289]   输出   adb.exe[21592]                  	processor	: 3
+[2024/02/23_12:58:24.309]   输出   adb.exe[21592]                  	model name	: ARMv7 Processor rev 4 (v7l)
+[2024/02/23_12:58:24.330]   输出   adb.exe[21592]                  	BogoMIPS	: 38.40
+[2024/02/23_12:58:24.351]   输出   adb.exe[21592]                  	Features	: half thumb fastmult vfp edsp neon vfpv3 tls vfpv4 idiva idivt vfpd32 lpae evtstrm aes pmull sha1 sha2 crc32 
+[2024/02/23_12:58:24.370]   输出   adb.exe[21592]                  	CPU implementer	: 0x41
+[2024/02/23_12:58:24.390]   输出   adb.exe[21592]                  	CPU architecture: 7
+[2024/02/23_12:58:24.409]   输出   adb.exe[21592]                  	CPU variant	: 0x0
+[2024/02/23_12:58:24.428]   输出   adb.exe[21592]                  	CPU part	: 0xd03
+[2024/02/23_12:58:24.445]   输出   adb.exe[21592]                  	CPU revision	: 4
+[2024/02/23_12:58:24.463]   输出   adb.exe[21592]                  	
+[2024/02/23_12:58:24.480]   输出   adb.exe[21592]                  	Hardware	: Qualcomm Technologies, Inc SDM429W
+[2024/02/23_12:58:24.498]   输出   adb.exe[21592]                  	Revision	: 0000
+[2024/02/23_12:58:24.517]   输出   adb.exe[21592]                  	Serial		: 0000000000000000
+[2024/02/23_12:58:24.538]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:58:24.673]   调试   adb.exe[21592]                  runcommand:开始运行，类型为adb shell命令（未选择设备）。
+[2024/02/23_12:58:24.706]   调试   adb.exe[21592]                  runcommand:运行的shell命令:[ getprop ro.product.cpu.abilist]，写入[cache\running_shell_command.txt]
+[2024/02/23_12:58:24.730]   调试   adb.exe[21592]                  runcommand:运行命令:[adb shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/23_12:58:24.840]   输出   adb.exe[21592]                  runcommand:输出:
+[2024/02/23_12:58:24.863]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:58:24.897]   输出   adb.exe[21592]                  	armeabi-v7a,armeabi
+[2024/02/23_12:58:24.917]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:58:25.082]   调试   adb.exe[21592]                  runcommand:开始运行，类型为adb shell命令（未选择设备）。
+[2024/02/23_12:58:25.104]   调试   adb.exe[21592]                  runcommand:运行的shell命令:[ dumpsys cpuinfo]，写入[cache\running_shell_command.txt]
+[2024/02/23_12:58:25.131]   调试   adb.exe[21592]                  runcommand:运行命令:[adb shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/23_12:58:25.255]   输出   adb.exe[21592]                  runcommand:输出:
+[2024/02/23_12:58:25.284]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:58:25.318]   输出   adb.exe[21592]                  	Load: 1.02 / 1.02 / 1.26
+[2024/02/23_12:58:25.339]   输出   adb.exe[21592]                  	CPU usage from 585017ms to 283192ms ago (2024-02-23 12:48:39.793 to 2024-02-23 12:53:41.618) with 99% awake:
+[2024/02/23_12:58:25.367]   输出   adb.exe[21592]                  	  1% 1270/system_server: 0.7% user + 0.3% kernel / faults: 4966 minor 8 major
+[2024/02/23_12:58:25.390]   输出   adb.exe[21592]                  	  0.8% 606/super_log: 0.1% user + 0.7% kernel / faults: 78 minor
+[2024/02/23_12:58:25.408]   输出   adb.exe[21592]                  	  0.6% 2783/com.xtc.i3launcher: 0.4% user + 0.2% kernel / faults: 2744 minor 8 major
+[2024/02/23_12:58:25.425]   输出   adb.exe[21592]                  	  0.1% 861/msm_irqbalance: 0% user + 0.1% kernel / faults: 2313 minor
+[2024/02/23_12:58:25.448]   输出   adb.exe[21592]                  	  0.1% 13063/com.xtc.moment: 0% user + 0% kernel / faults: 3376 minor 638 major
+[2024/02/23_12:58:25.470]   输出   adb.exe[21592]                  	  0.1% 620/android.hardware.wifi@1.0-service: 0% user + 0% kernel / faults: 5728 minor
+[2024/02/23_12:58:25.488]   输出   adb.exe[21592]                  	  0.1% 396/logd: 0% user + 0% kernel / faults: 62 minor
+[2024/02/23_12:58:25.506]   输出   adb.exe[21592]                  	  0% 6604/com.xtc.watch: 0% user + 0% kernel / faults: 2086 minor 320 major
+[2024/02/23_12:58:25.524]   输出   adb.exe[21592]                  	  0.1% 314/mmc-cmdqd/0: 0% user + 0.1% kernel
+[2024/02/23_12:58:25.540]   输出   adb.exe[21592]                  	  0% 6684/com.xtc.watch:push: 0% user + 0% kernel / faults: 3127 minor 238 major
+[2024/02/23_12:58:25.562]   输出   adb.exe[21592]                  	  0% 2532/VosMCThread: 0% user + 0% kernel
+[2024/02/23_12:58:25.585]   输出   adb.exe[21592]                  	  0% 2972/com.xtc.i3launcher:push: 0% user + 0% kernel / faults: 1435 minor 170 major
+[2024/02/23_12:58:25.609]   输出   adb.exe[21592]                  	  0% 17057/kworker/u8:1: 0% user + 0% kernel
+[2024/02/23_12:58:25.630]   输出   adb.exe[21592]                  	  0% 2534/VosRXThread: 0% user + 0% kernel
+[2024/02/23_12:58:25.649]   输出   adb.exe[21592]                  	  0% 365/ueventd: 0% user + 0% kernel / faults: 107 minor
+[2024/02/23_12:58:25.671]   输出   adb.exe[21592]                  	  0% 6/ksoftirqd/0: 0% user + 0% kernel
+[2024/02/23_12:58:25.691]   输出   adb.exe[21592]                  	  0% 739/rild: 0% user + 0% kernel / faults: 217 minor 6 major
+[2024/02/23_12:58:25.714]   输出   adb.exe[21592]                  	  0% 2559/wlan_logging_th: 0% user + 0% kernel
+[2024/02/23_12:58:25.736]   输出   adb.exe[21592]                  	  0% 17082/kworker/0:0: 0% user + 0% kernel
+[2024/02/23_12:58:25.756]   输出   adb.exe[21592]                  	  0% 639/lmkd: 0% user + 0% kernel / faults: 2 minor
+[2024/02/23_12:58:25.777]   输出   adb.exe[21592]                  	  0% 2504/com.android.phone: 0% user + 0% kernel / faults: 914 minor 4 major
+[2024/02/23_12:58:25.796]   输出   adb.exe[21592]                  	  0% 7/rcu_preempt: 0% user + 0% kernel
+[2024/02/23_12:58:25.823]   输出   adb.exe[21592]                  	  0% 255/irq/262-4-0024: 0% user + 0% kernel
+[2024/02/23_12:58:25.843]   输出   adb.exe[21592]                  	  0% 631/healthd: 0% user + 0% kernel / faults: 501 minor
+[2024/02/23_12:58:25.866]   输出   adb.exe[21592]                  	  0% 2746/sugov:0: 0% user + 0% kernel
+[2024/02/23_12:58:25.884]   输出   adb.exe[21592]                  	  0% 3209/com.baidu.input.xtcime: 0% user + 0% kernel / faults: 38 minor 5 major
+[2024/02/23_12:58:25.903]   输出   adb.exe[21592]                  	  0% 736/wificond: 0% user + 0% kernel / faults: 1 minor
+[2024/02/23_12:58:25.922]   输出   adb.exe[21592]                  	  0% 12138/kworker/1:2: 0% user + 0% kernel
+[2024/02/23_12:58:25.942]   输出   adb.exe[21592]                  	  0% 14939/kworker/0:4: 0% user + 0% kernel
+[2024/02/23_12:58:25.972]   输出   adb.exe[21592]                  	  0% 26/ksoftirqd/2: 0% user + 0% kernel
+[2024/02/23_12:58:25.993]   输出   adb.exe[21592]                  	  0% 14575/kworker/2:1: 0% user + 0% kernel
+[2024/02/23_12:58:26.015]   输出   adb.exe[21592]                  	  0% 10/rcuop/0: 0% user + 0% kernel
+[2024/02/23_12:58:26.041]   输出   adb.exe[21592]                  	  0% 18/ksoftirqd/1: 0% user + 0% kernel
+[2024/02/23_12:58:26.064]   输出   adb.exe[21592]                  	  0% 3406/com.xtc.weichat: 0% user + 0% kernel / faults: 134 minor
+[2024/02/23_12:58:26.084]   输出   adb.exe[21592]                  	  0% 34/ksoftirqd/3: 0% user + 0% kernel
+[2024/02/23_12:58:26.109]   输出   adb.exe[21592]                  	  0% 29/rcuop/2: 0% user + 0% kernel
+[2024/02/23_12:58:26.136]   输出   adb.exe[21592]                  	  0% 13935/kworker/3:2: 0% user + 0% kernel
+[2024/02/23_12:58:26.155]   输出   adb.exe[21592]                  	  0% 85/kswapd0: 0% user + 0% kernel
+[2024/02/23_12:58:26.175]   输出   adb.exe[21592]                  	  0% 14070/kworker/u8:10: 0% user + 0% kernel
+[2024/02/23_12:58:26.196]   输出   adb.exe[21592]                  	  0% 17437/kworker/0:3: 0% user + 0% kernel
+[2024/02/23_12:58:26.217]   输出   adb.exe[21592]                  	  0% 37/rcuop/3: 0% user + 0% kernel
+[2024/02/23_12:58:26.235]   输出   adb.exe[21592]                  	  0% 42/kworker/0:1: 0% user + 0% kernel
+[2024/02/23_12:58:26.253]   输出   adb.exe[21592]                  	  0% 310/irq/83-7824900.: 0% user + 0% kernel
+[2024/02/23_12:58:26.271]   输出   adb.exe[21592]                  	  0% 382/jbd2/mmcblk0p57: 0% user + 0% kernel
+[2024/02/23_12:58:26.293]   输出   adb.exe[21592]                  	  0% 397/servicemanager: 0% user + 0% kernel / faults: 90 minor
+[2024/02/23_12:58:26.319]   输出   adb.exe[21592]                  	  0% 771/lhd: 0% user + 0% kernel / faults: 1 minor
+[2024/02/23_12:58:26.336]   输出   adb.exe[21592]                  	  0% 870/ipacm: 0% user + 0% kernel / faults: 51 minor
+[2024/02/23_12:58:26.355]   输出   adb.exe[21592]                  	  0% 2430/com.android.bluetooth: 0% user + 0% kernel / faults: 109 minor 1 major
+[2024/02/23_12:58:26.374]   输出   adb.exe[21592]                  	  0% 15833/kworker/1:1: 0% user + 0% kernel
+[2024/02/23_12:58:26.395]   输出   adb.exe[21592]                  	  0% 17105/com.xtc.systemupdate_i11: 0% user + 0% kernel / faults: 100 minor 67 major
+[2024/02/23_12:58:26.416]   输出   adb.exe[21592]                  	  0% 17173/kworker/u9:2: 0% user + 0% kernel
+[2024/02/23_12:58:26.437]   输出   adb.exe[21592]                  	  0% 13/migration/0: 0% user + 0% kernel
+[2024/02/23_12:58:26.471]   输出   adb.exe[21592]                  	  0% 21/rcuop/1: 0% user + 0% kernel
+[2024/02/23_12:58:26.491]   输出   adb.exe[21592]                  	  0% 336/irq/412-ima-rdy: 0% user + 0% kernel
+[2024/02/23_12:58:26.512]   输出   adb.exe[21592]                  	  0% 341/core_ctl/0: 0% user + 0% kernel
+[2024/02/23_12:58:26.532]   输出   adb.exe[21592]                  	  0% 393/jbd2/mmcblk0p24: 0% user + 0% kernel
+[2024/02/23_12:58:26.551]   输出   adb.exe[21592]                  	  0% 428/vold: 0% user + 0% kernel / faults: 42 minor
+[2024/02/23_12:58:26.574]   输出   adb.exe[21592]                  	  0% 497/netd: 0% user + 0% kernel / faults: 26 minor 3 major
+[2024/02/23_12:58:26.596]   输出   adb.exe[21592]                  	  0% 609/android.hardware.bluetooth@1.0-service-qti: 0% user + 0% kernel / faults: 5 minor
+[2024/02/23_12:58:26.617]   输出   adb.exe[21592]                  	  0% 619/android.hardware.usb@1.0-service: 0% user + 0% kernel / faults: 30 minor
+[2024/02/23_12:58:26.638]   输出   adb.exe[21592]                  	  0% 630/vendor.xtc.hardware.gnss2@1.0-service: 0% user + 0% kernel / faults: 112 minor 1 major
+[2024/02/23_12:58:26.658]   输出   adb.exe[21592]                  	  0% 733/storaged: 0% user + 0% kernel / faults: 49 minor 2 major
+[2024/02/23_12:58:26.677]   输出   adb.exe[21592]                  	  0% 2530/VosWDThread: 0% user + 0% kernel
+[2024/02/23_12:58:26.697]   输出   adb.exe[21592]                  	  0% 2533/VosTXThread: 0% user + 0% kernel
+[2024/02/23_12:58:26.715]   输出   adb.exe[21592]                  	  0% 2598/wpa_supplicant: 0% user + 0% kernel / faults: 1 minor
+[2024/02/23_12:58:26.745]   输出   adb.exe[21592]                  	  0% 2658/com.qualcomm.qcrilmsgtunnel: 0% user + 0% kernel / faults: 50 minor 11 major
+[2024/02/23_12:58:26.767]   输出   adb.exe[21592]                  	  0% 12368/kworker/2:3: 0% user + 0% kernel
+[2024/02/23_12:58:26.790]   输出   adb.exe[21592]                  	  0% 17116/com.xtc.setting: 0% user + 0% kernel / faults: 155 minor 71 major
+[2024/02/23_12:58:26.813]   输出   adb.exe[21592]                  	  0% 17387/kworker/3:3: 0% user + 0% kernel
+[2024/02/23_12:58:26.832]   输出   adb.exe[21592]                  	 +0% 17470/kworker/2:0: 0% user + 0% kernel
+[2024/02/23_12:58:26.853]   输出   adb.exe[21592]                  	 +0% 17472/kworker/u8:0: 0% user + 0% kernel
+[2024/02/23_12:58:26.877]   输出   adb.exe[21592]                  	 +0% 17556/kworker/1:0: 0% user + 0% kernel
+[2024/02/23_12:58:26.900]   输出   adb.exe[21592]                  	1.6% TOTAL: 0.4% user + 0.5% kernel + 0.3% iowait + 0.1% irq + 0% softirq
+[2024/02/23_12:58:26.921]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:58:27.341]   信息   script_pyversion.exe[26448]     当前获取的信息：CPU名称/厂商：[ Qualcomm Technologies, Inc SDM429W],CPU核心数：[4],CPU使用量：[armeabi-v7a,armeabi],CPU支持的ABI：[1.6%]
+[2024/02/23_12:58:27.364]   信息   script_pyversion.exe[26448]     获取内存信息......
+[2024/02/23_12:58:27.513]   调试   adb.exe[21592]                  runcommand:开始运行，类型为adb shell命令（未选择设备）。
+[2024/02/23_12:58:27.536]   调试   adb.exe[21592]                  runcommand:运行的shell命令:[ cat /proc/meminfo]，写入[cache\running_shell_command.txt]
+[2024/02/23_12:58:27.558]   调试   adb.exe[21592]                  runcommand:运行命令:[adb shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/23_12:58:27.664]   输出   adb.exe[21592]                  runcommand:输出:
+[2024/02/23_12:58:27.687]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:58:27.723]   输出   adb.exe[21592]                  	MemTotal:         894172 kB
+[2024/02/23_12:58:27.752]   输出   adb.exe[21592]                  	MemFree:           23616 kB
+[2024/02/23_12:58:27.774]   输出   adb.exe[21592]                  	MemAvailable:     326436 kB
+[2024/02/23_12:58:27.794]   输出   adb.exe[21592]                  	SwapTotal:        991224 kB
+[2024/02/23_12:58:27.814]   输出   adb.exe[21592]                  	SwapFree:         804372 kB
+[2024/02/23_12:58:27.834]   输出   adb.exe[21592]                  	Buffers:            8768 kB
+[2024/02/23_12:58:27.855]   输出   adb.exe[21592]                  	Cached:           297944 kB
+[2024/02/23_12:58:27.875]   输出   adb.exe[21592]                  	SwapCached:        18860 kB
+[2024/02/23_12:58:27.895]   输出   adb.exe[21592]                  	Active:           307780 kB
+[2024/02/23_12:58:27.922]   输出   adb.exe[21592]                  	Inactive:         308836 kB
+[2024/02/23_12:58:27.942]   输出   adb.exe[21592]                  	Active(anon):     158320 kB
+[2024/02/23_12:58:27.960]   输出   adb.exe[21592]                  	Inactive(anon):   159572 kB
+[2024/02/23_12:58:27.977]   输出   adb.exe[21592]                  	Active(file):     149460 kB
+[2024/02/23_12:58:27.994]   输出   adb.exe[21592]                  	Inactive(file):   149264 kB
+[2024/02/23_12:58:28.011]   输出   adb.exe[21592]                  	Unevictable:         320 kB
+[2024/02/23_12:58:28.030]   输出   adb.exe[21592]                  	Mlocked:             320 kB
+[2024/02/23_12:58:28.048]   输出   adb.exe[21592]                  	HighTotal:        315392 kB
+[2024/02/23_12:58:28.066]   输出   adb.exe[21592]                  	HighFree:           2808 kB
+[2024/02/23_12:58:28.084]   输出   adb.exe[21592]                  	LowTotal:         578780 kB
+[2024/02/23_12:58:28.103]   输出   adb.exe[21592]                  	LowFree:           20808 kB
+[2024/02/23_12:58:28.122]   输出   adb.exe[21592]                  	Dirty:                 4 kB
+[2024/02/23_12:58:28.141]   输出   adb.exe[21592]                  	Writeback:            20 kB
+[2024/02/23_12:58:28.160]   输出   adb.exe[21592]                  	AnonPages:        303956 kB
+[2024/02/23_12:58:28.180]   输出   adb.exe[21592]                  	Mapped:           164824 kB
+[2024/02/23_12:58:28.201]   输出   adb.exe[21592]                  	Shmem:              7932 kB
+[2024/02/23_12:58:28.226]   输出   adb.exe[21592]                  	Slab:              80840 kB
+[2024/02/23_12:58:28.244]   输出   adb.exe[21592]                  	SReclaimable:      26740 kB
+[2024/02/23_12:58:28.263]   输出   adb.exe[21592]                  	SUnreclaim:        54100 kB
+[2024/02/23_12:58:28.287]   输出   adb.exe[21592]                  	KernelStack:       12808 kB
+[2024/02/23_12:58:28.305]   输出   adb.exe[21592]                  	PageTables:        20276 kB
+[2024/02/23_12:58:28.325]   输出   adb.exe[21592]                  	NFS_Unstable:          0 kB
+[2024/02/23_12:58:28.343]   输出   adb.exe[21592]                  	Bounce:                0 kB
+[2024/02/23_12:58:28.361]   输出   adb.exe[21592]                  	WritebackTmp:          0 kB
+[2024/02/23_12:58:28.380]   输出   adb.exe[21592]                  	CommitLimit:     1438308 kB
+[2024/02/23_12:58:28.402]   输出   adb.exe[21592]                  	Committed_AS:   19158148 kB
+[2024/02/23_12:58:28.422]   输出   adb.exe[21592]                  	VmallocTotal:     429056 kB
+[2024/02/23_12:58:28.438]   输出   adb.exe[21592]                  	VmallocUsed:           0 kB
+[2024/02/23_12:58:28.456]   输出   adb.exe[21592]                  	VmallocChunk:          0 kB
+[2024/02/23_12:58:28.477]   输出   adb.exe[21592]                  	CmaTotal:          65536 kB
+[2024/02/23_12:58:28.494]   输出   adb.exe[21592]                  	CmaFree:               0 kB
+[2024/02/23_12:58:28.513]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:58:28.657]   调试   adb.exe[21592]                  runcommand:开始运行，类型为adb shell命令（未选择设备）。
+[2024/02/23_12:58:28.677]   调试   adb.exe[21592]                  runcommand:运行的shell命令:[ df /]，写入[cache\running_shell_command.txt]
+[2024/02/23_12:58:28.698]   调试   adb.exe[21592]                  runcommand:运行命令:[adb shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/23_12:58:28.824]   输出   adb.exe[21592]                  runcommand:输出:
+[2024/02/23_12:58:28.845]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:58:28.878]   输出   adb.exe[21592]                  	Filesystem     1K-blocks Used Available Use% Mounted on
+[2024/02/23_12:58:28.902]   输出   adb.exe[21592]                  	rootfs            402648 3624    399024   1% /
+[2024/02/23_12:58:28.926]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:58:29.100]   调试   adb.exe[21592]                  runcommand:开始运行，类型为adb shell命令（未选择设备）。
+[2024/02/23_12:58:29.120]   调试   adb.exe[21592]                  runcommand:运行的shell命令:[ df /sdcard]，写入[cache\running_shell_command.txt]
+[2024/02/23_12:58:29.139]   调试   adb.exe[21592]                  runcommand:运行命令:[adb shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/23_12:58:29.266]   输出   adb.exe[21592]                  runcommand:输出:
+[2024/02/23_12:58:29.296]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:58:29.333]   输出   adb.exe[21592]                  	Filesystem     1K-blocks     Used Available Use% Mounted on
+[2024/02/23_12:58:29.356]   输出   adb.exe[21592]                  	/data/media     27200064 12641072  14558992  47% /mnt/runtime/write/emulated
+[2024/02/23_12:58:29.378]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:58:29.400]   信息   script_pyversion.exe[26448]     当前获取的内存信息：
+[2024/02/23_12:58:29.421]   信息   script_pyversion.exe[26448]     运行内存：已用554.43MB/可用318.79MB/总共873.21MB(剩余36.51%)
+[2024/02/23_12:58:29.441]   信息   script_pyversion.exe[26448]     交换空间：已用182.47MB/可用785.52MB/总共967.99MB(剩余81.15%)
+[2024/02/23_12:58:29.461]   信息   script_pyversion.exe[26448]     根目录：已用3.54MB/可用389.67MB/总共393.21MB(剩余99.1%)
+[2024/02/23_12:58:29.502]   信息   script_pyversion.exe[26448]     存储空间：已用12344.8MB/可用14217.77MB/总共26562.56MB(剩余53.53%)
+[2024/02/23_12:58:31.148]   调试   adb.exe[21592]                  runcommand:开始运行，类型为adb shell命令（未选择设备）。
+[2024/02/23_12:58:31.172]   调试   adb.exe[21592]                  runcommand:运行的shell命令:[ dumpsys battery]，写入[cache\running_shell_command.txt]
+[2024/02/23_12:58:31.191]   调试   adb.exe[21592]                  runcommand:运行命令:[adb shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/23_12:58:31.295]   输出   adb.exe[21592]                  runcommand:输出:
+[2024/02/23_12:58:31.316]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:58:31.352]   输出   adb.exe[21592]                  	Current Battery Service state:
+[2024/02/23_12:58:31.378]   输出   adb.exe[21592]                  	  AC powered: false
+[2024/02/23_12:58:31.400]   输出   adb.exe[21592]                  	  USB powered: true
+[2024/02/23_12:58:31.421]   输出   adb.exe[21592]                  	  Wireless powered: false
+[2024/02/23_12:58:31.442]   输出   adb.exe[21592]                  	  Max charging current: 50000
+[2024/02/23_12:58:31.462]   输出   adb.exe[21592]                  	  Max charging voltage: 5000000
+[2024/02/23_12:58:31.484]   输出   adb.exe[21592]                  	  Charge counter: 687449
+[2024/02/23_12:58:31.505]   输出   adb.exe[21592]                  	  status: 2
+[2024/02/23_12:58:31.532]   输出   adb.exe[21592]                  	  health: 2
+[2024/02/23_12:58:31.554]   输出   adb.exe[21592]                  	  present: true
+[2024/02/23_12:58:31.570]   输出   adb.exe[21592]                  	  level: 94
+[2024/02/23_12:58:31.608]   输出   adb.exe[21592]                  	  scale: 100
+[2024/02/23_12:58:31.637]   输出   adb.exe[21592]                  	  voltage: 4292
+[2024/02/23_12:58:31.661]   输出   adb.exe[21592]                  	  temperature: 265
+[2024/02/23_12:58:31.685]   输出   adb.exe[21592]                  	  technology: Li-ion
+[2024/02/23_12:58:31.707]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:58:31.730]   信息   script_pyversion.exe[26448]     获电池取信息......
+[2024/02/23_12:58:31.755]   信息   script_pyversion.exe[26448]     电池正在进行直流充电。
+[2024/02/23_12:58:31.777]   信息   script_pyversion.exe[26448]     电池当前的电量：94/100
+[2024/02/23_12:58:31.800]   信息   script_pyversion.exe[26448]     电池的状态良好。
+[2024/02/23_12:58:31.822]   信息   script_pyversion.exe[26448]     电池当前温度为26.5摄氏度。
+[2024/02/23_12:58:31.844]   信息   script_pyversion.exe[26448]     电池当前的电压为4.292V。
+[2024/02/23_12:58:33.540]   信息   script_pyversion.exe[26448]     进入了连接与检测设备板块（2）。
+[2024/02/23_12:58:34.439]   信息   script_pyversion.exe[26448]     返回上一级......
+[2024/02/23_12:58:34.459]   信息   script_pyversion.exe[26448]     将输入错误的次数重置为0
+[2024/02/23_12:58:34.518]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:58:34.500，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:58:34.536]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:58:34.574]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:58:35.302]   信息   script_pyversion.exe[26448]     用户输入了[3]
+[2024/02/23_12:58:35.335]   信息   script_pyversion.exe[26448]     进入了安装应用板块（3）。
+[2024/02/23_12:58:35.367]   信息   script_pyversion.exe[26448]     请求用户输入路径......
+[2024/02/23_12:58:43.052]   信息   script_pyversion.exe[26448]     获得的路径：'e:\编程\小天才破解\apk文件\WearOS 工具箱_2.0.6.apk'
+[2024/02/23_12:58:43.078]   信息   script_pyversion.exe[26448]     复制文件到cache\current_installation.apk......
+[2024/02/23_12:58:43.154]   输出   script_pyversion.exe[26448]     runcommand:运行一般windows命令[copy "e:\编程\小天才破解\apk文件\WearOS 工具箱_2.0.6.apk" cache\current_installation.apk]......
+[2024/02/23_12:58:43.175]   输出   script_pyversion.exe[26448]     runcommand:输出
+[2024/02/23_12:58:43.194]   输出   copy[26448]                     runcommand:-----------------------------------------
+[2024/02/23_12:58:43.214]   输出   copy[未知]                        	已复制         1 个文件。
+[2024/02/23_12:58:43.232]   输出   copy[未知]                        runcommand:-----------------------------------------
+[2024/02/23_12:58:43.252]   信息   script_pyversion.exe[26448]     步骤1/5已完成。
+[2024/02/23_12:58:43.272]   信息   script_pyversion.exe[26448]     将文件传输进手表......
+[2024/02/23_12:58:43.292]   调试   script_pyversion.exe[26448]     waitfordevice:等待设备连接......
+[2024/02/23_12:58:43.336]   调试   script_pyversion.exe[26448]     waitfordevice:已找到设备，开始执行......
+[2024/02/23_12:58:43.475]   调试   adb.exe[21592]                  runcommand:开始运行，类型为adb命令/一般命令拓展（未选择设备）。
+[2024/02/23_12:58:43.505]   调试   adb.exe[21592]                  runcommand:运行命令:[adb push cache\current_installation.apk /sdcard/current_installation.apk]
+[2024/02/23_12:58:43.944]   输出   adb.exe[21592]                  	cache\current_installation.apk: 1 file pushed, 0 skipped. 65.8 MB/s (11231169 bytes in 0.163s)
+[2024/02/23_12:58:43.964]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:58:43.985]   信息   script_pyversion.exe[26448]     传输完成！
+[2024/02/23_12:58:44.021]   信息   script_pyversion.exe[26448]     步骤2/5已完成。
+[2024/02/23_12:58:44.045]   信息   script_pyversion.exe[26448]     创建安装进程......
+[2024/02/23_12:58:44.217]   调试   adb.exe[21592]                  runcommand:开始运行，类型为adb shell命令（未选择设备）。
+[2024/02/23_12:58:44.243]   调试   adb.exe[21592]                  runcommand:运行的shell命令:[ pm install-create]，写入[cache\running_shell_command.txt]
+[2024/02/23_12:58:44.282]   调试   adb.exe[21592]                  runcommand:运行命令:[adb shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/23_12:58:45.693]   输出   adb.exe[21592]                  runcommand:输出:
+[2024/02/23_12:58:45.723]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:58:45.759]   输出   adb.exe[21592]                  	Success: created install session [1734791291]
+[2024/02/23_12:58:45.781]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:58:45.803]   信息   script_pyversion.exe[26448]     进程创建成功，获取进程编号......
+[2024/02/23_12:58:45.824]   信息   script_pyversion.exe[26448]     进程创建完成！
+[2024/02/23_12:58:45.846]   信息   script_pyversion.exe[26448]     步骤3/5已完成。
+[2024/02/23_12:58:45.871]   信息   script_pyversion.exe[26448]     写入安装包......
+[2024/02/23_12:58:46.034]   调试   adb.exe[21592]                  runcommand:开始运行，类型为adb shell命令（未选择设备）。
+[2024/02/23_12:58:46.067]   调试   adb.exe[21592]                  runcommand:运行的shell命令:[ pm install-write 1734791291 com.justnothing /sdcard/current_installation.apk]，写入[cache\running_shell_command.txt]
+[2024/02/23_12:58:46.089]   调试   adb.exe[21592]                  runcommand:运行命令:[adb shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/23_12:58:47.192]   输出   adb.exe[21592]                  runcommand:输出:
+[2024/02/23_12:58:47.213]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:58:47.249]   输出   adb.exe[21592]                  	Success: streamed 11231169 bytes
+[2024/02/23_12:58:47.270]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:58:47.299]   信息   script_pyversion.exe[26448]     完成，本次写入了11231169字节。
+[2024/02/23_12:58:47.322]   信息   script_pyversion.exe[26448]     步骤4/5已完成。
+[2024/02/23_12:58:47.345]   信息   script_pyversion.exe[26448]     最后一步：确认安装
+[2024/02/23_12:58:47.513]   调试   adb.exe[21592]                  runcommand:开始运行，类型为adb shell命令（未选择设备）。
+[2024/02/23_12:58:47.538]   调试   adb.exe[21592]                  runcommand:运行的shell命令:[ pm install-commit 1734791291]，写入[cache\running_shell_command.txt]
+[2024/02/23_12:58:47.561]   调试   adb.exe[21592]                  runcommand:运行命令:[adb shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/23_12:58:49.554]   输出   adb.exe[21592]                  runcommand:输出:
+[2024/02/23_12:58:49.577]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:58:49.610]   输出   adb.exe[21592]                  	Failure [INSTALL_FAILED_ALREADY_EXISTS: Attempt to re-install com.flyfishstudio.wearosbox without first uninstalling.]
+[2024/02/23_12:58:49.641]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:58:49.839]   调试   adb.exe[21592]                  runcommand:开始运行，类型为adb shell命令（未选择设备）。
+[2024/02/23_12:58:49.863]   调试   adb.exe[21592]                  runcommand:运行的shell命令:[ rm /sdcard/current_installation.apk]，写入[cache\running_shell_command.txt]
+[2024/02/23_12:58:49.898]   调试   adb.exe[21592]                  runcommand:运行命令:[adb shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/23_12:58:50.026]   输出   adb.exe[21592]                  runcommand:输出:
+[2024/02/23_12:58:50.045]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:58:50.074]   输出   adb.exe[21592]                  	(无输出)
+[2024/02/23_12:58:50.096]   警告   adb.exe[21592]                  runcommand:运行shell命令时没有检测到输出
+[2024/02/23_12:58:50.117]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:58:50.166]   信息   script_pyversion.exe[26448]     安装失败！
+[2024/02/23_12:58:50.188]   信息   script_pyversion.exe[26448]     错误原因和解决方案：这个软件已经安装过了......将会跳过.
+[2024/02/23_12:58:56.957]   信息   script_pyversion.exe[26448]     进入了安装应用板块（3）。
+[2024/02/23_12:58:56.991]   信息   script_pyversion.exe[26448]     请求用户输入路径......
+[2024/02/23_12:58:58.089]   信息   script_pyversion.exe[26448]     获得的路径：
+[2024/02/23_12:58:58.112]   信息   script_pyversion.exe[26448]     复制文件到cache\current_installation.apk......
+[2024/02/23_12:58:58.173]   输出   script_pyversion.exe[26448]     runcommand:运行一般windows命令[copy  cache\current_installation.apk]......
+[2024/02/23_12:58:58.193]   输出   script_pyversion.exe[26448]     runcommand:输出
+[2024/02/23_12:58:58.211]   输出   copy[26448]                     runcommand:-----------------------------------------
+[2024/02/23_12:58:58.231]   输出   copy[未知]                        	系统找不到指定的文件。
+[2024/02/23_12:58:58.252]   输出   copy[未知]                        runcommand:-----------------------------------------
+[2024/02/23_12:58:58.272]   信息   script_pyversion.exe[26448]     未找到此文件......
+[2024/02/23_12:58:58.290]   信息   script_pyversion.exe[26448]     按任意键后重新执行......
+[2024/02/23_12:58:58.897]   信息   script_pyversion.exe[26448]     进入了安装应用板块（3）。
+[2024/02/23_12:58:58.930]   信息   script_pyversion.exe[26448]     请求用户输入路径......
+[2024/02/23_12:59:00.473]   信息   script_pyversion.exe[26448]     获得的路径：0
+[2024/02/23_12:59:00.499]   信息   script_pyversion.exe[26448]     将输入错误的次数重置为0
+[2024/02/23_12:59:00.577]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:00.553，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:00.597]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:00.629]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:03.730]   信息   script_pyversion.exe[26448]     用户输入了[4]
+[2024/02/23_12:59:03.759]   信息   script_pyversion.exe[26448]     进入了安装一键root板块（4）。
+[2024/02/23_12:59:03.787]   调试   script_pyversion.exe[26448]     waitfordevice:等待设备连接......
+[2024/02/23_12:59:03.834]   调试   script_pyversion.exe[26448]     waitfordevice:已找到设备，开始执行......
+[2024/02/23_12:59:04.007]   调试   adb.exe[21592]                  runcommand:开始运行，类型为adb命令/一般命令拓展（未选择设备）。
+[2024/02/23_12:59:04.023]   调试   adb.exe[21592]                  runcommand:运行命令:[adb devices]
+[2024/02/23_12:59:04.063]   输出   adb.exe[21592]                  	List of devices attached
+[2024/02/23_12:59:04.082]   输出   adb.exe[21592]                  	2ec699e	device
+[2024/02/23_12:59:04.099]   输出   adb.exe[21592]                  runcommand:-----------------------------------------
+[2024/02/23_12:59:04.120]   信息   script_pyversion.exe[26448]     获取型号和版本号......
+[2024/02/23_12:59:04.383]   信息   script_pyversion.exe[26448]     当前连接的设备：Z12-11.45.14
+[2024/02/23_12:59:04.403]   信息   script_pyversion.exe[26448]     完成，显示警告信息......
+[2024/02/23_12:59:04.431]   信息   script_pyversion.exe[26448]     闪烁......
+[2024/02/23_12:59:05.790]   信息   script_pyversion.exe[26448]     当前版本号不正常......
+[2024/02/23_12:59:05.817]   信息   script_pyversion.exe[26448]     询问用户是否重新检测......
+[2024/02/23_12:59:05.842]   极详   script_pyversion.exe[26448]     choose:请求用户输入......
+[2024/02/23_12:59:12.766]   极详   script_pyversion.exe[26448]     choose:用户输入了[no]
+[2024/02/23_12:59:12.790]   极详   script_pyversion.exe[26448]     choose:寻找到了符合要求的项目,将会返回2
+[2024/02/23_12:59:12.812]   信息   script_pyversion.exe[26448]     返回上级......
+[2024/02/23_12:59:13.952]   信息   script_pyversion.exe[26448]     将输入错误的次数重置为0
+[2024/02/23_12:59:14.013]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:13.987，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:14.033]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:14.066]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:16.851]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:16.875]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为1）
+[2024/02/23_12:59:17.407]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:17.387，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:17.425]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:17.459]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:17.679]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:17.700]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为2）
+[2024/02/23_12:59:17.773]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:17.755，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:17.792]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:17.823]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:18.045]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:18.065]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为3）
+[2024/02/23_12:59:18.131]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:18.115，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:18.151]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:18.181]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:18.401]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:18.423]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为4）
+[2024/02/23_12:59:18.499]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:18.481，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:18.518]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:18.553]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:18.775]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:18.799]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为5）
+[2024/02/23_12:59:18.869]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:18.851，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:18.889]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:18.923]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:19.142]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:19.165]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为6）
+[2024/02/23_12:59:19.234]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:19.216，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:19.253]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:19.283]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:19.503]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:19.525]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为7）
+[2024/02/23_12:59:19.616]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:19.598，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:19.635]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:19.670]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:19.888]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:19.909]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为8）
+[2024/02/23_12:59:19.975]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:19.956，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:19.993]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:20.023]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:20.246]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:20.271]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为9）
+[2024/02/23_12:59:20.340]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:20.323，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:20.358]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:20.387]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:20.606]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:20.625]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为10）
+[2024/02/23_12:59:20.699]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:20.680，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:20.722]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:20.763]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:20.986]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:21.009]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为11）
+[2024/02/23_12:59:21.093]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:21.075，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:21.111]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:21.143]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:21.364]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:21.384]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为12）
+[2024/02/23_12:59:21.465]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:21.446，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:21.486]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:21.520]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:21.741]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:21.766]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为13）
+[2024/02/23_12:59:21.836]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:21.818，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:21.855]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:21.885]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:22.107]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:22.128]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为14）
+[2024/02/23_12:59:22.204]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:22.186，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:22.222]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:22.251]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:22.472]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:22.498]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为15）
+[2024/02/23_12:59:22.590]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:22.570，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:22.612]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:22.646]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:22.863]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:22.888]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为16）
+[2024/02/23_12:59:22.978]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:22.959，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:22.996]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:23.032]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:23.252]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:23.274]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为17）
+[2024/02/23_12:59:23.357]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:23.339，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:23.375]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:23.405]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:23.622]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:23.644]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为18）
+[2024/02/23_12:59:23.709]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:23.691，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:23.725]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:23.755]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:23.975]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:23.996]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为19）
+[2024/02/23_12:59:24.076]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:24.054，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:24.094]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:24.125]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:24.345]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:24.365]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为20）
+[2024/02/23_12:59:24.447]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:24.429，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:24.466]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:24.496]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:24.737]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:24.760]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为21）
+[2024/02/23_12:59:24.849]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:24.831，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:24.868]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:24.901]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:25.121]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:25.143]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为22）
+[2024/02/23_12:59:25.213]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:25.191，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:25.252]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:25.283]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:25.506]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:25.532]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为23）
+[2024/02/23_12:59:25.612]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:25.593，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:25.630]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:25.661]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:25.882]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:25.907]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为24）
+[2024/02/23_12:59:25.989]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:25.966，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:26.012]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:26.053]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:26.278]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:26.304]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为25）
+[2024/02/23_12:59:26.384]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:26.356，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:26.403]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:26.436]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:26.658]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:26.681]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为26）
+[2024/02/23_12:59:26.775]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:26.758，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:26.803]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:26.832]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:27.052]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:27.072]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为27）
+[2024/02/23_12:59:27.150]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:27.126，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:27.169]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:27.200]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:27.425]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:27.448]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为28）
+[2024/02/23_12:59:27.514]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:27.498，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:27.534]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:27.563]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:27.783]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:27.804]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为29）
+[2024/02/23_12:59:27.881]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:27.862，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:27.900]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:27.931]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:28.151]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:28.174]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为30）
+[2024/02/23_12:59:28.261]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:28.243，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:28.280]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:28.311]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:28.532]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:28.554]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为31）
+[2024/02/23_12:59:28.625]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:28.607，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:28.646]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:28.677]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:28.897]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:28.920]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为32）
+[2024/02/23_12:59:28.994]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:28.975，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:29.012]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:29.042]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:29.262]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:29.283]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为33）
+[2024/02/23_12:59:29.367]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:29.348，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:29.385]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:29.420]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:29.642]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:29.680]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为34）
+[2024/02/23_12:59:29.770]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:29.753，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:29.789]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:29.819]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:30.039]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:30.063]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为35）
+[2024/02/23_12:59:30.139]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:30.121，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:30.156]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:30.189]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:30.408]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:30.430]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为36）
+[2024/02/23_12:59:30.505]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:30.488，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:30.524]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:30.556]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:30.775]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:30.797]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为37）
+[2024/02/23_12:59:30.873]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:30.855，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:30.892]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:30.924]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:31.144]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:31.166]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为38）
+[2024/02/23_12:59:31.259]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:31.241，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:31.278]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:31.309]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:31.533]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:31.558]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为39）
+[2024/02/23_12:59:31.646]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:31.629，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:31.665]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:31.694]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:31.915]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:31.946]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为40）
+[2024/02/23_12:59:32.019]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:32.001，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:32.036]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:32.067]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:32.287]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:32.311]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为41）
+[2024/02/23_12:59:32.400]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:32.383，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:32.419]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:32.449]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:32.671]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:32.692]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为42）
+[2024/02/23_12:59:32.777]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:32.760，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:32.798]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:32.833]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:33.052]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:33.075]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为43）
+[2024/02/23_12:59:33.156]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:33.138，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:33.173]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:33.206]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:33.426]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:33.451]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为44）
+[2024/02/23_12:59:33.519]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:33.501，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:33.539]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:33.569]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:33.791]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:33.814]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为45）
+[2024/02/23_12:59:33.883]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:33.863，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:33.900]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:33.930]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:34.151]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:34.180]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为46）
+[2024/02/23_12:59:34.265]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:34.243，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:34.285]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:34.316]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:34.537]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:34.558]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为47）
+[2024/02/23_12:59:34.649]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:34.630，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:34.669]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:34.701]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:34.925]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:34.951]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为48）
+[2024/02/23_12:59:35.040]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:35.021，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:35.058]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:35.089]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:35.309]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:35.341]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为49）
+[2024/02/23_12:59:35.414]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:35.396，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:35.433]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:35.464]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:35.688]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:35.713]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为50）
+[2024/02/23_12:59:35.808]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:35.791，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:35.834]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:35.870]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:36.088]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:36.113]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为51）
+[2024/02/23_12:59:36.995]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:36.974，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:37.021]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:37.057]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:40.304]   信息   script_pyversion.exe[26448]     用户输入了[]
+[2024/02/23_12:59:40.330]   信息   script_pyversion.exe[26448]     用户输入错误，将输入错误的次数+1（当前为52）
+[2024/02/23_12:59:41.028]   详细   script_pyversion.exe[26448]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:59:41.009，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：43，
+[2024/02/23_12:59:41.046]   详细   script_pyversion.exe[26448]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:59:41.079]   信息   script_pyversion.exe[26448]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:59:43.755]   信息   script_pyversion.exe[26448]     用户输入了[wjj]
+[2024/02/23_12:59:44.563]   严重   script_pyversion.exe[26448]     由于某种不可抗因素（亲爱的王老师），程序爆炸了......

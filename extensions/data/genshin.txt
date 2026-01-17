@@ -1,0 +1,5 @@
+name=原神，启动！
+author=十三怀旧
+version=debug-1.0.0
+description=打开之后原地白屏（点击窗口右上角的叉号可以关掉）
+force_start_mode=1

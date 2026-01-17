@@ -1,0 +1,5 @@
+name=更多的Msgbox
+author=真的啥也不是啊
+version=1.1
+force_start_mode=1
+description=点一个生10个，体会从未有的快乐！

@@ -1,0 +1,423 @@
+日志是Python记录的，比Bat好用的多（虽然前几行还是用命令行做的） 
+格式：[时间]                            类型    记录者                      [PID]   信息
+[2024/02/23_12:55:01.299]   信息   script_pyversion.exe[10872]     工具箱，启动！(时间为1708664101.1901646,2024/02/23_12:55:01.190)
+[2024/02/23_12:55:01.330]   信息   script_pyversion.exe[10872]     读取data\defaultsettings_pyversion\started_times.txt作为启动次数......
+[2024/02/23_12:55:01.351]   信息   script_pyversion.exe[10872]     这是第41次启动了，加油，不要爆炸
+[2024/02/23_12:55:01.370]   信息   script_pyversion.exe[10872]     切换代码页到936（ANSI）......
+[2024/02/23_12:55:01.410]   信息   script_pyversion.exe[10872]     代码页切换完成。
+[2024/02/23_12:55:01.463]   信息   script_pyversion.exe[10872]     data\defaultsettings_pyversion\running_on_WIN11存在，设置为在win11上运行......
+[2024/02/23_12:55:01.489]   信息   script_pyversion.exe[10872]     同步当前路径(C:\Users\ljy09\Desktop\啥也不是的工具箱-1.1.3)至文件extensions\data\current_directory(1/2)......
+[2024/02/23_12:55:01.508]   极详   script_pyversion.exe[10872]     loadpercentui:更新动画，百分比：0.0，阶段：同步路径（1/2）
+[2024/02/23_12:55:01.537]   信息   script_pyversion.exe[10872]     同步路径至文件modules\current_directory(2/2)......
+[2024/02/23_12:55:01.556]   极详   script_pyversion.exe[10872]     loadpercentui:更新动画，百分比：0.1，阶段：同步路径（2/2）
+[2024/02/23_12:55:01.582]   信息   script_pyversion.exe[10872]     开始读取options_python.ini......
+[2024/02/23_12:55:01.599]   极详   script_pyversion.exe[10872]     loadpercentui:更新动画，百分比：0.2，阶段：预读文件（1/1）
+[2024/02/23_12:55:01.638]   信息   script_pyversion.exe[10872]     此次启动不需要读取提示文本。
+[2024/02/23_12:55:01.668]   信息   script_pyversion.exe[10872]     此次启动不会检查文件。
+[2024/02/23_12:55:01.696]   详细   script_pyversion.exe[10872]     options_python.ini中的项目数：14（占比100）
+[2024/02/23_12:55:01.714]   信息   script_pyversion.exe[10872]     设置提示文本......
+[2024/02/23_12:55:01.732]   极详   script_pyversion.exe[10872]     loadpercentui:更新动画，百分比：0.4，阶段：读取options_python.ini（0/0）
+[2024/02/23_12:55:01.757]   信息   script_pyversion.exe[10872]     开始读取options_python.ini，时间戳:1708664101.7399645
+[2024/02/23_12:55:01.779]   调试   script_pyversion.exe[10872]     readvariablefile:开始读取......
+[2024/02/23_12:55:01.806]   极详   script_pyversion.exe[10872]     readvariablefile:打开文件：options_python.ini......
+[2024/02/23_12:55:01.824]   极详   script_pyversion.exe[10872]     readvariablefile:读取文件......
+[2024/02/23_12:55:01.843]   极详   script_pyversion.exe[10872]     readvariablefile:重置进度......
+[2024/02/23_12:55:01.869]   极详   script_pyversion.exe[10872]     readvariablefile:设置每行的占比：6.666666666666667
+[2024/02/23_12:55:01.890]   极详   script_pyversion.exe[10872]     readvariablefile:更新动画......
+[2024/02/23_12:55:01.911]   极详   script_pyversion.exe[10872]     loadpercentui:更新动画，百分比：6.666666666666667，阶段：读取options_python.ini（1/15）
+[2024/02/23_12:55:01.940]   极详   script_pyversion.exe[10872]     readvariablefile:该行[第1行]格式不正确，跳过
+[2024/02/23_12:55:01.962]   极详   script_pyversion.exe[10872]     readvariablefile:更新动画......
+[2024/02/23_12:55:01.982]   极详   script_pyversion.exe[10872]     loadpercentui:更新动画，百分比：13.333333333333334，阶段：读取options_python.ini（2/15）
+[2024/02/23_12:55:02.012]   调试   script_pyversion.exe[10872]     readvariablefile:设置字典中的项目：debugmode:False
+[2024/02/23_12:55:02.042]   极详   script_pyversion.exe[10872]     readvariablefile:更新动画......
+[2024/02/23_12:55:02.061]   极详   script_pyversion.exe[10872]     loadpercentui:更新动画，百分比：20.0，阶段：读取options_python.ini（3/15）
+[2024/02/23_12:55:02.087]   调试   script_pyversion.exe[10872]     readvariablefile:设置字典中的项目：showskillcontent:True
+[2024/02/23_12:55:02.105]   极详   script_pyversion.exe[10872]     readvariablefile:更新动画......
+[2024/02/23_12:55:02.128]   极详   script_pyversion.exe[10872]     loadpercentui:更新动画，百分比：26.666666666666668，阶段：读取options_python.ini（4/15）
+[2024/02/23_12:55:02.157]   调试   script_pyversion.exe[10872]     readvariablefile:设置字典中的项目：logging:True
+[2024/02/23_12:55:02.173]   极详   script_pyversion.exe[10872]     readvariablefile:更新动画......
+[2024/02/23_12:55:02.191]   极详   script_pyversion.exe[10872]     loadpercentui:更新动画，百分比：33.333333333333336，阶段：读取options_python.ini（5/15）
+[2024/02/23_12:55:02.219]   调试   script_pyversion.exe[10872]     readvariablefile:设置字典中的项目：firststart:False
+[2024/02/23_12:55:02.238]   极详   script_pyversion.exe[10872]     readvariablefile:更新动画......
+[2024/02/23_12:55:02.257]   极详   script_pyversion.exe[10872]     loadpercentui:更新动画，百分比：40.0，阶段：读取options_python.ini（6/15）
+[2024/02/23_12:55:02.284]   调试   script_pyversion.exe[10872]     readvariablefile:设置字典中的项目：lastupdate:2024/02/05_16:46:02
+[2024/02/23_12:55:02.307]   极详   script_pyversion.exe[10872]     readvariablefile:更新动画......
+[2024/02/23_12:55:02.327]   极详   script_pyversion.exe[10872]     loadpercentui:更新动画，百分比：46.666666666666664，阶段：读取options_python.ini（7/15）
+[2024/02/23_12:55:02.354]   调试   script_pyversion.exe[10872]     readvariablefile:设置字典中的项目：versionname:1.1.4
+[2024/02/23_12:55:02.372]   极详   script_pyversion.exe[10872]     readvariablefile:更新动画......
+[2024/02/23_12:55:02.390]   极详   script_pyversion.exe[10872]     loadpercentui:更新动画，百分比：53.33333333333333，阶段：读取options_python.ini（8/15）
+[2024/02/23_12:55:02.416]   调试   script_pyversion.exe[10872]     readvariablefile:设置字典中的项目：showstartcompletedpercent:True
+[2024/02/23_12:55:02.437]   极详   script_pyversion.exe[10872]     readvariablefile:更新动画......
+[2024/02/23_12:55:02.456]   极详   script_pyversion.exe[10872]     loadpercentui:更新动画，百分比：59.99999999999999，阶段：读取options_python.ini（9/15）
+[2024/02/23_12:55:02.483]   调试   script_pyversion.exe[10872]     readvariablefile:设置字典中的项目：showeditor:True
+[2024/02/23_12:55:02.501]   极详   script_pyversion.exe[10872]     readvariablefile:更新动画......
+[2024/02/23_12:55:02.522]   极详   script_pyversion.exe[10872]     loadpercentui:更新动画，百分比：66.66666666666666，阶段：读取options_python.ini（10/15）
+[2024/02/23_12:55:02.560]   调试   script_pyversion.exe[10872]     readvariablefile:设置字典中的项目：preloadtips:False
+[2024/02/23_12:55:02.584]   极详   script_pyversion.exe[10872]     readvariablefile:更新动画......
+[2024/02/23_12:55:02.603]   极详   script_pyversion.exe[10872]     loadpercentui:更新动画，百分比：73.33333333333333，阶段：读取options_python.ini（11/15）
+[2024/02/23_12:55:02.629]   调试   script_pyversion.exe[10872]     readvariablefile:设置字典中的项目：furtherstartinformation:True
+[2024/02/23_12:55:02.648]   极详   script_pyversion.exe[10872]     readvariablefile:更新动画......
+[2024/02/23_12:55:02.667]   极详   script_pyversion.exe[10872]     loadpercentui:更新动画，百分比：80.0，阶段：读取options_python.ini（12/15）
+[2024/02/23_12:55:02.697]   调试   script_pyversion.exe[10872]     readvariablefile:设置字典中的项目：startwithadmin:False
+[2024/02/23_12:55:02.715]   极详   script_pyversion.exe[10872]     readvariablefile:更新动画......
+[2024/02/23_12:55:02.732]   极详   script_pyversion.exe[10872]     loadpercentui:更新动画，百分比：86.66666666666667，阶段：读取options_python.ini（13/15）
+[2024/02/23_12:55:02.759]   调试   script_pyversion.exe[10872]     readvariablefile:设置字典中的项目：checkfiles:False
+[2024/02/23_12:55:02.776]   极详   script_pyversion.exe[10872]     readvariablefile:更新动画......
+[2024/02/23_12:55:02.796]   极详   script_pyversion.exe[10872]     loadpercentui:更新动画，百分比：93.33333333333334，阶段：读取options_python.ini（14/15）
+[2024/02/23_12:55:02.830]   调试   script_pyversion.exe[10872]     readvariablefile:设置字典中的项目：noflashlight:False
+[2024/02/23_12:55:02.852]   极详   script_pyversion.exe[10872]     readvariablefile:更新动画......
+[2024/02/23_12:55:02.874]   极详   script_pyversion.exe[10872]     loadpercentui:更新动画，百分比：100.00000000000001，阶段：读取options_python.ini（15/15）
+[2024/02/23_12:55:02.902]   调试   script_pyversion.exe[10872]     readvariablefile:设置字典中的项目：defaultcolor:07
+[2024/02/23_12:55:02.920]   极详   script_pyversion.exe[10872]     readvariablefile:关闭文件......
+[2024/02/23_12:55:02.939]   调试   script_pyversion.exe[10872]     readvariablefile:顺利完成！
+[2024/02/23_12:55:02.957]   极详   script_pyversion.exe[10872]     loadpercentui:更新动画，百分比：100，阶段：解析数据（1/1）
+[2024/02/23_12:55:03.002]   信息   script_pyversion.exe[10872]     读取options_python.ini完毕，1.2410774230957031秒内读取了14条（11.280521053294851条/秒）
+[2024/02/23_12:55:03.037]   极详   script_pyversion.exe[10872]     loadpercentui:更新动画，百分比：100，阶段：更新启动进度（1/1）
+[2024/02/23_12:55:03.067]   信息   script_pyversion.exe[10872]     更新配置，此次启动不需要读取提示文本......
+[2024/02/23_12:55:03.084]   信息   script_pyversion.exe[10872]     更新配置，此次启动不会检查文件......
+[2024/02/23_12:55:03.111]   详细   script_pyversion.exe[10872]     options_python.ini中的项目数：14（占比100）
+[2024/02/23_12:55:03.139]   信息   script_pyversion.exe[10872]     logging为True，添加logging_sign(有了也没事)
+[2024/02/23_12:55:03.170]   信息   script_pyversion.exe[10872]     first_start_sign不存在，options_python.ini中firststart也为False，所以此次不为第一次启动。
+[2024/02/23_12:55:03.190]   信息   script_pyversion.exe[10872]     preloadtips=False，将会移除pre-load_tip_text_sign
+[2024/02/23_12:55:03.220]   极详   script_pyversion.exe[10872]     loadpercentui:更新动画，百分比：100，阶段：启动ADB服务（1/1）
+[2024/02/23_12:55:03.360]   调试   adb.exe[4628]                   runcommand:开始运行，类型为adb命令/一般命令拓展（未选择设备）。
+[2024/02/23_12:55:03.378]   调试   adb.exe[4628]                   runcommand:运行命令:[adb start-server]
+[2024/02/23_12:55:03.429]   输出   adb.exe[4628]                   	(无输出)
+[2024/02/23_12:55:03.448]   输出   adb.exe[4628]                   runcommand:-----------------------------------------
+[2024/02/23_12:55:03.466]   极详   script_pyversion.exe[10872]     loadpercentui:更新动画，百分比：100，阶段：启动完毕（1/1）
+[2024/02/23_12:55:03.494]   信息   script_pyversion.exe[10872]     启动完成！
+[2024/02/23_12:55:03.515]   信息   script_pyversion.exe[10872]     读取options_python.ini的速度：11.2805条/秒
+[2024/02/23_12:55:03.533]   信息   script_pyversion.exe[10872]     这速度算快的了
+[2024/02/23_12:55:03.568]   信息   script_pyversion.exe[10872]     在3秒后进入主菜单......
+[2024/02/23_12:55:06.635]   详细   script_pyversion.exe[10872]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:55:06.613，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：41，
+[2024/02/23_12:55:06.661]   详细   script_pyversion.exe[10872]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:55:06.696]   信息   script_pyversion.exe[10872]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:55:07.490]   信息   script_pyversion.exe[10872]     用户输入了[1]
+[2024/02/23_12:55:07.510]   信息   script_pyversion.exe[10872]     转向基础知识板块......
+[2024/02/23_12:55:07.529]   信息   script_pyversion.exe[10872]     进入了基础知识板块（1）。
+[2024/02/23_12:55:09.774]   信息   script_pyversion.exe[10872]     进入了基础知识板块（1）中的关于安装第三方（2）。
+[2024/02/23_12:55:09.797]   信息   script_pyversion.exe[10872]     展示第1页文本......
+[2024/02/23_12:55:10.453]   信息   script_pyversion.exe[10872]     展示第2页文本
+[2024/02/23_12:55:10.947]   信息   script_pyversion.exe[10872]     展示第3页文本......
+[2024/02/23_12:55:11.383]   信息   script_pyversion.exe[10872]     展示第4页文本......
+[2024/02/23_12:55:11.406]   信息   script_pyversion.exe[10872]     完成，将会在按下按键后返回主菜单。
+[2024/02/23_12:55:11.774]   信息   script_pyversion.exe[10872]     进入了基础知识板块（1）。
+[2024/02/23_12:55:13.183]   信息   script_pyversion.exe[10872]     返回上一级......
+[2024/02/23_12:55:13.208]   信息   script_pyversion.exe[10872]     将输入错误的次数重置为0
+[2024/02/23_12:55:13.270]   详细   script_pyversion.exe[10872]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:55:13.250，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：41，
+[2024/02/23_12:55:13.287]   详细   script_pyversion.exe[10872]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:55:13.317]   信息   script_pyversion.exe[10872]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:55:14.288]   信息   script_pyversion.exe[10872]     用户输入了[2]
+[2024/02/23_12:55:14.313]   信息   script_pyversion.exe[10872]     转向连接设备......
+[2024/02/23_12:55:14.335]   信息   script_pyversion.exe[10872]     进入了连接与检测设备板块（2）。
+[2024/02/23_12:55:17.306]   信息   script_pyversion.exe[10872]     进入了连接与检测设备板块（2）中的选择设备（3）。
+[2024/02/23_12:55:17.334]   信息   script_pyversion.exe[10872]     检测当前连接......
+[2024/02/23_12:55:17.485]   调试   adb.exe[4628]                   runcommand:开始运行，类型为adb命令/一般命令拓展（未选择设备）。
+[2024/02/23_12:55:17.507]   调试   adb.exe[4628]                   runcommand:运行命令:[adb devices]
+[2024/02/23_12:55:17.555]   输出   adb.exe[4628]                   	List of devices attached
+[2024/02/23_12:55:17.573]   输出   adb.exe[4628]                   	2ec699e	device
+[2024/02/23_12:55:17.591]   输出   adb.exe[4628]                   runcommand:-----------------------------------------
+[2024/02/23_12:55:17.608]   信息   script_pyversion.exe[10872]     只有一个ADB设备，不需要操作
+[2024/02/23_12:55:17.626]   信息   script_pyversion.exe[10872]     当前的ADB设备：2ec699e	device
+[2024/02/23_12:55:19.017]   信息   script_pyversion.exe[10872]     进入了连接与检测设备板块（2）。
+[2024/02/23_12:55:20.210]   信息   script_pyversion.exe[10872]     进入了连接与检测设备板块（2）中的检测当前连接（7）。
+[2024/02/23_12:55:20.233]   信息   script_pyversion.exe[10872]     在2秒后检测ADB设备......
+[2024/02/23_12:55:22.298]   信息   script_pyversion.exe[10872]     检测到设备2ec699e，状态：已连接
+[2024/02/23_12:55:22.330]   信息   script_pyversion.exe[10872]     连接正常！
+[2024/02/23_12:55:23.497]   信息   script_pyversion.exe[10872]     检测高通设备连接......
+[2024/02/23_12:55:23.827]   调试   lsusb.exe[未知]                   runcommand:开始运行，类型为adb命令/一般命令拓展（未选择设备）。
+[2024/02/23_12:55:23.849]   调试   lsusb.exe[未知]                   runcommand:运行命令:[lsusb]
+[2024/02/23_12:55:23.894]   输出   lsusb.exe[未知]                   	Qualcomm HS-USB MDM Diagnostics 90B8 (COM3)
+[2024/02/23_12:55:23.918]   输出   lsusb.exe[未知]                   runcommand:-----------------------------------------
+[2024/02/23_12:55:23.937]   信息   script_pyversion.exe[10872]     检测到的设备：Qualcomm HS-USB MDM Diagnostics 90B8 (COM3)
+[2024/02/23_12:55:23.957]   信息   script_pyversion.exe[10872]     检测到在90B8的设备
+[2024/02/23_12:55:23.979]   信息   script_pyversion.exe[10872]     将在按任意键后返回菜单......
+[2024/02/23_12:55:24.874]   信息   script_pyversion.exe[10872]     进入了连接与检测设备板块（2）。
+[2024/02/23_12:55:26.616]   信息   script_pyversion.exe[10872]     进入了连接与检测设备板块（2）中的查看设备信息（8）。
+[2024/02/23_12:55:26.629]   信息   script_pyversion.exe[10872]     获取设备基本信息......
+[2024/02/23_12:55:26.641]   调试   script_pyversion.exe[10872]     waitfordevice:等待设备连接......
+[2024/02/23_12:55:26.671]   调试   script_pyversion.exe[10872]     waitfordevice:已找到设备，开始执行......
+[2024/02/23_12:55:26.768]   调试   adb.exe[4628]                   runcommand:开始运行，类型为adb shell命令（未选择设备）。
+[2024/02/23_12:55:26.778]   调试   adb.exe[4628]                   runcommand:运行的shell命令:[ getprop ro.product.model]，写入[cache\running_shell_command.txt]
+[2024/02/23_12:55:26.790]   调试   adb.exe[4628]                   runcommand:运行命令:[adb shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/23_12:55:26.876]   输出   adb.exe[4628]                   runcommand:输出:
+[2024/02/23_12:55:26.888]   输出   adb.exe[4628]                   runcommand:-----------------------------------------
+[2024/02/23_12:55:26.905]   输出   adb.exe[4628]                   	Z12
+[2024/02/23_12:55:26.915]   输出   adb.exe[4628]                   runcommand:-----------------------------------------
+[2024/02/23_12:55:27.015]   调试   adb.exe[4628]                   runcommand:开始运行，类型为adb shell命令（未选择设备）。
+[2024/02/23_12:55:27.026]   调试   adb.exe[4628]                   runcommand:运行的shell命令:[ getprop ro.product.brand]，写入[cache\running_shell_command.txt]
+[2024/02/23_12:55:27.037]   调试   adb.exe[4628]                   runcommand:运行命令:[adb shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/23_12:55:27.116]   输出   adb.exe[4628]                   runcommand:输出:
+[2024/02/23_12:55:27.129]   输出   adb.exe[4628]                   runcommand:-----------------------------------------
+[2024/02/23_12:55:27.148]   输出   adb.exe[4628]                   	XTC
+[2024/02/23_12:55:27.160]   输出   adb.exe[4628]                   runcommand:-----------------------------------------
+[2024/02/23_12:55:27.258]   调试   adb.exe[4628]                   runcommand:开始运行，类型为adb shell命令（未选择设备）。
+[2024/02/23_12:55:27.274]   调试   adb.exe[4628]                   runcommand:运行的shell命令:[ getprop ro.product.current.softversion]，写入[cache\running_shell_command.txt]
+[2024/02/23_12:55:27.289]   调试   adb.exe[4628]                   runcommand:运行命令:[adb shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/23_12:55:27.381]   输出   adb.exe[4628]                   runcommand:输出:
+[2024/02/23_12:55:27.397]   输出   adb.exe[4628]                   runcommand:-----------------------------------------
+[2024/02/23_12:55:27.417]   输出   adb.exe[4628]                   	11.45.14
+[2024/02/23_12:55:27.432]   输出   adb.exe[4628]                   runcommand:-----------------------------------------
+[2024/02/23_12:55:27.538]   调试   adb.exe[4628]                   runcommand:开始运行，类型为adb shell命令（未选择设备）。
+[2024/02/23_12:55:27.551]   调试   adb.exe[4628]                   runcommand:运行的shell命令:[ getprop ro.build.version.release]，写入[cache\running_shell_command.txt]
+[2024/02/23_12:55:27.569]   调试   adb.exe[4628]                   runcommand:运行命令:[adb shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/23_12:55:27.655]   输出   adb.exe[4628]                   runcommand:输出:
+[2024/02/23_12:55:27.666]   输出   adb.exe[4628]                   runcommand:-----------------------------------------
+[2024/02/23_12:55:27.690]   输出   adb.exe[4628]                   	8.1.0
+[2024/02/23_12:55:27.711]   输出   adb.exe[4628]                   runcommand:-----------------------------------------
+[2024/02/23_12:55:27.806]   调试   adb.exe[4628]                   runcommand:开始运行，类型为adb shell命令（未选择设备）。
+[2024/02/23_12:55:27.819]   调试   adb.exe[4628]                   runcommand:运行的shell命令:[ getprop ro.build.version.sdk]，写入[cache\running_shell_command.txt]
+[2024/02/23_12:55:27.831]   调试   adb.exe[4628]                   runcommand:运行命令:[adb shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/23_12:55:27.915]   输出   adb.exe[4628]                   runcommand:输出:
+[2024/02/23_12:55:27.926]   输出   adb.exe[4628]                   runcommand:-----------------------------------------
+[2024/02/23_12:55:27.952]   输出   adb.exe[4628]                   	27
+[2024/02/23_12:55:27.965]   输出   adb.exe[4628]                   runcommand:-----------------------------------------
+[2024/02/23_12:55:27.976]   信息   script_pyversion.exe[10872]     当前获取的设备基本信息：设备型号：[Z12],设备厂商：[XTC],系统版本：[11.45.14],安卓版本：[8.1.0],安卓SDK：[27]
+[2024/02/23_12:55:27.990]   信息   script_pyversion.exe[10872]     版本号不错，和我的一样（bushi
+[2024/02/23_12:55:30.697]   信息   script_pyversion.exe[10872]     获取CPU信息......
+[2024/02/23_12:55:30.895]   调试   adb.exe[4628]                   runcommand:开始运行，类型为adb shell命令（未选择设备）。
+[2024/02/23_12:55:30.913]   调试   adb.exe[4628]                   runcommand:运行的shell命令:[ cat /proc/cpuinfo]，写入[cache\running_shell_command.txt]
+[2024/02/23_12:55:30.934]   调试   adb.exe[4628]                   runcommand:运行命令:[adb shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/23_12:55:31.034]   输出   adb.exe[4628]                   runcommand:输出:
+[2024/02/23_12:55:31.055]   输出   adb.exe[4628]                   runcommand:-----------------------------------------
+[2024/02/23_12:55:31.081]   输出   adb.exe[4628]                   	processor	: 0
+[2024/02/23_12:55:31.098]   输出   adb.exe[4628]                   	model name	: ARMv7 Processor rev 4 (v7l)
+[2024/02/23_12:55:31.117]   输出   adb.exe[4628]                   	BogoMIPS	: 38.40
+[2024/02/23_12:55:31.136]   输出   adb.exe[4628]                   	Features	: half thumb fastmult vfp edsp neon vfpv3 tls vfpv4 idiva idivt vfpd32 lpae evtstrm aes pmull sha1 sha2 crc32 
+[2024/02/23_12:55:31.154]   输出   adb.exe[4628]                   	CPU implementer	: 0x41
+[2024/02/23_12:55:31.171]   输出   adb.exe[4628]                   	CPU architecture: 7
+[2024/02/23_12:55:31.190]   输出   adb.exe[4628]                   	CPU variant	: 0x0
+[2024/02/23_12:55:31.208]   输出   adb.exe[4628]                   	CPU part	: 0xd03
+[2024/02/23_12:55:31.227]   输出   adb.exe[4628]                   	CPU revision	: 4
+[2024/02/23_12:55:31.245]   输出   adb.exe[4628]                   	
+[2024/02/23_12:55:31.264]   输出   adb.exe[4628]                   	processor	: 1
+[2024/02/23_12:55:31.285]   输出   adb.exe[4628]                   	model name	: ARMv7 Processor rev 4 (v7l)
+[2024/02/23_12:55:31.305]   输出   adb.exe[4628]                   	BogoMIPS	: 38.40
+[2024/02/23_12:55:31.324]   输出   adb.exe[4628]                   	Features	: half thumb fastmult vfp edsp neon vfpv3 tls vfpv4 idiva idivt vfpd32 lpae evtstrm aes pmull sha1 sha2 crc32 
+[2024/02/23_12:55:31.341]   输出   adb.exe[4628]                   	CPU implementer	: 0x41
+[2024/02/23_12:55:31.364]   输出   adb.exe[4628]                   	CPU architecture: 7
+[2024/02/23_12:55:31.385]   输出   adb.exe[4628]                   	CPU variant	: 0x0
+[2024/02/23_12:55:31.403]   输出   adb.exe[4628]                   	CPU part	: 0xd03
+[2024/02/23_12:55:31.423]   输出   adb.exe[4628]                   	CPU revision	: 4
+[2024/02/23_12:55:31.443]   输出   adb.exe[4628]                   	
+[2024/02/23_12:55:31.464]   输出   adb.exe[4628]                   	processor	: 2
+[2024/02/23_12:55:31.482]   输出   adb.exe[4628]                   	model name	: ARMv7 Processor rev 4 (v7l)
+[2024/02/23_12:55:31.512]   输出   adb.exe[4628]                   	BogoMIPS	: 38.40
+[2024/02/23_12:55:31.533]   输出   adb.exe[4628]                   	Features	: half thumb fastmult vfp edsp neon vfpv3 tls vfpv4 idiva idivt vfpd32 lpae evtstrm aes pmull sha1 sha2 crc32 
+[2024/02/23_12:55:31.558]   输出   adb.exe[4628]                   	CPU implementer	: 0x41
+[2024/02/23_12:55:31.580]   输出   adb.exe[4628]                   	CPU architecture: 7
+[2024/02/23_12:55:31.600]   输出   adb.exe[4628]                   	CPU variant	: 0x0
+[2024/02/23_12:55:31.619]   输出   adb.exe[4628]                   	CPU part	: 0xd03
+[2024/02/23_12:55:31.639]   输出   adb.exe[4628]                   	CPU revision	: 4
+[2024/02/23_12:55:31.660]   输出   adb.exe[4628]                   	
+[2024/02/23_12:55:31.682]   输出   adb.exe[4628]                   	processor	: 3
+[2024/02/23_12:55:31.703]   输出   adb.exe[4628]                   	model name	: ARMv7 Processor rev 4 (v7l)
+[2024/02/23_12:55:31.723]   输出   adb.exe[4628]                   	BogoMIPS	: 38.40
+[2024/02/23_12:55:31.744]   输出   adb.exe[4628]                   	Features	: half thumb fastmult vfp edsp neon vfpv3 tls vfpv4 idiva idivt vfpd32 lpae evtstrm aes pmull sha1 sha2 crc32 
+[2024/02/23_12:55:31.767]   输出   adb.exe[4628]                   	CPU implementer	: 0x41
+[2024/02/23_12:55:31.788]   输出   adb.exe[4628]                   	CPU architecture: 7
+[2024/02/23_12:55:31.806]   输出   adb.exe[4628]                   	CPU variant	: 0x0
+[2024/02/23_12:55:31.824]   输出   adb.exe[4628]                   	CPU part	: 0xd03
+[2024/02/23_12:55:31.842]   输出   adb.exe[4628]                   	CPU revision	: 4
+[2024/02/23_12:55:31.860]   输出   adb.exe[4628]                   	
+[2024/02/23_12:55:31.878]   输出   adb.exe[4628]                   	Hardware	: Qualcomm Technologies, Inc SDM429W
+[2024/02/23_12:55:31.897]   输出   adb.exe[4628]                   	Revision	: 0000
+[2024/02/23_12:55:31.916]   输出   adb.exe[4628]                   	Serial		: 0000000000000000
+[2024/02/23_12:55:31.935]   输出   adb.exe[4628]                   runcommand:-----------------------------------------
+[2024/02/23_12:55:32.105]   调试   adb.exe[4628]                   runcommand:开始运行，类型为adb shell命令（未选择设备）。
+[2024/02/23_12:55:32.125]   调试   adb.exe[4628]                   runcommand:运行的shell命令:[ getprop ro.product.cpu.abilist]，写入[cache\running_shell_command.txt]
+[2024/02/23_12:55:32.143]   调试   adb.exe[4628]                   runcommand:运行命令:[adb shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/23_12:55:32.249]   输出   adb.exe[4628]                   runcommand:输出:
+[2024/02/23_12:55:32.271]   输出   adb.exe[4628]                   runcommand:-----------------------------------------
+[2024/02/23_12:55:32.304]   输出   adb.exe[4628]                   	armeabi-v7a,armeabi
+[2024/02/23_12:55:32.326]   输出   adb.exe[4628]                   runcommand:-----------------------------------------
+[2024/02/23_12:55:32.465]   调试   adb.exe[4628]                   runcommand:开始运行，类型为adb shell命令（未选择设备）。
+[2024/02/23_12:55:32.480]   调试   adb.exe[4628]                   runcommand:运行的shell命令:[ dumpsys cpuinfo]，写入[cache\running_shell_command.txt]
+[2024/02/23_12:55:32.502]   调试   adb.exe[4628]                   runcommand:运行命令:[adb shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/23_12:55:32.653]   输出   adb.exe[4628]                   runcommand:输出:
+[2024/02/23_12:55:32.671]   输出   adb.exe[4628]                   runcommand:-----------------------------------------
+[2024/02/23_12:55:32.703]   输出   adb.exe[4628]                   	Load: 1.02 / 1.02 / 1.26
+[2024/02/23_12:55:32.725]   输出   adb.exe[4628]                   	CPU usage from 412409ms to 110584ms ago (2024-02-23 12:48:39.793 to 2024-02-23 12:53:41.618) with 99% awake:
+[2024/02/23_12:55:32.749]   输出   adb.exe[4628]                   	  1% 1270/system_server: 0.7% user + 0.3% kernel / faults: 4966 minor 8 major
+[2024/02/23_12:55:32.772]   输出   adb.exe[4628]                   	  0.8% 606/super_log: 0.1% user + 0.7% kernel / faults: 78 minor
+[2024/02/23_12:55:32.792]   输出   adb.exe[4628]                   	  0.6% 2783/com.xtc.i3launcher: 0.4% user + 0.2% kernel / faults: 2744 minor 8 major
+[2024/02/23_12:55:32.819]   输出   adb.exe[4628]                   	  0.1% 861/msm_irqbalance: 0% user + 0.1% kernel / faults: 2313 minor
+[2024/02/23_12:55:32.848]   输出   adb.exe[4628]                   	  0.1% 13063/com.xtc.moment: 0% user + 0% kernel / faults: 3376 minor 638 major
+[2024/02/23_12:55:32.866]   输出   adb.exe[4628]                   	  0.1% 620/android.hardware.wifi@1.0-service: 0% user + 0% kernel / faults: 5728 minor
+[2024/02/23_12:55:32.884]   输出   adb.exe[4628]                   	  0.1% 396/logd: 0% user + 0% kernel / faults: 62 minor
+[2024/02/23_12:55:32.902]   输出   adb.exe[4628]                   	  0% 6604/com.xtc.watch: 0% user + 0% kernel / faults: 2086 minor 320 major
+[2024/02/23_12:55:32.919]   输出   adb.exe[4628]                   	  0.1% 314/mmc-cmdqd/0: 0% user + 0.1% kernel
+[2024/02/23_12:55:32.938]   输出   adb.exe[4628]                   	  0% 6684/com.xtc.watch:push: 0% user + 0% kernel / faults: 3127 minor 238 major
+[2024/02/23_12:55:32.956]   输出   adb.exe[4628]                   	  0% 2532/VosMCThread: 0% user + 0% kernel
+[2024/02/23_12:55:32.976]   输出   adb.exe[4628]                   	  0% 2972/com.xtc.i3launcher:push: 0% user + 0% kernel / faults: 1435 minor 170 major
+[2024/02/23_12:55:32.995]   输出   adb.exe[4628]                   	  0% 17057/kworker/u8:1: 0% user + 0% kernel
+[2024/02/23_12:55:33.013]   输出   adb.exe[4628]                   	  0% 2534/VosRXThread: 0% user + 0% kernel
+[2024/02/23_12:55:33.030]   输出   adb.exe[4628]                   	  0% 365/ueventd: 0% user + 0% kernel / faults: 107 minor
+[2024/02/23_12:55:33.048]   输出   adb.exe[4628]                   	  0% 6/ksoftirqd/0: 0% user + 0% kernel
+[2024/02/23_12:55:33.068]   输出   adb.exe[4628]                   	  0% 739/rild: 0% user + 0% kernel / faults: 217 minor 6 major
+[2024/02/23_12:55:33.089]   输出   adb.exe[4628]                   	  0% 2559/wlan_logging_th: 0% user + 0% kernel
+[2024/02/23_12:55:33.109]   输出   adb.exe[4628]                   	  0% 17082/kworker/0:0: 0% user + 0% kernel
+[2024/02/23_12:55:33.131]   输出   adb.exe[4628]                   	  0% 639/lmkd: 0% user + 0% kernel / faults: 2 minor
+[2024/02/23_12:55:33.153]   输出   adb.exe[4628]                   	  0% 2504/com.android.phone: 0% user + 0% kernel / faults: 914 minor 4 major
+[2024/02/23_12:55:33.174]   输出   adb.exe[4628]                   	  0% 7/rcu_preempt: 0% user + 0% kernel
+[2024/02/23_12:55:33.195]   输出   adb.exe[4628]                   	  0% 255/irq/262-4-0024: 0% user + 0% kernel
+[2024/02/23_12:55:33.216]   输出   adb.exe[4628]                   	  0% 631/healthd: 0% user + 0% kernel / faults: 501 minor
+[2024/02/23_12:55:33.235]   输出   adb.exe[4628]                   	  0% 2746/sugov:0: 0% user + 0% kernel
+[2024/02/23_12:55:33.264]   输出   adb.exe[4628]                   	  0% 3209/com.baidu.input.xtcime: 0% user + 0% kernel / faults: 38 minor 5 major
+[2024/02/23_12:55:33.284]   输出   adb.exe[4628]                   	  0% 736/wificond: 0% user + 0% kernel / faults: 1 minor
+[2024/02/23_12:55:33.311]   输出   adb.exe[4628]                   	  0% 12138/kworker/1:2: 0% user + 0% kernel
+[2024/02/23_12:55:33.339]   输出   adb.exe[4628]                   	  0% 14939/kworker/0:4: 0% user + 0% kernel
+[2024/02/23_12:55:33.362]   输出   adb.exe[4628]                   	  0% 26/ksoftirqd/2: 0% user + 0% kernel
+[2024/02/23_12:55:33.381]   输出   adb.exe[4628]                   	  0% 14575/kworker/2:1: 0% user + 0% kernel
+[2024/02/23_12:55:33.400]   输出   adb.exe[4628]                   	  0% 10/rcuop/0: 0% user + 0% kernel
+[2024/02/23_12:55:33.423]   输出   adb.exe[4628]                   	  0% 18/ksoftirqd/1: 0% user + 0% kernel
+[2024/02/23_12:55:33.443]   输出   adb.exe[4628]                   	  0% 3406/com.xtc.weichat: 0% user + 0% kernel / faults: 134 minor
+[2024/02/23_12:55:33.464]   输出   adb.exe[4628]                   	  0% 34/ksoftirqd/3: 0% user + 0% kernel
+[2024/02/23_12:55:33.481]   输出   adb.exe[4628]                   	  0% 29/rcuop/2: 0% user + 0% kernel
+[2024/02/23_12:55:33.500]   输出   adb.exe[4628]                   	  0% 13935/kworker/3:2: 0% user + 0% kernel
+[2024/02/23_12:55:33.537]   输出   adb.exe[4628]                   	  0% 85/kswapd0: 0% user + 0% kernel
+[2024/02/23_12:55:33.561]   输出   adb.exe[4628]                   	  0% 14070/kworker/u8:10: 0% user + 0% kernel
+[2024/02/23_12:55:33.583]   输出   adb.exe[4628]                   	  0% 17437/kworker/0:3: 0% user + 0% kernel
+[2024/02/23_12:55:33.604]   输出   adb.exe[4628]                   	  0% 37/rcuop/3: 0% user + 0% kernel
+[2024/02/23_12:55:33.624]   输出   adb.exe[4628]                   	  0% 42/kworker/0:1: 0% user + 0% kernel
+[2024/02/23_12:55:33.643]   输出   adb.exe[4628]                   	  0% 310/irq/83-7824900.: 0% user + 0% kernel
+[2024/02/23_12:55:33.665]   输出   adb.exe[4628]                   	  0% 382/jbd2/mmcblk0p57: 0% user + 0% kernel
+[2024/02/23_12:55:33.687]   输出   adb.exe[4628]                   	  0% 397/servicemanager: 0% user + 0% kernel / faults: 90 minor
+[2024/02/23_12:55:33.708]   输出   adb.exe[4628]                   	  0% 771/lhd: 0% user + 0% kernel / faults: 1 minor
+[2024/02/23_12:55:33.730]   输出   adb.exe[4628]                   	  0% 870/ipacm: 0% user + 0% kernel / faults: 51 minor
+[2024/02/23_12:55:33.749]   输出   adb.exe[4628]                   	  0% 2430/com.android.bluetooth: 0% user + 0% kernel / faults: 109 minor 1 major
+[2024/02/23_12:55:33.772]   输出   adb.exe[4628]                   	  0% 15833/kworker/1:1: 0% user + 0% kernel
+[2024/02/23_12:55:33.795]   输出   adb.exe[4628]                   	  0% 17105/com.xtc.systemupdate_i11: 0% user + 0% kernel / faults: 100 minor 67 major
+[2024/02/23_12:55:33.819]   输出   adb.exe[4628]                   	  0% 17173/kworker/u9:2: 0% user + 0% kernel
+[2024/02/23_12:55:33.842]   输出   adb.exe[4628]                   	  0% 13/migration/0: 0% user + 0% kernel
+[2024/02/23_12:55:33.864]   输出   adb.exe[4628]                   	  0% 21/rcuop/1: 0% user + 0% kernel
+[2024/02/23_12:55:33.908]   输出   adb.exe[4628]                   	  0% 336/irq/412-ima-rdy: 0% user + 0% kernel
+[2024/02/23_12:55:33.932]   输出   adb.exe[4628]                   	  0% 341/core_ctl/0: 0% user + 0% kernel
+[2024/02/23_12:55:33.954]   输出   adb.exe[4628]                   	  0% 393/jbd2/mmcblk0p24: 0% user + 0% kernel
+[2024/02/23_12:55:33.975]   输出   adb.exe[4628]                   	  0% 428/vold: 0% user + 0% kernel / faults: 42 minor
+[2024/02/23_12:55:33.998]   输出   adb.exe[4628]                   	  0% 497/netd: 0% user + 0% kernel / faults: 26 minor 3 major
+[2024/02/23_12:55:34.020]   输出   adb.exe[4628]                   	  0% 609/android.hardware.bluetooth@1.0-service-qti: 0% user + 0% kernel / faults: 5 minor
+[2024/02/23_12:55:34.038]   输出   adb.exe[4628]                   	  0% 619/android.hardware.usb@1.0-service: 0% user + 0% kernel / faults: 30 minor
+[2024/02/23_12:55:34.059]   输出   adb.exe[4628]                   	  0% 630/vendor.xtc.hardware.gnss2@1.0-service: 0% user + 0% kernel / faults: 112 minor 1 major
+[2024/02/23_12:55:34.081]   输出   adb.exe[4628]                   	  0% 733/storaged: 0% user + 0% kernel / faults: 49 minor 2 major
+[2024/02/23_12:55:34.105]   输出   adb.exe[4628]                   	  0% 2530/VosWDThread: 0% user + 0% kernel
+[2024/02/23_12:55:34.126]   输出   adb.exe[4628]                   	  0% 2533/VosTXThread: 0% user + 0% kernel
+[2024/02/23_12:55:34.146]   输出   adb.exe[4628]                   	  0% 2598/wpa_supplicant: 0% user + 0% kernel / faults: 1 minor
+[2024/02/23_12:55:34.165]   输出   adb.exe[4628]                   	  0% 2658/com.qualcomm.qcrilmsgtunnel: 0% user + 0% kernel / faults: 50 minor 11 major
+[2024/02/23_12:55:34.188]   输出   adb.exe[4628]                   	  0% 12368/kworker/2:3: 0% user + 0% kernel
+[2024/02/23_12:55:34.207]   输出   adb.exe[4628]                   	  0% 17116/com.xtc.setting: 0% user + 0% kernel / faults: 155 minor 71 major
+[2024/02/23_12:55:34.226]   输出   adb.exe[4628]                   	  0% 17387/kworker/3:3: 0% user + 0% kernel
+[2024/02/23_12:55:34.245]   输出   adb.exe[4628]                   	 +0% 17470/kworker/2:0: 0% user + 0% kernel
+[2024/02/23_12:55:34.265]   输出   adb.exe[4628]                   	 +0% 17472/kworker/u8:0: 0% user + 0% kernel
+[2024/02/23_12:55:34.284]   输出   adb.exe[4628]                   	 +0% 17556/kworker/1:0: 0% user + 0% kernel
+[2024/02/23_12:55:34.306]   输出   adb.exe[4628]                   	1.6% TOTAL: 0.4% user + 0.5% kernel + 0.3% iowait + 0.1% irq + 0% softirq
+[2024/02/23_12:55:34.328]   输出   adb.exe[4628]                   runcommand:-----------------------------------------
+[2024/02/23_12:55:35.133]   信息   script_pyversion.exe[10872]     当前获取的信息：CPU名称/厂商：[ Qualcomm Technologies, Inc SDM429W],CPU核心数：[4],CPU使用量：[armeabi-v7a,armeabi],CPU支持的ABI：[1.6%]
+[2024/02/23_12:55:35.158]   信息   script_pyversion.exe[10872]     获取内存信息......
+[2024/02/23_12:55:35.330]   调试   adb.exe[4628]                   runcommand:开始运行，类型为adb shell命令（未选择设备）。
+[2024/02/23_12:55:35.353]   调试   adb.exe[4628]                   runcommand:运行的shell命令:[ cat /proc/meminfo]，写入[cache\running_shell_command.txt]
+[2024/02/23_12:55:35.371]   调试   adb.exe[4628]                   runcommand:运行命令:[adb shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/23_12:55:35.470]   输出   adb.exe[4628]                   runcommand:输出:
+[2024/02/23_12:55:35.499]   输出   adb.exe[4628]                   runcommand:-----------------------------------------
+[2024/02/23_12:55:35.533]   输出   adb.exe[4628]                   	MemTotal:         894172 kB
+[2024/02/23_12:55:35.554]   输出   adb.exe[4628]                   	MemFree:           36124 kB
+[2024/02/23_12:55:35.575]   输出   adb.exe[4628]                   	MemAvailable:     345096 kB
+[2024/02/23_12:55:35.597]   输出   adb.exe[4628]                   	SwapTotal:        991224 kB
+[2024/02/23_12:55:35.619]   输出   adb.exe[4628]                   	SwapFree:         804200 kB
+[2024/02/23_12:55:35.640]   输出   adb.exe[4628]                   	Buffers:            8100 kB
+[2024/02/23_12:55:35.662]   输出   adb.exe[4628]                   	Cached:           301508 kB
+[2024/02/23_12:55:35.682]   输出   adb.exe[4628]                   	SwapCached:        19580 kB
+[2024/02/23_12:55:35.702]   输出   adb.exe[4628]                   	Active:           291796 kB
+[2024/02/23_12:55:35.719]   输出   adb.exe[4628]                   	Inactive:         308340 kB
+[2024/02/23_12:55:35.738]   输出   adb.exe[4628]                   	Active(anon):     139900 kB
+[2024/02/23_12:55:35.762]   输出   adb.exe[4628]                   	Inactive(anon):   158484 kB
+[2024/02/23_12:55:35.787]   输出   adb.exe[4628]                   	Active(file):     151896 kB
+[2024/02/23_12:55:35.813]   输出   adb.exe[4628]                   	Inactive(file):   149856 kB
+[2024/02/23_12:55:35.835]   输出   adb.exe[4628]                   	Unevictable:         320 kB
+[2024/02/23_12:55:35.856]   输出   adb.exe[4628]                   	Mlocked:             320 kB
+[2024/02/23_12:55:35.876]   输出   adb.exe[4628]                   	HighTotal:        315392 kB
+[2024/02/23_12:55:35.895]   输出   adb.exe[4628]                   	HighFree:           2808 kB
+[2024/02/23_12:55:35.913]   输出   adb.exe[4628]                   	LowTotal:         578780 kB
+[2024/02/23_12:55:35.930]   输出   adb.exe[4628]                   	LowFree:           33316 kB
+[2024/02/23_12:55:35.947]   输出   adb.exe[4628]                   	Dirty:                12 kB
+[2024/02/23_12:55:35.965]   输出   adb.exe[4628]                   	Writeback:             0 kB
+[2024/02/23_12:55:35.983]   输出   adb.exe[4628]                   	AnonPages:        283964 kB
+[2024/02/23_12:55:36.011]   输出   adb.exe[4628]                   	Mapped:           164812 kB
+[2024/02/23_12:55:36.044]   输出   adb.exe[4628]                   	Shmem:              7804 kB
+[2024/02/23_12:55:36.080]   输出   adb.exe[4628]                   	Slab:              81020 kB
+[2024/02/23_12:55:36.104]   输出   adb.exe[4628]                   	SReclaimable:      26872 kB
+[2024/02/23_12:55:36.124]   输出   adb.exe[4628]                   	SUnreclaim:        54148 kB
+[2024/02/23_12:55:36.144]   输出   adb.exe[4628]                   	KernelStack:       12768 kB
+[2024/02/23_12:55:36.168]   输出   adb.exe[4628]                   	PageTables:        20240 kB
+[2024/02/23_12:55:36.190]   输出   adb.exe[4628]                   	NFS_Unstable:          0 kB
+[2024/02/23_12:55:36.209]   输出   adb.exe[4628]                   	Bounce:                0 kB
+[2024/02/23_12:55:36.228]   输出   adb.exe[4628]                   	WritebackTmp:          0 kB
+[2024/02/23_12:55:36.246]   输出   adb.exe[4628]                   	CommitLimit:     1438308 kB
+[2024/02/23_12:55:36.265]   输出   adb.exe[4628]                   	Committed_AS:   19156856 kB
+[2024/02/23_12:55:36.282]   输出   adb.exe[4628]                   	VmallocTotal:     429056 kB
+[2024/02/23_12:55:36.300]   输出   adb.exe[4628]                   	VmallocUsed:           0 kB
+[2024/02/23_12:55:36.319]   输出   adb.exe[4628]                   	VmallocChunk:          0 kB
+[2024/02/23_12:55:36.335]   输出   adb.exe[4628]                   	CmaTotal:          65536 kB
+[2024/02/23_12:55:36.354]   输出   adb.exe[4628]                   	CmaFree:             280 kB
+[2024/02/23_12:55:36.370]   输出   adb.exe[4628]                   runcommand:-----------------------------------------
+[2024/02/23_12:55:36.527]   调试   adb.exe[4628]                   runcommand:开始运行，类型为adb shell命令（未选择设备）。
+[2024/02/23_12:55:36.553]   调试   adb.exe[4628]                   runcommand:运行的shell命令:[ df /]，写入[cache\running_shell_command.txt]
+[2024/02/23_12:55:36.574]   调试   adb.exe[4628]                   runcommand:运行命令:[adb shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/23_12:55:36.702]   输出   adb.exe[4628]                   runcommand:输出:
+[2024/02/23_12:55:36.720]   输出   adb.exe[4628]                   runcommand:-----------------------------------------
+[2024/02/23_12:55:36.749]   输出   adb.exe[4628]                   	Filesystem     1K-blocks Used Available Use% Mounted on
+[2024/02/23_12:55:36.767]   输出   adb.exe[4628]                   	rootfs            402648 3624    399024   1% /
+[2024/02/23_12:55:36.785]   输出   adb.exe[4628]                   runcommand:-----------------------------------------
+[2024/02/23_12:55:36.965]   调试   adb.exe[4628]                   runcommand:开始运行，类型为adb shell命令（未选择设备）。
+[2024/02/23_12:55:36.985]   调试   adb.exe[4628]                   runcommand:运行的shell命令:[ df /sdcard]，写入[cache\running_shell_command.txt]
+[2024/02/23_12:55:37.002]   调试   adb.exe[4628]                   runcommand:运行命令:[adb shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/23_12:55:37.142]   输出   adb.exe[4628]                   runcommand:输出:
+[2024/02/23_12:55:37.167]   输出   adb.exe[4628]                   runcommand:-----------------------------------------
+[2024/02/23_12:55:37.199]   输出   adb.exe[4628]                   	Filesystem     1K-blocks     Used Available Use% Mounted on
+[2024/02/23_12:55:37.221]   输出   adb.exe[4628]                   	/data/media     27200064 12641056  14559008  47% /mnt/runtime/write/emulated
+[2024/02/23_12:55:37.243]   输出   adb.exe[4628]                   runcommand:-----------------------------------------
+[2024/02/23_12:55:37.266]   信息   script_pyversion.exe[10872]     当前获取的内存信息：
+[2024/02/23_12:55:37.286]   信息   script_pyversion.exe[10872]     运行内存：已用536.21MB/可用337.01MB/总共873.21MB(剩余38.59%)
+[2024/02/23_12:55:37.304]   信息   script_pyversion.exe[10872]     交换空间：已用182.64MB/可用785.35MB/总共967.99MB(剩余81.13%)
+[2024/02/23_12:55:37.327]   信息   script_pyversion.exe[10872]     根目录：已用3.54MB/可用389.67MB/总共393.21MB(剩余99.1%)
+[2024/02/23_12:55:37.346]   信息   script_pyversion.exe[10872]     存储空间：已用12344.78MB/可用14217.78MB/总共26562.56MB(剩余53.53%)
+[2024/02/23_12:55:38.987]   调试   adb.exe[4628]                   runcommand:开始运行，类型为adb shell命令（未选择设备）。
+[2024/02/23_12:55:39.005]   调试   adb.exe[4628]                   runcommand:运行的shell命令:[ dumpsys battery]，写入[cache\running_shell_command.txt]
+[2024/02/23_12:55:39.024]   调试   adb.exe[4628]                   runcommand:运行命令:[adb shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/23_12:55:39.136]   输出   adb.exe[4628]                   runcommand:输出:
+[2024/02/23_12:55:39.164]   输出   adb.exe[4628]                   runcommand:-----------------------------------------
+[2024/02/23_12:55:39.200]   输出   adb.exe[4628]                   	Current Battery Service state:
+[2024/02/23_12:55:39.223]   输出   adb.exe[4628]                   	  AC powered: false
+[2024/02/23_12:55:39.247]   输出   adb.exe[4628]                   	  USB powered: true
+[2024/02/23_12:55:39.270]   输出   adb.exe[4628]                   	  Wireless powered: false
+[2024/02/23_12:55:39.292]   输出   adb.exe[4628]                   	  Max charging current: 50000
+[2024/02/23_12:55:39.311]   输出   adb.exe[4628]                   	  Max charging voltage: 5000000
+[2024/02/23_12:55:39.331]   输出   adb.exe[4628]                   	  Charge counter: 687670
+[2024/02/23_12:55:39.350]   输出   adb.exe[4628]                   	  status: 2
+[2024/02/23_12:55:39.371]   输出   adb.exe[4628]                   	  health: 2
+[2024/02/23_12:55:39.392]   输出   adb.exe[4628]                   	  present: true
+[2024/02/23_12:55:39.413]   输出   adb.exe[4628]                   	  level: 94
+[2024/02/23_12:55:39.432]   输出   adb.exe[4628]                   	  scale: 100
+[2024/02/23_12:55:39.451]   输出   adb.exe[4628]                   	  voltage: 4296
+[2024/02/23_12:55:39.470]   输出   adb.exe[4628]                   	  temperature: 267
+[2024/02/23_12:55:39.488]   输出   adb.exe[4628]                   	  technology: Li-ion
+[2024/02/23_12:55:39.507]   输出   adb.exe[4628]                   runcommand:-----------------------------------------
+[2024/02/23_12:55:39.527]   信息   script_pyversion.exe[10872]     获电池取信息......
+[2024/02/23_12:55:39.559]   信息   script_pyversion.exe[10872]     电池正在进行直流充电。
+[2024/02/23_12:55:39.579]   信息   script_pyversion.exe[10872]     电池当前的电量：94/100
+[2024/02/23_12:55:39.598]   信息   script_pyversion.exe[10872]     电池的状态良好。
+[2024/02/23_12:55:39.623]   信息   script_pyversion.exe[10872]     电池当前温度为26.7摄氏度。
+[2024/02/23_12:55:39.641]   信息   script_pyversion.exe[10872]     电池当前的电压为4.296V。
+[2024/02/23_12:55:40.483]   信息   script_pyversion.exe[10872]     进入了连接与检测设备板块（2）。
+[2024/02/23_12:55:41.663]   信息   script_pyversion.exe[10872]     返回上一级......
+[2024/02/23_12:55:41.687]   信息   script_pyversion.exe[10872]     将输入错误的次数重置为0
+[2024/02/23_12:55:41.749]   详细   script_pyversion.exe[10872]     loadmainmemu:加载菜单，数据：加载时间：2024/02/23_12:55:41.728，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：41，
+[2024/02/23_12:55:41.774]   详细   script_pyversion.exe[10872]     loadmainmemu:连接设备：['2ec699e'],特殊事件：[]
+[2024/02/23_12:55:41.815]   信息   script_pyversion.exe[10872]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/23_12:55:43.525]   信息   script_pyversion.exe[10872]     用户输入了[3]
+[2024/02/23_12:55:43.553]   信息   script_pyversion.exe[10872]     进入了安装应用板块（3）。
+[2024/02/23_12:55:43.581]   信息   script_pyversion.exe[10872]     请求用户输入路径......
+[2024/02/23_12:56:03.431]   信息   script_pyversion.exe[10872]     获得的路径：'e:\编程\小天才破解\apk文件\WearOS 工具箱_2.0.6.apk'
+[2024/02/23_12:56:03.457]   信息   script_pyversion.exe[10872]     复制文件到cache\current_installation.apk......
+[2024/02/23_12:56:03.539]   输出   script_pyversion.exe[10872]     runcommand:运行一般windows命令[copy "e:\编程\小天才破解\apk文件\WearOS 工具箱_2.0.6.apk" cache\current_installation.apk]......
+[2024/02/23_12:56:03.565]   输出   script_pyversion.exe[10872]     runcommand:输出

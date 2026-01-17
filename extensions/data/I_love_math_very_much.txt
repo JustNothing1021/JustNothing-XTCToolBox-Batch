@@ -1,0 +1,5 @@
+name=每日一算（测试）
+author=真的啥也不是啊
+version=debug-1.0.1
+force_start_mode=0
+description=给某些数学不好的人做着玩玩

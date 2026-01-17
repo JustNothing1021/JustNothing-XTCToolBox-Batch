@@ -1,0 +1,5 @@
+name=开启右键命令提示符组件
+author=真的啥也不是啊转载（不记得原作者了）
+force_start_mode=1
+version=1.0.0
+description=这个好用，可以直接右键在当前鼠标所在的文件夹打开cmd，整活必备

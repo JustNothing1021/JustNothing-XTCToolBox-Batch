@@ -1,0 +1,5 @@
+name=安装高通驱动
+author=真的啥也不是啊（转载）
+version=1.0.0
+force_start_mode=1
+description=打开之后会弹出一个窗口，按照以下步骤操作：点击右下角的Next，再点击一次新窗口中的Next，然后点击窗口左边的I accept....（后边一大串）的选项，再点击Next，点击Install，如果弹出来一个安装驱动的窗口（可能会有5次）就点击安装，这样就能安装高通驱动了！

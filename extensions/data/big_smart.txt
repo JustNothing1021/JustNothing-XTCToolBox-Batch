@@ -1,0 +1,5 @@
+name=大聪明牌计算器
+author=十三怀旧
+version=1.0.0（debug）
+force_start_mode=1
+description=一个充满“智慧”的计算器

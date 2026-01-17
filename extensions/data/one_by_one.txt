@@ -1,0 +1,4 @@
+name=一个一个（？）
+author=十三怀旧
+version=1.0.0（debug）
+description=不知道干啥的（真的啥也不是啊写的配置）

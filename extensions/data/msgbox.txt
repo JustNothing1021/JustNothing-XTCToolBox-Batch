@@ -1,0 +1,5 @@
+name=Msgbox教学
+author=真的啥也不是啊
+version=1.1.0
+force_start_mode=1
+description=一个教学VBScript中的Msgbox指令的用法的简单VBS脚本。有兴趣玩玩的话可以打开extensions文件夹，右键点击msgbox.vbs并编辑来研究研究。

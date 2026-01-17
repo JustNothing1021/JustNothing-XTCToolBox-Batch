@@ -1,0 +1,2565 @@
+Activity Resolver Table:
+  Full MIME Types:
+      */*:
+        4eda833 com.xtc.i3launcher/leakcanary.internal.activity.LeakActivity filter fa06b41
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "file"
+          Scheme: "content"
+          Authority: "": -1 WILD
+          Path: "PatternMatcher{GLOB: .*\.hprof}"
+          Path: "PatternMatcher{GLOB: .*\..*\.hprof}"
+          Path: "PatternMatcher{GLOB: .*\..*\..*\.hprof}"
+          Path: "PatternMatcher{GLOB: .*\..*\..*\..*\.hprof}"
+          Path: "PatternMatcher{GLOB: .*\..*\..*\..*\..*\.hprof}"
+          Path: "PatternMatcher{GLOB: .*\..*\..*\..*\..*\..*\.hprof}"
+          Path: "PatternMatcher{GLOB: .*\..*\..*\..*\..*\..*\..*\.hprof}"
+          Type: "*"
+          mPriority=0, mHasPartialTypes=true
+
+  Wild MIME Types:
+      *:
+        4eda833 com.xtc.i3launcher/leakcanary.internal.activity.LeakActivity filter fa06b41
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "file"
+          Scheme: "content"
+          Authority: "": -1 WILD
+          Path: "PatternMatcher{GLOB: .*\.hprof}"
+          Path: "PatternMatcher{GLOB: .*\..*\.hprof}"
+          Path: "PatternMatcher{GLOB: .*\..*\..*\.hprof}"
+          Path: "PatternMatcher{GLOB: .*\..*\..*\..*\.hprof}"
+          Path: "PatternMatcher{GLOB: .*\..*\..*\..*\..*\.hprof}"
+          Path: "PatternMatcher{GLOB: .*\..*\..*\..*\..*\..*\.hprof}"
+          Path: "PatternMatcher{GLOB: .*\..*\..*\..*\..*\..*\..*\.hprof}"
+          Type: "*"
+          mPriority=0, mHasPartialTypes=true
+
+  Schemes:
+      file:
+        4eda833 com.xtc.i3launcher/leakcanary.internal.activity.LeakActivity filter fa06b41
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "file"
+          Scheme: "content"
+          Authority: "": -1 WILD
+          Path: "PatternMatcher{GLOB: .*\.hprof}"
+          Path: "PatternMatcher{GLOB: .*\..*\.hprof}"
+          Path: "PatternMatcher{GLOB: .*\..*\..*\.hprof}"
+          Path: "PatternMatcher{GLOB: .*\..*\..*\..*\.hprof}"
+          Path: "PatternMatcher{GLOB: .*\..*\..*\..*\..*\.hprof}"
+          Path: "PatternMatcher{GLOB: .*\..*\..*\..*\..*\..*\.hprof}"
+          Path: "PatternMatcher{GLOB: .*\..*\..*\..*\..*\..*\..*\.hprof}"
+          Type: "*"
+          mPriority=0, mHasPartialTypes=true
+      content:
+        4eda833 com.xtc.i3launcher/leakcanary.internal.activity.LeakActivity filter fa06b41
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "file"
+          Scheme: "content"
+          Authority: "": -1 WILD
+          Path: "PatternMatcher{GLOB: .*\.hprof}"
+          Path: "PatternMatcher{GLOB: .*\..*\.hprof}"
+          Path: "PatternMatcher{GLOB: .*\..*\..*\.hprof}"
+          Path: "PatternMatcher{GLOB: .*\..*\..*\..*\.hprof}"
+          Path: "PatternMatcher{GLOB: .*\..*\..*\..*\..*\.hprof}"
+          Path: "PatternMatcher{GLOB: .*\..*\..*\..*\..*\..*\.hprof}"
+          Path: "PatternMatcher{GLOB: .*\..*\..*\..*\..*\..*\..*\.hprof}"
+          Type: "*"
+          mPriority=0, mHasPartialTypes=true
+
+  Non-Data Actions:
+      com.xtc.OfficialNewsActivity:
+        ce257f0 com.xtc.i3launcher/.module.pushactivity.view.OfficialNewsActivity filter bd4636
+          Action: "com.xtc.OfficialNewsActivity"
+          Category: "android.intent.category.DEFAULT"
+      com.xtc.i3launcher.ACTION_OS_TYPE_CONFIG_ACTIVITY:
+        6cac169 com.xtc.i3launcher/com.xtc.initservice.other.view.OSTypeConfigActivity filter b514409
+          Action: "com.xtc.i3launcher.ACTION_OS_TYPE_CONFIG_ACTIVITY"
+          Category: "android.intent.category.DEFAULT"
+      com.xtc.i3launcher.ACTION.ConfigActivity:
+        b7887ee com.xtc.i3launcher/.develop.config.view.ConfigActivity filter fbf8937
+          Action: "com.xtc.i3launcher.ACTION.ConfigActivity"
+          Category: "android.intent.category.DEFAULT"
+      com.xtc.i3launcher.BgPlayAntiAddictionActivity:
+        bd0948f com.xtc.i3launcher/.duration.view.BgPlayAntiAddictionActivity filter a43695e
+          Action: "com.xtc.i3launcher.BgPlayAntiAddictionActivity"
+          Category: "android.intent.category.DEFAULT"
+      android.intent.action.MAIN:
+        aad031c com.xtc.i3launcher/.module.home.view.activity.HomeActivity filter 258bd6a
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.HOME"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.MONKEY"
+        6450b25 com.xtc.i3launcher/.other.looppicture.view.activity.LoopPictureActivity filter d478af8
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+        86934fa com.xtc.i3launcher/leakcanary.internal.activity.LeakLauncherActivity filter d41a8e6
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+          Category: "android.intent.category.LEANBACK_LAUNCHER"
+      com.xtc.i3launcher.SingleAntiAddictionActivity:
+        64beaab com.xtc.i3launcher/.duration.view.SingleAntiAddictionActivity filter 3b78299
+          Action: "com.xtc.i3launcher.SingleAntiAddictionActivity"
+          Category: "android.intent.category.DEFAULT"
+      com.xtc.i3launcher.AntiAddictionActivity:
+        b153508 com.xtc.i3launcher/.duration.view.AntiAddictionActivity filter 7519fe0
+          Action: "com.xtc.i3launcher.AntiAddictionActivity"
+          Category: "android.intent.category.DEFAULT"
+      com.xtc.launcher.forbid:
+        a6034a1 com.xtc.i3launcher/.module.home.view.activity.ForbidActivity filter 20f8fc2
+          Action: "com.xtc.launcher.forbid"
+          Category: "android.intent.category.DEFAULT"
+      com.xtc.volte.VolteReminderActivity:
+        85a6c6 com.xtc.i3launcher/.other.telecomvolteremind.VolteReminderActivity filter 7e65ea4
+          Action: "com.xtc.volte.VolteReminderActivity"
+          Category: "android.intent.category.DEFAULT"
+      com.xtc.i3launcher.ForbidActivity:
+        4dc8687 com.xtc.i3launcher/.duration.view.DisabledForbidActivity filter 60da0c
+          Action: "com.xtc.i3launcher.ForbidActivity"
+          Category: "android.intent.category.DEFAULT"
+        64c99b4 com.xtc.i3launcher/.duration.view.DisabledForbidActivity filter cf4af55
+          Action: "com.xtc.i3launcher.ForbidActivity"
+          Category: "android.intent.category.DEFAULT"
+      com.xtc.web.intent.browser:
+        aaa79dd com.xtc.i3launcher/com.xtc.web.client.activity.WebViewActivity filter 4c4740d
+          Action: "com.xtc.web.intent.browser"
+          Category: "android.intent.category.DEFAULT"
+      com.xtc.i3launcher.AntiAddictionExitActivity:
+        9a56952 com.xtc.i3launcher/.duration.view.AntiAddictionExitActivity filter 582b13f
+          Action: "com.xtc.i3launcher.AntiAddictionExitActivity"
+          Category: "android.intent.category.DEFAULT"
+      com.xtc.faceunlock.module.facedelete:
+        8f10423 com.xtc.i3launcher/com.xtc.faceunlock.module.facedelete.FaceDeleteActivity filter 92fa228
+          Action: "com.xtc.faceunlock.module.facedelete"
+          Category: "android.intent.category.DEFAULT"
+      com.xtc.faceunlock.module.faceenroll:
+        3f39d20 com.xtc.i3launcher/com.xtc.faceunlock.module.faceenroll.FaceEnrollActivity filter 505584b
+          Action: "com.xtc.faceunlock.module.faceenroll"
+          Category: "android.intent.category.DEFAULT"
+      com.xtc.contact.module.share.view.ShareContactPermissionActivity:
+        f59d6d9 com.xtc.i3launcher/com.xtc.contact.module.share.view.ShareContactPermissionActivity filter c4ae60e
+          Action: "com.xtc.contact.module.share.view.ShareContactPermissionActivity"
+          Category: "android.intent.category.DEFAULT"
+      com.xtc.i3launcher.action.wearreminder:
+        d8cc89e com.xtc.i3launcher/com.xtc.sporthealth.wearguide.WearGuideHomeActivity filter ad0682f
+          Action: "com.xtc.i3launcher.action.wearreminder"
+        245bf7f com.xtc.i3launcher/com.xtc.sporthealth.wearguide.WearGuide1Activity filter dd4de3c
+          Action: "com.xtc.i3launcher.action.wearreminder"
+        3456b4c com.xtc.i3launcher/com.xtc.sporthealth.wearguide.WearGuide3Activity filter dc117c5
+          Action: "com.xtc.i3launcher.action.wearreminder"
+      ACTION_LOW_FEVER_REMINDER:
+        4080795 com.xtc.i3launcher/com.xtc.sporthealth.HighTemperatureActivity filter 7d3551a
+          Action: "ACTION_LOW_FEVER_REMINDER"
+          Category: "android.intent.category.DEFAULT"
+      com.xtc.dial.action.IMEI:
+        6450b25 com.xtc.i3launcher/.other.looppicture.view.activity.LoopPictureActivity filter 37b225b
+          Action: "com.xtc.dial.action.IMEI"
+          Category: "android.intent.category.DEFAULT"
+      android.settings.FLASH_LIGHT:
+        bf8d0aa com.xtc.i3launcher/.flash.FlashLightActivity filter 7981d3
+          Action: "android.settings.FLASH_LIGHT"
+          Category: "android.intent.category.DEFAULT"
+      com.xtc.i3launcher.lead.bind:
+        600d49b com.xtc.i3launcher/.module.home.view.activity.BindPermissionTipActivity filter 57cc110
+          Action: "com.xtc.i3launcher.lead.bind"
+          Category: "android.intent.category.DEFAULT"
+      com.xtc.clock.ToadyFortuneActivity:
+        a03f038 com.xtc.i3launcher/com.xtc.clockwidget.astro.ToadyFortuneActivity filter 79debd1
+          Action: "com.xtc.clock.ToadyFortuneActivity"
+          Category: "android.intent.category.DEFAULT"
+
+  MIME Typed Actions:
+      android.intent.action.VIEW:
+        4eda833 com.xtc.i3launcher/leakcanary.internal.activity.LeakActivity filter fa06b41
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "file"
+          Scheme: "content"
+          Authority: "": -1 WILD
+          Path: "PatternMatcher{GLOB: .*\.hprof}"
+          Path: "PatternMatcher{GLOB: .*\..*\.hprof}"
+          Path: "PatternMatcher{GLOB: .*\..*\..*\.hprof}"
+          Path: "PatternMatcher{GLOB: .*\..*\..*\..*\.hprof}"
+          Path: "PatternMatcher{GLOB: .*\..*\..*\..*\..*\.hprof}"
+          Path: "PatternMatcher{GLOB: .*\..*\..*\..*\..*\..*\.hprof}"
+          Path: "PatternMatcher{GLOB: .*\..*\..*\..*\..*\..*\..*\.hprof}"
+          Type: "*"
+          mPriority=0, mHasPartialTypes=true
+
+Receiver Resolver Table:
+  Schemes:
+      package:
+        a2e8811 com.xtc.i3launcher/com.xtc.im.watch.receiver.AppInstallerReceiver filter 453ef86
+          Action: "android.intent.action.PACKAGE_REMOVED"
+          Action: "android.intent.action.PACKAGE_ADDED"
+          Action: "android.intent.action.PACKAGE_REPLACED"
+          Scheme: "package"
+      setting_secret_code:
+        16b4d76 com.xtc.i3launcher/.duration.receiver.StartDurationReceiver filter 5ba3afa
+          Action: "com.xtc.setting.SECRET_CODE"
+          Scheme: "setting_secret_code"
+          Authority: "07691233": -1
+        b8e1f77 com.xtc.i3launcher/.develop.config.receiver.ChangeServerReceiver filter e01fd29
+          Action: "com.xtc.setting.SECRET_CODE"
+          Scheme: "setting_secret_code"
+          Authority: "7583": -1
+        623d7e4 com.xtc.i3launcher/.develop.config.receiver.OSTypeConfigReceiver filter 8b178ae
+          Action: "com.xtc.setting.SECRET_CODE"
+          Scheme: "setting_secret_code"
+          Authority: "7523": -1
+      conf_update_type:
+        762944d com.xtc.i3launcher/.receiver.ModuleSwitchReceiver filter 5de2de4
+          Action: "com.xtc.http.action.conf_update"
+          Scheme: "conf_update_type"
+          Authority: "1": -1
+        eb6cb02 com.xtc.i3launcher/com.xtc.initservice.receiver.InitServiceIMReceiver filter c66175f
+          Action: "com.xtc.http.action.conf_update"
+          Scheme: "conf_update_type"
+          Authority: "2": -1
+
+  Non-Data Actions:
+      com.xtc.status.battery.action.TODAY_RANKINGS:
+        b3b3c13 com.xtc.i3launcher/.status.battery.monitor.reciver.BatteryMonitorReceiver filter d2071ba
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.xtc.status.battery.action.BATTERY_MONITOR"
+          Action: "com.xtc.status.battery.action.TODAY_RANKINGS"
+          Action: "android.intent.action.ACTION_SHUTDOWN"
+          Action: "com.xtc.initservice.action.SYNC_ACCOUNT_SUCCESS"
+          Action: "android.action.BUGREPORT_FINISHED"
+          mPriority=2147483647, mHasPartialTypes=false
+      com.xtc.initservice.action.HOLIDAY_GUARD:
+        e388e50 com.xtc.i3launcher/com.xtc.initservice.receiver.AlarmReceiver filter be8d275
+          Action: "com.xtc.initservice.action.INIT_SERVICE"
+          Action: "com.xtc.initservice.action.POWER_OFF"
+          Action: "com.xtc.initservice.action.CLASS_MODE"
+          Action: "com.xtc.initservice.action.SCHOOL_GUARD"
+          Action: "com.xtc.initservice.action.HOLIDAY_GUARD"
+          Action: "com.xtc.initservice.action.INIT_RETRY"
+          Action: "com.xtc.initservice.action.ACCOUNT_RETRY"
+          Action: "com.xtc.initservice.action.WIFI_COLLECT"
+          Action: "com.xtc.initservice.action.CLOSE_WIFI"
+          Action: "com.xtc.initservice.action.WIFI_FINGER_COLLECT"
+          Action: "com.xtc.initservice.action.SCHOOL_WIFI_COLLECT"
+          Action: "com.xtc.initservice.action.CHECK_VERSION"
+          Action: "com.xtc.initservice.action.LOTAION_PATH_GPS"
+          Action: "com.xtc.initservice.action.LOSS_LOCATION"
+          Action: "com.android.server.xtclog.IDLE_MODE_ENABLE"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_OFF"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_ON"
+          Action: "com.xtc.initservice.action.CLASS_MODE_NOTIFY"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_ON_NOTIFY"
+      com.xtc.initservice.action.GET_DIVERT_REPORT:
+        b512849 com.xtc.i3launcher/.duration.receiver.AlarmClockReceiver filter ba52dee
+          Action: "com.xtc.initservice.action.ANTI_ADDICTION"
+          Action: "com.xtc.initservice.action.ANTI_ADDICTION_REMIND"
+          Action: "com.xtc.initservice.action.FIVE_MINUTES_ANTI_ADDICTION"
+          Action: "com.xtc.initservice.action.ZERO"
+          Action: "com.xtc.initservice.action.GET_DIVERT_REPORT"
+          Action: "com.xtc.initservice.action.ANTI_SINGLE_ADDICTION"
+          Action: "com.xtc.initservice.action.BG_PLAY_ADDICTION"
+      com.xtc.android.NETWORK_POLICY_LIMIT:
+        d4a954e com.xtc.i3launcher/com.xtc.traffic.TrafficControlReceiver filter 5bc48bd
+          Action: "com.xtc.android.NETWORK_POLICY_LIMIT"
+          Action: "com.xtc.android.OPEN_MOBILE_DATA"
+          Action: "com.xtc.android.CLOSE_MOBILE_DATA"
+          Action: "com.xtc.initservice.action.traffic.setting"
+          Action: "com.xtc.i3launcher.action.LONG_BATTERY_LIFE_CHANGE"
+          Action: "com.xtc.i3launcher.action.ACTION_SMART_POWER_SAVE_STATUS"
+      com.xtc.pet.action.DATA_CHANGE:
+        a93866f com.xtc.i3launcher/com.xtc.pet.receiver.DateChangeReceiver filter d8d581
+          Action: "com.xtc.pet.action.DATA_CHANGE"
+          mPriority=10000, mHasPartialTypes=false
+      com.xtc.watchdogs:
+        ca03f7c com.xtc.i3launcher/com.xtc.bigdata.monitor.receiver.MonitorStartReceiver filter 72bf074
+          Action: "com.xtc.watchdogs"
+          mPriority=100000, mHasPartialTypes=false
+      com.xtc.action.CHECK_ACCOUNT:
+        97b0005 com.xtc.i3launcher/.receiver.CheckAccountReceiver filter 3ed324d
+          Action: "com.xtc.action.CHECK_ACCOUNT"
+      com.xtc.i3launcher.im.data:
+        c3eb85a com.xtc.i3launcher/.module.im.PushDataReceiver filter 934d4d9
+          Action: "com.xtc.i3launcher.im.data"
+          mPriority=1000, mHasPartialTypes=false
+      com.xtc.initservice.action.FIVE_MINUTES_ANTI_ADDICTION:
+        b512849 com.xtc.i3launcher/.duration.receiver.AlarmClockReceiver filter ba52dee
+          Action: "com.xtc.initservice.action.ANTI_ADDICTION"
+          Action: "com.xtc.initservice.action.ANTI_ADDICTION_REMIND"
+          Action: "com.xtc.initservice.action.FIVE_MINUTES_ANTI_ADDICTION"
+          Action: "com.xtc.initservice.action.ZERO"
+          Action: "com.xtc.initservice.action.GET_DIVERT_REPORT"
+          Action: "com.xtc.initservice.action.ANTI_SINGLE_ADDICTION"
+          Action: "com.xtc.initservice.action.BG_PLAY_ADDICTION"
+      android.media.VOLUME_CHANGED_ACTION:
+        27c1a8b com.xtc.i3launcher/com.xtc.initservice.audio.VolumeChangeReceiver filter ed76180
+          Action: "android.media.VOLUME_CHANGED_ACTION"
+      com.xtc.dial.ACTION.SCREEN_PASSWORD_RESET:
+        16fd768 com.xtc.i3launcher/com.xtc.systemui.pop.screenpassword.ScreenPasswordReceiver filter aecab08
+          Action: "com.xtc.dial.ACTION.SCREEN_PASSWORD_SET"
+          Action: "com.xtc.dial.ACTION.SCREEN_PASSWORD_RESET"
+      xtc.iot.action.BIND_DEVICE:
+        2b09781 com.xtc.i3launcher/.module.iot.XtcIotReceiver filter 119346f
+          Action: "android.bluetooth.adapter.action.STATE_CHANGED"
+          Action: "xtc.iot.action.POP_DISMISS"
+          Action: "xtc.iot.action.POP_RESTART"
+          Action: "xtc.iot.action.POP_SHOW"
+          Action: "xtc.iot.action.CONNECT_STATE_CHANGE"
+          Action: "xtc.iot.action.UNBIND_DEVICE"
+          Action: "xtc.iot.action.BIND_DEVICE"
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.xtc.i3launcher.action.UNLOCK_PASSWORD_SUCCESS"
+          Action: "com.xtc.i3launcher.action.UNLOCK"
+          Action: "xtc.iot.action.SYNC_TEXT"
+          Action: "ACTION_SYNC_DATA_ALARM"
+          Action: "android.intent.action.DATE_CHANGED"
+          Action: "xtc.iot.action.TOUCH_SWITCH_CHANGED"
+          Action: "com.xtc.i3launcher.ACTION_IOT_BT_ON"
+          Action: "com.xtc.i3launcher.ACTION_IOT_BT_HALF_ON"
+          Action: "xtc.iot.action.IM_NOTIFICATION_CLICK"
+          Action: "android.bluetooth.adapter.action.CONNECTION_STATE_CHANGED"
+      com.xtc.initservice.action.ZERO:
+        b512849 com.xtc.i3launcher/.duration.receiver.AlarmClockReceiver filter ba52dee
+          Action: "com.xtc.initservice.action.ANTI_ADDICTION"
+          Action: "com.xtc.initservice.action.ANTI_ADDICTION_REMIND"
+          Action: "com.xtc.initservice.action.FIVE_MINUTES_ANTI_ADDICTION"
+          Action: "com.xtc.initservice.action.ZERO"
+          Action: "com.xtc.initservice.action.GET_DIVERT_REPORT"
+          Action: "com.xtc.initservice.action.ANTI_SINGLE_ADDICTION"
+          Action: "com.xtc.initservice.action.BG_PLAY_ADDICTION"
+      com.xtc.i3launcher.action.UNLOCK_PASSWORD_SUCCESS:
+        2b09781 com.xtc.i3launcher/.module.iot.XtcIotReceiver filter 119346f
+          Action: "android.bluetooth.adapter.action.STATE_CHANGED"
+          Action: "xtc.iot.action.POP_DISMISS"
+          Action: "xtc.iot.action.POP_RESTART"
+          Action: "xtc.iot.action.POP_SHOW"
+          Action: "xtc.iot.action.CONNECT_STATE_CHANGE"
+          Action: "xtc.iot.action.UNBIND_DEVICE"
+          Action: "xtc.iot.action.BIND_DEVICE"
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.xtc.i3launcher.action.UNLOCK_PASSWORD_SUCCESS"
+          Action: "com.xtc.i3launcher.action.UNLOCK"
+          Action: "xtc.iot.action.SYNC_TEXT"
+          Action: "ACTION_SYNC_DATA_ALARM"
+          Action: "android.intent.action.DATE_CHANGED"
+          Action: "xtc.iot.action.TOUCH_SWITCH_CHANGED"
+          Action: "com.xtc.i3launcher.ACTION_IOT_BT_ON"
+          Action: "com.xtc.i3launcher.ACTION_IOT_BT_HALF_ON"
+          Action: "xtc.iot.action.IM_NOTIFICATION_CLICK"
+          Action: "android.bluetooth.adapter.action.CONNECTION_STATE_CHANGED"
+      com.xtc.workplan.ring.stop:
+        2200026 com.xtc.i3launcher/.outside.alarmclock.AlarmReceiver filter 15b41dc
+          Action: "com.xtc.alarmclock.action.ALARM_VIEW_SHOWING"
+          Action: "com.xtc.alarmclock.action.ALARM_STOP"
+          Action: "com.xtc.workplan.ring.start"
+          Action: "com.xtc.workplan.ring.stop"
+      com.xtc.initservice.action.INIT_RETRY:
+        e388e50 com.xtc.i3launcher/com.xtc.initservice.receiver.AlarmReceiver filter be8d275
+          Action: "com.xtc.initservice.action.INIT_SERVICE"
+          Action: "com.xtc.initservice.action.POWER_OFF"
+          Action: "com.xtc.initservice.action.CLASS_MODE"
+          Action: "com.xtc.initservice.action.SCHOOL_GUARD"
+          Action: "com.xtc.initservice.action.HOLIDAY_GUARD"
+          Action: "com.xtc.initservice.action.INIT_RETRY"
+          Action: "com.xtc.initservice.action.ACCOUNT_RETRY"
+          Action: "com.xtc.initservice.action.WIFI_COLLECT"
+          Action: "com.xtc.initservice.action.CLOSE_WIFI"
+          Action: "com.xtc.initservice.action.WIFI_FINGER_COLLECT"
+          Action: "com.xtc.initservice.action.SCHOOL_WIFI_COLLECT"
+          Action: "com.xtc.initservice.action.CHECK_VERSION"
+          Action: "com.xtc.initservice.action.LOTAION_PATH_GPS"
+          Action: "com.xtc.initservice.action.LOSS_LOCATION"
+          Action: "com.android.server.xtclog.IDLE_MODE_ENABLE"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_OFF"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_ON"
+          Action: "com.xtc.initservice.action.CLASS_MODE_NOTIFY"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_ON_NOTIFY"
+      com.xtc.initservice.action.ANTI_ADDICTION:
+        b512849 com.xtc.i3launcher/.duration.receiver.AlarmClockReceiver filter ba52dee
+          Action: "com.xtc.initservice.action.ANTI_ADDICTION"
+          Action: "com.xtc.initservice.action.ANTI_ADDICTION_REMIND"
+          Action: "com.xtc.initservice.action.FIVE_MINUTES_ANTI_ADDICTION"
+          Action: "com.xtc.initservice.action.ZERO"
+          Action: "com.xtc.initservice.action.GET_DIVERT_REPORT"
+          Action: "com.xtc.initservice.action.ANTI_SINGLE_ADDICTION"
+          Action: "com.xtc.initservice.action.BG_PLAY_ADDICTION"
+      com.xtc.im.TCP_CONNECT_FAILED:
+        b0fd467 com.xtc.i3launcher/com.xtc.traffic.lowtrafficstatus.LowTrafficReceiver filter e82beb2
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.xtc.im.TCP_CONNECT_FAILED"
+      com.xtc.initservice.action.ANTI_SINGLE_ADDICTION:
+        b512849 com.xtc.i3launcher/.duration.receiver.AlarmClockReceiver filter ba52dee
+          Action: "com.xtc.initservice.action.ANTI_ADDICTION"
+          Action: "com.xtc.initservice.action.ANTI_ADDICTION_REMIND"
+          Action: "com.xtc.initservice.action.FIVE_MINUTES_ANTI_ADDICTION"
+          Action: "com.xtc.initservice.action.ZERO"
+          Action: "com.xtc.initservice.action.GET_DIVERT_REPORT"
+          Action: "com.xtc.initservice.action.ANTI_SINGLE_ADDICTION"
+          Action: "com.xtc.initservice.action.BG_PLAY_ADDICTION"
+      com.xtc.i3launcher.action.THEME_PACK_CHANGE:
+        71f0214 com.xtc.i3launcher/com.xtc.themelib.server.ThemeChangeReceiver filter 64e59e3
+          Action: "com.xtc.i3launcher.action.ICON_CHANGE"
+          Action: "com.xtc.dialstore.action.CLOCK_CHANGE"
+          Action: "com.xtc.i3launcher.action.BACKGROUND_CHANGE"
+          Action: "com.xtc.i3launcher.action.THEME_PACK_CHANGE"
+          Action: "com.xtc.i3launcher.action.CHARGE_ANIM_CHANGE"
+      com.xtc.i11.restore.type:
+        a4e2abd com.xtc.i3launcher/.behavior.receiver.SystemBehaviorReceiver filter 3512f52
+          Action: "com.xtc.i11.restore.type"
+          Action: "qualcomm.intent.action.ACTION_LTE_RRC_DURATION"
+          Action: "com.xtc.storage.monitor"
+      com.xtc.initservice.action.INIT_SERVICE:
+        e388e50 com.xtc.i3launcher/com.xtc.initservice.receiver.AlarmReceiver filter be8d275
+          Action: "com.xtc.initservice.action.INIT_SERVICE"
+          Action: "com.xtc.initservice.action.POWER_OFF"
+          Action: "com.xtc.initservice.action.CLASS_MODE"
+          Action: "com.xtc.initservice.action.SCHOOL_GUARD"
+          Action: "com.xtc.initservice.action.HOLIDAY_GUARD"
+          Action: "com.xtc.initservice.action.INIT_RETRY"
+          Action: "com.xtc.initservice.action.ACCOUNT_RETRY"
+          Action: "com.xtc.initservice.action.WIFI_COLLECT"
+          Action: "com.xtc.initservice.action.CLOSE_WIFI"
+          Action: "com.xtc.initservice.action.WIFI_FINGER_COLLECT"
+          Action: "com.xtc.initservice.action.SCHOOL_WIFI_COLLECT"
+          Action: "com.xtc.initservice.action.CHECK_VERSION"
+          Action: "com.xtc.initservice.action.LOTAION_PATH_GPS"
+          Action: "com.xtc.initservice.action.LOSS_LOCATION"
+          Action: "com.android.server.xtclog.IDLE_MODE_ENABLE"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_OFF"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_ON"
+          Action: "com.xtc.initservice.action.CLASS_MODE_NOTIFY"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_ON_NOTIFY"
+      xtc.iot.action.IM_NOTIFICATION_CLICK:
+        2b09781 com.xtc.i3launcher/.module.iot.XtcIotReceiver filter 119346f
+          Action: "android.bluetooth.adapter.action.STATE_CHANGED"
+          Action: "xtc.iot.action.POP_DISMISS"
+          Action: "xtc.iot.action.POP_RESTART"
+          Action: "xtc.iot.action.POP_SHOW"
+          Action: "xtc.iot.action.CONNECT_STATE_CHANGE"
+          Action: "xtc.iot.action.UNBIND_DEVICE"
+          Action: "xtc.iot.action.BIND_DEVICE"
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.xtc.i3launcher.action.UNLOCK_PASSWORD_SUCCESS"
+          Action: "com.xtc.i3launcher.action.UNLOCK"
+          Action: "xtc.iot.action.SYNC_TEXT"
+          Action: "ACTION_SYNC_DATA_ALARM"
+          Action: "android.intent.action.DATE_CHANGED"
+          Action: "xtc.iot.action.TOUCH_SWITCH_CHANGED"
+          Action: "com.xtc.i3launcher.ACTION_IOT_BT_ON"
+          Action: "com.xtc.i3launcher.ACTION_IOT_BT_HALF_ON"
+          Action: "xtc.iot.action.IM_NOTIFICATION_CLICK"
+          Action: "android.bluetooth.adapter.action.CONNECTION_STATE_CHANGED"
+      android.bluetooth.adapter.action.STATE_CHANGED:
+        2b09781 com.xtc.i3launcher/.module.iot.XtcIotReceiver filter 119346f
+          Action: "android.bluetooth.adapter.action.STATE_CHANGED"
+          Action: "xtc.iot.action.POP_DISMISS"
+          Action: "xtc.iot.action.POP_RESTART"
+          Action: "xtc.iot.action.POP_SHOW"
+          Action: "xtc.iot.action.CONNECT_STATE_CHANGE"
+          Action: "xtc.iot.action.UNBIND_DEVICE"
+          Action: "xtc.iot.action.BIND_DEVICE"
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.xtc.i3launcher.action.UNLOCK_PASSWORD_SUCCESS"
+          Action: "com.xtc.i3launcher.action.UNLOCK"
+          Action: "xtc.iot.action.SYNC_TEXT"
+          Action: "ACTION_SYNC_DATA_ALARM"
+          Action: "android.intent.action.DATE_CHANGED"
+          Action: "xtc.iot.action.TOUCH_SWITCH_CHANGED"
+          Action: "com.xtc.i3launcher.ACTION_IOT_BT_ON"
+          Action: "com.xtc.i3launcher.ACTION_IOT_BT_HALF_ON"
+          Action: "xtc.iot.action.IM_NOTIFICATION_CLICK"
+          Action: "android.bluetooth.adapter.action.CONNECTION_STATE_CHANGED"
+      com.xtc.android.OPEN_MOBILE_DATA:
+        d4a954e com.xtc.i3launcher/com.xtc.traffic.TrafficControlReceiver filter 5bc48bd
+          Action: "com.xtc.android.NETWORK_POLICY_LIMIT"
+          Action: "com.xtc.android.OPEN_MOBILE_DATA"
+          Action: "com.xtc.android.CLOSE_MOBILE_DATA"
+          Action: "com.xtc.initservice.action.traffic.setting"
+          Action: "com.xtc.i3launcher.action.LONG_BATTERY_LIFE_CHANGE"
+          Action: "com.xtc.i3launcher.action.ACTION_SMART_POWER_SAVE_STATUS"
+      com.xtc.test.monitor.start:
+        f7bf8b2 com.xtc.i3launcher/.MonitorReceiver filter b256fb4
+          Action: "com.xtc.test.monitor.start"
+          Action: "com.xtc.test.monitor.stop"
+          Action: "com.xtc.test.monitor.dump"
+          mPriority=1000, mHasPartialTypes=false
+      com.xtc.close.refuse.switch:
+        93b5003 com.xtc.i3launcher/com.xtc.systemui.pop.quickdial.OutCallReceiver filter 8ab4611
+          Action: "android.intent.action.NEW_OUTGOING_CALL"
+          Action: "com.xtc.close.refuse.switch"
+      com.xtc.i3launcher.ACTION_OS_TYPE_CHANGED:
+        5f42b80 com.xtc.i3launcher/.receiver.OSTypeChangeReceiver filter cfb5e05
+          Action: "com.xtc.i3launcher.ACTION_OS_TYPE_CHANGED"
+      com.xtc.i3launcher.action.SMART_POWER_MODE_THRESHOLD_CHANGE:
+        337b5b9 com.xtc.i3launcher/com.xtc.smartpowersave.heat.SpsReceiver filter 3719e03
+          Action: "com.xtc.initservice.action.INIT_SUCCESS"
+          Action: "com.xtc.i3launcher.action.SMART_POWER_MODE_THRESHOLD_CHANGE"
+      com.xtc.workplan.ring.start:
+        2200026 com.xtc.i3launcher/.outside.alarmclock.AlarmReceiver filter 15b41dc
+          Action: "com.xtc.alarmclock.action.ALARM_VIEW_SHOWING"
+          Action: "com.xtc.alarmclock.action.ALARM_STOP"
+          Action: "com.xtc.workplan.ring.start"
+          Action: "com.xtc.workplan.ring.stop"
+      com.xtc.initservice.action.WIFI_COLLECT:
+        e388e50 com.xtc.i3launcher/com.xtc.initservice.receiver.AlarmReceiver filter be8d275
+          Action: "com.xtc.initservice.action.INIT_SERVICE"
+          Action: "com.xtc.initservice.action.POWER_OFF"
+          Action: "com.xtc.initservice.action.CLASS_MODE"
+          Action: "com.xtc.initservice.action.SCHOOL_GUARD"
+          Action: "com.xtc.initservice.action.HOLIDAY_GUARD"
+          Action: "com.xtc.initservice.action.INIT_RETRY"
+          Action: "com.xtc.initservice.action.ACCOUNT_RETRY"
+          Action: "com.xtc.initservice.action.WIFI_COLLECT"
+          Action: "com.xtc.initservice.action.CLOSE_WIFI"
+          Action: "com.xtc.initservice.action.WIFI_FINGER_COLLECT"
+          Action: "com.xtc.initservice.action.SCHOOL_WIFI_COLLECT"
+          Action: "com.xtc.initservice.action.CHECK_VERSION"
+          Action: "com.xtc.initservice.action.LOTAION_PATH_GPS"
+          Action: "com.xtc.initservice.action.LOSS_LOCATION"
+          Action: "com.android.server.xtclog.IDLE_MODE_ENABLE"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_OFF"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_ON"
+          Action: "com.xtc.initservice.action.CLASS_MODE_NOTIFY"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_ON_NOTIFY"
+      com.xtc.initservice.action.traffic.setting:
+        d4a954e com.xtc.i3launcher/com.xtc.traffic.TrafficControlReceiver filter 5bc48bd
+          Action: "com.xtc.android.NETWORK_POLICY_LIMIT"
+          Action: "com.xtc.android.OPEN_MOBILE_DATA"
+          Action: "com.xtc.android.CLOSE_MOBILE_DATA"
+          Action: "com.xtc.initservice.action.traffic.setting"
+          Action: "com.xtc.i3launcher.action.LONG_BATTERY_LIFE_CHANGE"
+          Action: "com.xtc.i3launcher.action.ACTION_SMART_POWER_SAVE_STATUS"
+      com.xtc.initservice.action.SLEEP_MODE_ON_NOTIFY:
+        e388e50 com.xtc.i3launcher/com.xtc.initservice.receiver.AlarmReceiver filter be8d275
+          Action: "com.xtc.initservice.action.INIT_SERVICE"
+          Action: "com.xtc.initservice.action.POWER_OFF"
+          Action: "com.xtc.initservice.action.CLASS_MODE"
+          Action: "com.xtc.initservice.action.SCHOOL_GUARD"
+          Action: "com.xtc.initservice.action.HOLIDAY_GUARD"
+          Action: "com.xtc.initservice.action.INIT_RETRY"
+          Action: "com.xtc.initservice.action.ACCOUNT_RETRY"
+          Action: "com.xtc.initservice.action.WIFI_COLLECT"
+          Action: "com.xtc.initservice.action.CLOSE_WIFI"
+          Action: "com.xtc.initservice.action.WIFI_FINGER_COLLECT"
+          Action: "com.xtc.initservice.action.SCHOOL_WIFI_COLLECT"
+          Action: "com.xtc.initservice.action.CHECK_VERSION"
+          Action: "com.xtc.initservice.action.LOTAION_PATH_GPS"
+          Action: "com.xtc.initservice.action.LOSS_LOCATION"
+          Action: "com.android.server.xtclog.IDLE_MODE_ENABLE"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_OFF"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_ON"
+          Action: "com.xtc.initservice.action.CLASS_MODE_NOTIFY"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_ON_NOTIFY"
+      com.xtc.initservice.action.LOSS_LOCATION:
+        e388e50 com.xtc.i3launcher/com.xtc.initservice.receiver.AlarmReceiver filter be8d275
+          Action: "com.xtc.initservice.action.INIT_SERVICE"
+          Action: "com.xtc.initservice.action.POWER_OFF"
+          Action: "com.xtc.initservice.action.CLASS_MODE"
+          Action: "com.xtc.initservice.action.SCHOOL_GUARD"
+          Action: "com.xtc.initservice.action.HOLIDAY_GUARD"
+          Action: "com.xtc.initservice.action.INIT_RETRY"
+          Action: "com.xtc.initservice.action.ACCOUNT_RETRY"
+          Action: "com.xtc.initservice.action.WIFI_COLLECT"
+          Action: "com.xtc.initservice.action.CLOSE_WIFI"
+          Action: "com.xtc.initservice.action.WIFI_FINGER_COLLECT"
+          Action: "com.xtc.initservice.action.SCHOOL_WIFI_COLLECT"
+          Action: "com.xtc.initservice.action.CHECK_VERSION"
+          Action: "com.xtc.initservice.action.LOTAION_PATH_GPS"
+          Action: "com.xtc.initservice.action.LOSS_LOCATION"
+          Action: "com.android.server.xtclog.IDLE_MODE_ENABLE"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_OFF"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_ON"
+          Action: "com.xtc.initservice.action.CLASS_MODE_NOTIFY"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_ON_NOTIFY"
+      com.xtc.story.im.data:
+        e2cedfe com.xtc.i3launcher/com.xtc.story.receiver.StoryImReceiver filter 266626
+          Action: "com.xtc.story.im.data"
+          mPriority=1000, mHasPartialTypes=false
+      com.xtc.customx.update_preview:
+        a18e95f com.xtc.i3launcher/com.xtc.clockwidget.module.engine.CustomReceiver filter 63a4d68
+          Action: "com.xtc.theme.font_changing"
+          Action: "com.xtc.clockwidget.module.engine.update_preview"
+          Action: "com.xtc.customx.update_preview"
+          Action: "com.xtc.launcher.open_step"
+          Action: "com.xtc.launcher.update_level"
+          Action: "com.xtc.launcher.custom_behavior"
+      com.xtc.initservice.action.WIFI_FINGER_COLLECT:
+        e388e50 com.xtc.i3launcher/com.xtc.initservice.receiver.AlarmReceiver filter be8d275
+          Action: "com.xtc.initservice.action.INIT_SERVICE"
+          Action: "com.xtc.initservice.action.POWER_OFF"
+          Action: "com.xtc.initservice.action.CLASS_MODE"
+          Action: "com.xtc.initservice.action.SCHOOL_GUARD"
+          Action: "com.xtc.initservice.action.HOLIDAY_GUARD"
+          Action: "com.xtc.initservice.action.INIT_RETRY"
+          Action: "com.xtc.initservice.action.ACCOUNT_RETRY"
+          Action: "com.xtc.initservice.action.WIFI_COLLECT"
+          Action: "com.xtc.initservice.action.CLOSE_WIFI"
+          Action: "com.xtc.initservice.action.WIFI_FINGER_COLLECT"
+          Action: "com.xtc.initservice.action.SCHOOL_WIFI_COLLECT"
+          Action: "com.xtc.initservice.action.CHECK_VERSION"
+          Action: "com.xtc.initservice.action.LOTAION_PATH_GPS"
+          Action: "com.xtc.initservice.action.LOSS_LOCATION"
+          Action: "com.android.server.xtclog.IDLE_MODE_ENABLE"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_OFF"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_ON"
+          Action: "com.xtc.initservice.action.CLASS_MODE_NOTIFY"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_ON_NOTIFY"
+      com.xtc.clockwidget.module.engine.update_preview:
+        a18e95f com.xtc.i3launcher/com.xtc.clockwidget.module.engine.CustomReceiver filter 63a4d68
+          Action: "com.xtc.theme.font_changing"
+          Action: "com.xtc.clockwidget.module.engine.update_preview"
+          Action: "com.xtc.customx.update_preview"
+          Action: "com.xtc.launcher.open_step"
+          Action: "com.xtc.launcher.update_level"
+          Action: "com.xtc.launcher.custom_behavior"
+      hyc.test.kill:
+        2307fac com.xtc.i3launcher/.develop.kill.ForbidBroadcastReceiver filter a9756aa
+          Action: "com.xtc.setting.action.CLASS.ACTION"
+          Action: "xtc.setting.action.POWER_SAVE_CHANGE"
+          Action: "android.intent.action.KILL_APP"
+          Action: "com.xtc.i3launcher.action.LONG_BATTERY_LIFE_CHANGE"
+          Action: "com.xtc.i3launcher.action.ACTION_SMART_POWER_SAVE_STATUS"
+          Action: "com.xtc.setting.WATCH.LOSS"
+          Action: "hyc.test.kill"
+          Action: "hyc.test.kill.whitelist"
+          mPriority=1000, mHasPartialTypes=false
+      com.xtc.alarmclock.action.ALARM_VIEW_SHOWING:
+        2200026 com.xtc.i3launcher/.outside.alarmclock.AlarmReceiver filter 15b41dc
+          Action: "com.xtc.alarmclock.action.ALARM_VIEW_SHOWING"
+          Action: "com.xtc.alarmclock.action.ALARM_STOP"
+          Action: "com.xtc.workplan.ring.start"
+          Action: "com.xtc.workplan.ring.stop"
+      com.xtc.funmanager.im.data:
+        94f475 com.xtc.i3launcher/com.xtc.function.FunctionImReceiver filter 953486b
+          Action: "com.xtc.funmanager.im.data"
+          mPriority=1000, mHasPartialTypes=false
+      com.xtc.initservice.action.INIT_SUCCESS:
+        965ec0a com.xtc.i3launcher/.duration.receiver.ReportDurationReceiver filter d67428f
+          Action: "com.xtc.sync.record.trigger"
+          Action: "com.xtc.initservice.action.INIT_SUCCESS"
+          Action: "com.xtc.initservice.action.FIRST_BIND_WATCH"
+        762944d com.xtc.i3launcher/.receiver.ModuleSwitchReceiver filter 3040d77
+          Action: "com.xtc.initservice.action.INIT_SUCCESS"
+          Action: "com.xtc.initservice.action.MODULE_SWITCH"
+          Action: "com.xtc.launcher.action.module_switch_alarm"
+        337b5b9 com.xtc.i3launcher/com.xtc.smartpowersave.heat.SpsReceiver filter 3719e03
+          Action: "com.xtc.initservice.action.INIT_SUCCESS"
+          Action: "com.xtc.i3launcher.action.SMART_POWER_MODE_THRESHOLD_CHANGE"
+        80cbc7b com.xtc.i3launcher/com.xtc.contact.receiver.InitServiceSyncReceiver filter f75db2d
+          Action: "com.xtc.initservice.action.INIT_SUCCESS"
+        fbea98 com.xtc.i3launcher/com.xtc.authoritymanage.receiver.InitAuthorityReceiver filter 6489fc8
+          Action: "com.xtc.sync.record.trigger"
+          Action: "com.xtc.initservice.action.INIT_SUCCESS"
+          Action: "com.xtc.launcher.moduleswitch.INIT_ACTION"
+      com.xtc.alarmclock.action.ALARM_STOP:
+        2200026 com.xtc.i3launcher/.outside.alarmclock.AlarmReceiver filter 15b41dc
+          Action: "com.xtc.alarmclock.action.ALARM_VIEW_SHOWING"
+          Action: "com.xtc.alarmclock.action.ALARM_STOP"
+          Action: "com.xtc.workplan.ring.start"
+          Action: "com.xtc.workplan.ring.stop"
+      com.xtc.launcher.custom_behavior:
+        a18e95f com.xtc.i3launcher/com.xtc.clockwidget.module.engine.CustomReceiver filter 63a4d68
+          Action: "com.xtc.theme.font_changing"
+          Action: "com.xtc.clockwidget.module.engine.update_preview"
+          Action: "com.xtc.customx.update_preview"
+          Action: "com.xtc.launcher.open_step"
+          Action: "com.xtc.launcher.update_level"
+          Action: "com.xtc.launcher.custom_behavior"
+      xtc.duer_bbk.startactivity:
+        64d62f1 com.xtc.i3launcher/com.xtc.more.duer.DuerStartReceiver filter 31172a1
+          Action: "xtc.duer_bbk.startactivity"
+      com.xtc.initservice.action.CLOSE_WIFI:
+        e388e50 com.xtc.i3launcher/com.xtc.initservice.receiver.AlarmReceiver filter be8d275
+          Action: "com.xtc.initservice.action.INIT_SERVICE"
+          Action: "com.xtc.initservice.action.POWER_OFF"
+          Action: "com.xtc.initservice.action.CLASS_MODE"
+          Action: "com.xtc.initservice.action.SCHOOL_GUARD"
+          Action: "com.xtc.initservice.action.HOLIDAY_GUARD"
+          Action: "com.xtc.initservice.action.INIT_RETRY"
+          Action: "com.xtc.initservice.action.ACCOUNT_RETRY"
+          Action: "com.xtc.initservice.action.WIFI_COLLECT"
+          Action: "com.xtc.initservice.action.CLOSE_WIFI"
+          Action: "com.xtc.initservice.action.WIFI_FINGER_COLLECT"
+          Action: "com.xtc.initservice.action.SCHOOL_WIFI_COLLECT"
+          Action: "com.xtc.initservice.action.CHECK_VERSION"
+          Action: "com.xtc.initservice.action.LOTAION_PATH_GPS"
+          Action: "com.xtc.initservice.action.LOSS_LOCATION"
+          Action: "com.android.server.xtclog.IDLE_MODE_ENABLE"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_OFF"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_ON"
+          Action: "com.xtc.initservice.action.CLASS_MODE_NOTIFY"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_ON_NOTIFY"
+      android.intent.action.xtc.mutinetworkmodem:
+        a7ebed6 com.xtc.i3launcher/.behavior.receiver.MultipleNetChangeOptimizeReceiver filter 3a3014c
+          Action: "android.intent.action.xtc.mutinetworkmodem"
+          mPriority=1000, mHasPartialTypes=false
+      com.xtc.initservice.action.SLEEP_MODE_OFF:
+        e388e50 com.xtc.i3launcher/com.xtc.initservice.receiver.AlarmReceiver filter be8d275
+          Action: "com.xtc.initservice.action.INIT_SERVICE"
+          Action: "com.xtc.initservice.action.POWER_OFF"
+          Action: "com.xtc.initservice.action.CLASS_MODE"
+          Action: "com.xtc.initservice.action.SCHOOL_GUARD"
+          Action: "com.xtc.initservice.action.HOLIDAY_GUARD"
+          Action: "com.xtc.initservice.action.INIT_RETRY"
+          Action: "com.xtc.initservice.action.ACCOUNT_RETRY"
+          Action: "com.xtc.initservice.action.WIFI_COLLECT"
+          Action: "com.xtc.initservice.action.CLOSE_WIFI"
+          Action: "com.xtc.initservice.action.WIFI_FINGER_COLLECT"
+          Action: "com.xtc.initservice.action.SCHOOL_WIFI_COLLECT"
+          Action: "com.xtc.initservice.action.CHECK_VERSION"
+          Action: "com.xtc.initservice.action.LOTAION_PATH_GPS"
+          Action: "com.xtc.initservice.action.LOSS_LOCATION"
+          Action: "com.android.server.xtclog.IDLE_MODE_ENABLE"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_OFF"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_ON"
+          Action: "com.xtc.initservice.action.CLASS_MODE_NOTIFY"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_ON_NOTIFY"
+      xtc.setting.action.POWER_SAVE_CHANGE:
+        2307fac com.xtc.i3launcher/.develop.kill.ForbidBroadcastReceiver filter a9756aa
+          Action: "com.xtc.setting.action.CLASS.ACTION"
+          Action: "xtc.setting.action.POWER_SAVE_CHANGE"
+          Action: "android.intent.action.KILL_APP"
+          Action: "com.xtc.i3launcher.action.LONG_BATTERY_LIFE_CHANGE"
+          Action: "com.xtc.i3launcher.action.ACTION_SMART_POWER_SAVE_STATUS"
+          Action: "com.xtc.setting.WATCH.LOSS"
+          Action: "hyc.test.kill"
+          Action: "hyc.test.kill.whitelist"
+          mPriority=1000, mHasPartialTypes=false
+        5a0a557 com.xtc.i3launcher/com.xtc.initservice.serve.helper.SavePowerReceiver filter 53e29b
+          Action: "xtc.setting.action.POWER_SAVE_CHANGE"
+          Action: "com.xtc.initservice.action.SYNC_ACCOUNT_SUCCESS"
+      cn.richinfo.mutm.action.HEARTBEAT:
+        111844 com.xtc.i3launcher/cn.richinfo.mt.receiver.MTBroadCastReceiver filter 7590df0
+          Action: "cn.richinfo.mutm.action.HEARTBEAT"
+          Action: "android.richinfo.net.conn.CONNECTIVITY_CHANGE"
+      com.xtc.i3launcher.action.BACKGROUND_CHANGE:
+        71f0214 com.xtc.i3launcher/com.xtc.themelib.server.ThemeChangeReceiver filter 64e59e3
+          Action: "com.xtc.i3launcher.action.ICON_CHANGE"
+          Action: "com.xtc.dialstore.action.CLOCK_CHANGE"
+          Action: "com.xtc.i3launcher.action.BACKGROUND_CHANGE"
+          Action: "com.xtc.i3launcher.action.THEME_PACK_CHANGE"
+          Action: "com.xtc.i3launcher.action.CHARGE_ANIM_CHANGE"
+      com.xtc.i3launcher.module.in.water.broadcast:
+        5443d2d com.xtc.i3launcher/.module.inwater.InWaterBroadcastReceiver filter e424450
+          Action: "com.xtc.i3launcher.module.in.water.broadcast"
+          Action: "com.xtc.i3launcher.module.out.water.broadcast"
+      com.xtc.i3launcher.action.ACTION_LAUNCHER_START:
+        67ff262 com.xtc.i3launcher/com.xtc.initservice.other.preschool.receiver.UseTimeReceiver filter 2a59357
+          Action: "com.xtc.i3launcher.action.ACTION_LAUNCHER_START"
+          Action: "android.intent.action.ACTION_SHUTDOWN"
+          Action: "android.intent.action.DATE_CHANGED"
+          Action: "com.xtc.bigdata.action.UPLOAD_USE_TIME"
+      com.xtc.doze.ACTION_CHANGE:
+        a203ff3 com.xtc.i3launcher/com.xtc.initservice.receiver.DozeReceiver filter 60120f1
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.xtc.launcher.moduleswitch.INIT_ACTION"
+          Action: "com.xtc.doze.ACTION_CHANGE"
+          Action: "com.xtc.doze.ACTION_DOZE_NIGHT"
+      com.xtc.permission.overlay:
+        c2974b0 com.xtc.i3launcher/.develop.permission.PermissionGivenReceiver filter 7462ab0
+          Action: "com.xtc.permission.overlay"
+      android.action.BUGREPORT_FINISHED:
+        b3b3c13 com.xtc.i3launcher/.status.battery.monitor.reciver.BatteryMonitorReceiver filter d2071ba
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.xtc.status.battery.action.BATTERY_MONITOR"
+          Action: "com.xtc.status.battery.action.TODAY_RANKINGS"
+          Action: "android.intent.action.ACTION_SHUTDOWN"
+          Action: "com.xtc.initservice.action.SYNC_ACCOUNT_SUCCESS"
+          Action: "android.action.BUGREPORT_FINISHED"
+          mPriority=2147483647, mHasPartialTypes=false
+      com.xtc.initservice.action.SMS_SENT:
+        f547f29 com.xtc.i3launcher/com.xtc.initservice.receiver.SmsMsgReceiver filter dbf720a
+          Action: "com.xtc.initservice.action.SMS_SENT"
+      com.xtc.initservice.action.SYNC_ACCOUNT_SUCCESS:
+        5a0a557 com.xtc.i3launcher/com.xtc.initservice.serve.helper.SavePowerReceiver filter 53e29b
+          Action: "xtc.setting.action.POWER_SAVE_CHANGE"
+          Action: "com.xtc.initservice.action.SYNC_ACCOUNT_SUCCESS"
+        b3b3c13 com.xtc.i3launcher/.status.battery.monitor.reciver.BatteryMonitorReceiver filter d2071ba
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.xtc.status.battery.action.BATTERY_MONITOR"
+          Action: "com.xtc.status.battery.action.TODAY_RANKINGS"
+          Action: "android.intent.action.ACTION_SHUTDOWN"
+          Action: "com.xtc.initservice.action.SYNC_ACCOUNT_SUCCESS"
+          Action: "android.action.BUGREPORT_FINISHED"
+          mPriority=2147483647, mHasPartialTypes=false
+      xtc.iot.action.POP_RESTART:
+        2b09781 com.xtc.i3launcher/.module.iot.XtcIotReceiver filter 119346f
+          Action: "android.bluetooth.adapter.action.STATE_CHANGED"
+          Action: "xtc.iot.action.POP_DISMISS"
+          Action: "xtc.iot.action.POP_RESTART"
+          Action: "xtc.iot.action.POP_SHOW"
+          Action: "xtc.iot.action.CONNECT_STATE_CHANGE"
+          Action: "xtc.iot.action.UNBIND_DEVICE"
+          Action: "xtc.iot.action.BIND_DEVICE"
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.xtc.i3launcher.action.UNLOCK_PASSWORD_SUCCESS"
+          Action: "com.xtc.i3launcher.action.UNLOCK"
+          Action: "xtc.iot.action.SYNC_TEXT"
+          Action: "ACTION_SYNC_DATA_ALARM"
+          Action: "android.intent.action.DATE_CHANGED"
+          Action: "xtc.iot.action.TOUCH_SWITCH_CHANGED"
+          Action: "com.xtc.i3launcher.ACTION_IOT_BT_ON"
+          Action: "com.xtc.i3launcher.ACTION_IOT_BT_HALF_ON"
+          Action: "xtc.iot.action.IM_NOTIFICATION_CLICK"
+          Action: "android.bluetooth.adapter.action.CONNECTION_STATE_CHANGED"
+      com.xtc.initservice.action.CLASS_MODE_NOTIFY:
+        e388e50 com.xtc.i3launcher/com.xtc.initservice.receiver.AlarmReceiver filter be8d275
+          Action: "com.xtc.initservice.action.INIT_SERVICE"
+          Action: "com.xtc.initservice.action.POWER_OFF"
+          Action: "com.xtc.initservice.action.CLASS_MODE"
+          Action: "com.xtc.initservice.action.SCHOOL_GUARD"
+          Action: "com.xtc.initservice.action.HOLIDAY_GUARD"
+          Action: "com.xtc.initservice.action.INIT_RETRY"
+          Action: "com.xtc.initservice.action.ACCOUNT_RETRY"
+          Action: "com.xtc.initservice.action.WIFI_COLLECT"
+          Action: "com.xtc.initservice.action.CLOSE_WIFI"
+          Action: "com.xtc.initservice.action.WIFI_FINGER_COLLECT"
+          Action: "com.xtc.initservice.action.SCHOOL_WIFI_COLLECT"
+          Action: "com.xtc.initservice.action.CHECK_VERSION"
+          Action: "com.xtc.initservice.action.LOTAION_PATH_GPS"
+          Action: "com.xtc.initservice.action.LOSS_LOCATION"
+          Action: "com.android.server.xtclog.IDLE_MODE_ENABLE"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_OFF"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_ON"
+          Action: "com.xtc.initservice.action.CLASS_MODE_NOTIFY"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_ON_NOTIFY"
+      com.android.server.xtclog.IDLE_MODE_ENABLE:
+        e388e50 com.xtc.i3launcher/com.xtc.initservice.receiver.AlarmReceiver filter be8d275
+          Action: "com.xtc.initservice.action.INIT_SERVICE"
+          Action: "com.xtc.initservice.action.POWER_OFF"
+          Action: "com.xtc.initservice.action.CLASS_MODE"
+          Action: "com.xtc.initservice.action.SCHOOL_GUARD"
+          Action: "com.xtc.initservice.action.HOLIDAY_GUARD"
+          Action: "com.xtc.initservice.action.INIT_RETRY"
+          Action: "com.xtc.initservice.action.ACCOUNT_RETRY"
+          Action: "com.xtc.initservice.action.WIFI_COLLECT"
+          Action: "com.xtc.initservice.action.CLOSE_WIFI"
+          Action: "com.xtc.initservice.action.WIFI_FINGER_COLLECT"
+          Action: "com.xtc.initservice.action.SCHOOL_WIFI_COLLECT"
+          Action: "com.xtc.initservice.action.CHECK_VERSION"
+          Action: "com.xtc.initservice.action.LOTAION_PATH_GPS"
+          Action: "com.xtc.initservice.action.LOSS_LOCATION"
+          Action: "com.android.server.xtclog.IDLE_MODE_ENABLE"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_OFF"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_ON"
+          Action: "com.xtc.initservice.action.CLASS_MODE_NOTIFY"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_ON_NOTIFY"
+      com.xtc.storage.monitor:
+        a4e2abd com.xtc.i3launcher/.behavior.receiver.SystemBehaviorReceiver filter 3512f52
+          Action: "com.xtc.i11.restore.type"
+          Action: "qualcomm.intent.action.ACTION_LTE_RRC_DURATION"
+          Action: "com.xtc.storage.monitor"
+      com.xtc.antiaddition.time:
+        86ed2ae com.xtc.i3launcher/.duration.receiver.TestAntiReceiver filter 4d9191c
+          Action: "com.xtc.antiaddition.time"
+          Action: "com.xtc.antiaddition.show_remind"
+          Action: "com.xtc.antiaddition.show_top"
+      com.xtc.initservice.action.SCHOOL_GUARD:
+        e388e50 com.xtc.i3launcher/com.xtc.initservice.receiver.AlarmReceiver filter be8d275
+          Action: "com.xtc.initservice.action.INIT_SERVICE"
+          Action: "com.xtc.initservice.action.POWER_OFF"
+          Action: "com.xtc.initservice.action.CLASS_MODE"
+          Action: "com.xtc.initservice.action.SCHOOL_GUARD"
+          Action: "com.xtc.initservice.action.HOLIDAY_GUARD"
+          Action: "com.xtc.initservice.action.INIT_RETRY"
+          Action: "com.xtc.initservice.action.ACCOUNT_RETRY"
+          Action: "com.xtc.initservice.action.WIFI_COLLECT"
+          Action: "com.xtc.initservice.action.CLOSE_WIFI"
+          Action: "com.xtc.initservice.action.WIFI_FINGER_COLLECT"
+          Action: "com.xtc.initservice.action.SCHOOL_WIFI_COLLECT"
+          Action: "com.xtc.initservice.action.CHECK_VERSION"
+          Action: "com.xtc.initservice.action.LOTAION_PATH_GPS"
+          Action: "com.xtc.initservice.action.LOSS_LOCATION"
+          Action: "com.android.server.xtclog.IDLE_MODE_ENABLE"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_OFF"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_ON"
+          Action: "com.xtc.initservice.action.CLASS_MODE_NOTIFY"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_ON_NOTIFY"
+      com.xtc.test.crash.trigger:
+        bf4e84f com.xtc.i3launcher/com.xtc.common.resource.exception.TestCrashReceiver filter a4b2861
+          Action: "com.xtc.test.crash.trigger"
+          mPriority=1000, mHasPartialTypes=false
+      com.xtc.install.NOT_REPORT:
+        2292bdc com.xtc.i3launcher/com.xtc.initservice.receiver.NotReportAppReceiver filter 4fe098
+          Action: "com.xtc.install.NOT_REPORT"
+      xtc.action.Config_Gps.Set_Interval:
+        f0ce4e5 com.xtc.i3launcher/.develop.gps.AgentConfigurationReceiver filter d860df3
+          Action: "xtc.action.Config_Gps"
+          Action: "xtc.action.Config_Gps.Reset_Interval"
+          Action: "xtc.action.Config_Gps.Set_Interval"
+          mPriority=2147483646, mHasPartialTypes=false
+      xtc.iot.action.UNBIND_DEVICE:
+        2b09781 com.xtc.i3launcher/.module.iot.XtcIotReceiver filter 119346f
+          Action: "android.bluetooth.adapter.action.STATE_CHANGED"
+          Action: "xtc.iot.action.POP_DISMISS"
+          Action: "xtc.iot.action.POP_RESTART"
+          Action: "xtc.iot.action.POP_SHOW"
+          Action: "xtc.iot.action.CONNECT_STATE_CHANGE"
+          Action: "xtc.iot.action.UNBIND_DEVICE"
+          Action: "xtc.iot.action.BIND_DEVICE"
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.xtc.i3launcher.action.UNLOCK_PASSWORD_SUCCESS"
+          Action: "com.xtc.i3launcher.action.UNLOCK"
+          Action: "xtc.iot.action.SYNC_TEXT"
+          Action: "ACTION_SYNC_DATA_ALARM"
+          Action: "android.intent.action.DATE_CHANGED"
+          Action: "xtc.iot.action.TOUCH_SWITCH_CHANGED"
+          Action: "com.xtc.i3launcher.ACTION_IOT_BT_ON"
+          Action: "com.xtc.i3launcher.ACTION_IOT_BT_HALF_ON"
+          Action: "xtc.iot.action.IM_NOTIFICATION_CLICK"
+          Action: "android.bluetooth.adapter.action.CONNECTION_STATE_CHANGED"
+      com.xtc.motin.action.updatetarget:
+        4596bba com.xtc.i3launcher/com.xtc.motion.MotionReceiver filter ae9964f
+          Action: "android.intent.action.DATE_CHANGED"
+          Action: "com.xtc.motin.action.updatetarget"
+      com.xtc.launcher.open_step:
+        a18e95f com.xtc.i3launcher/com.xtc.clockwidget.module.engine.CustomReceiver filter 63a4d68
+          Action: "com.xtc.theme.font_changing"
+          Action: "com.xtc.clockwidget.module.engine.update_preview"
+          Action: "com.xtc.customx.update_preview"
+          Action: "com.xtc.launcher.open_step"
+          Action: "com.xtc.launcher.update_level"
+          Action: "com.xtc.launcher.custom_behavior"
+      com.xtc.screencut.doubleclick.broadcast:
+        4c1ba6b com.xtc.i3launcher/com.android.systemui.screenshot.DoubleClickReceiver filter 6aea88b
+          Action: "com.xtc.screencut.doubleclick.broadcast"
+      xtc.iot.action.POP_DISMISS:
+        2b09781 com.xtc.i3launcher/.module.iot.XtcIotReceiver filter 119346f
+          Action: "android.bluetooth.adapter.action.STATE_CHANGED"
+          Action: "xtc.iot.action.POP_DISMISS"
+          Action: "xtc.iot.action.POP_RESTART"
+          Action: "xtc.iot.action.POP_SHOW"
+          Action: "xtc.iot.action.CONNECT_STATE_CHANGE"
+          Action: "xtc.iot.action.UNBIND_DEVICE"
+          Action: "xtc.iot.action.BIND_DEVICE"
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.xtc.i3launcher.action.UNLOCK_PASSWORD_SUCCESS"
+          Action: "com.xtc.i3launcher.action.UNLOCK"
+          Action: "xtc.iot.action.SYNC_TEXT"
+          Action: "ACTION_SYNC_DATA_ALARM"
+          Action: "android.intent.action.DATE_CHANGED"
+          Action: "xtc.iot.action.TOUCH_SWITCH_CHANGED"
+          Action: "com.xtc.i3launcher.ACTION_IOT_BT_ON"
+          Action: "com.xtc.i3launcher.ACTION_IOT_BT_HALF_ON"
+          Action: "xtc.iot.action.IM_NOTIFICATION_CLICK"
+          Action: "android.bluetooth.adapter.action.CONNECTION_STATE_CHANGED"
+      com.xtc.i3launcher.action.ACTION_SMART_POWER_SAVE_STATUS:
+        2307fac com.xtc.i3launcher/.develop.kill.ForbidBroadcastReceiver filter a9756aa
+          Action: "com.xtc.setting.action.CLASS.ACTION"
+          Action: "xtc.setting.action.POWER_SAVE_CHANGE"
+          Action: "android.intent.action.KILL_APP"
+          Action: "com.xtc.i3launcher.action.LONG_BATTERY_LIFE_CHANGE"
+          Action: "com.xtc.i3launcher.action.ACTION_SMART_POWER_SAVE_STATUS"
+          Action: "com.xtc.setting.WATCH.LOSS"
+          Action: "hyc.test.kill"
+          Action: "hyc.test.kill.whitelist"
+          mPriority=1000, mHasPartialTypes=false
+        d4a954e com.xtc.i3launcher/com.xtc.traffic.TrafficControlReceiver filter 5bc48bd
+          Action: "com.xtc.android.NETWORK_POLICY_LIMIT"
+          Action: "com.xtc.android.OPEN_MOBILE_DATA"
+          Action: "com.xtc.android.CLOSE_MOBILE_DATA"
+          Action: "com.xtc.initservice.action.traffic.setting"
+          Action: "com.xtc.i3launcher.action.LONG_BATTERY_LIFE_CHANGE"
+          Action: "com.xtc.i3launcher.action.ACTION_SMART_POWER_SAVE_STATUS"
+      com.xtc.setting.action.CLASS.ACTION:
+        2307fac com.xtc.i3launcher/.develop.kill.ForbidBroadcastReceiver filter a9756aa
+          Action: "com.xtc.setting.action.CLASS.ACTION"
+          Action: "xtc.setting.action.POWER_SAVE_CHANGE"
+          Action: "android.intent.action.KILL_APP"
+          Action: "com.xtc.i3launcher.action.LONG_BATTERY_LIFE_CHANGE"
+          Action: "com.xtc.i3launcher.action.ACTION_SMART_POWER_SAVE_STATUS"
+          Action: "com.xtc.setting.WATCH.LOSS"
+          Action: "hyc.test.kill"
+          Action: "hyc.test.kill.whitelist"
+          mPriority=1000, mHasPartialTypes=false
+        70b29c8 com.xtc.i3launcher/com.xtc.story.receiver.AlarmClockReceiver filter d1ad814
+          Action: "com.xtc.story.action.STOP_STORY"
+          Action: "android.intent.action.ACTION_POWER_CONNECTED"
+          Action: "android.intent.action.KILL_APP"
+          Action: "com.xtc.setting.WATCH.LOSS"
+          Action: "com.xtc.setting.action.CLASS.ACTION"
+      com.xtc.antiaddition.show_top:
+        86ed2ae com.xtc.i3launcher/.duration.receiver.TestAntiReceiver filter 4d9191c
+          Action: "com.xtc.antiaddition.time"
+          Action: "com.xtc.antiaddition.show_remind"
+          Action: "com.xtc.antiaddition.show_top"
+      xtc.action.Config_Gps:
+        f0ce4e5 com.xtc.i3launcher/.develop.gps.AgentConfigurationReceiver filter d860df3
+          Action: "xtc.action.Config_Gps"
+          Action: "xtc.action.Config_Gps.Reset_Interval"
+          Action: "xtc.action.Config_Gps.Set_Interval"
+          mPriority=2147483646, mHasPartialTypes=false
+      android.net.wifi.DISCONNECTED:
+        f2bea61 com.xtc.i3launcher/com.xtc.initservice.status.network.WiFiFailedReceiver filter 5e3ed7f
+          Action: "android.net.wifi.DISCONNECTED"
+          mPriority=1000, mHasPartialTypes=false
+      com.xtc.initservice.action.LOAD_UNLOCK_CONTENT:
+        f228986 com.xtc.i3launcher/com.xtc.keyguard.unlock.UnlockContentAlarmReceiver filter 8e7a649
+          Action: "com.xtc.initservice.action.LOAD_UNLOCK_CONTENT"
+      xtc.iot.action.POP_SHOW:
+        2b09781 com.xtc.i3launcher/.module.iot.XtcIotReceiver filter 119346f
+          Action: "android.bluetooth.adapter.action.STATE_CHANGED"
+          Action: "xtc.iot.action.POP_DISMISS"
+          Action: "xtc.iot.action.POP_RESTART"
+          Action: "xtc.iot.action.POP_SHOW"
+          Action: "xtc.iot.action.CONNECT_STATE_CHANGE"
+          Action: "xtc.iot.action.UNBIND_DEVICE"
+          Action: "xtc.iot.action.BIND_DEVICE"
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.xtc.i3launcher.action.UNLOCK_PASSWORD_SUCCESS"
+          Action: "com.xtc.i3launcher.action.UNLOCK"
+          Action: "xtc.iot.action.SYNC_TEXT"
+          Action: "ACTION_SYNC_DATA_ALARM"
+          Action: "android.intent.action.DATE_CHANGED"
+          Action: "xtc.iot.action.TOUCH_SWITCH_CHANGED"
+          Action: "com.xtc.i3launcher.ACTION_IOT_BT_ON"
+          Action: "com.xtc.i3launcher.ACTION_IOT_BT_HALF_ON"
+          Action: "xtc.iot.action.IM_NOTIFICATION_CLICK"
+          Action: "android.bluetooth.adapter.action.CONNECTION_STATE_CHANGED"
+      com.xtc.launcher.moduleswitch.INIT_ACTION:
+        a203ff3 com.xtc.i3launcher/com.xtc.initservice.receiver.DozeReceiver filter 60120f1
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.xtc.launcher.moduleswitch.INIT_ACTION"
+          Action: "com.xtc.doze.ACTION_CHANGE"
+          Action: "com.xtc.doze.ACTION_DOZE_NIGHT"
+        fbea98 com.xtc.i3launcher/com.xtc.authoritymanage.receiver.InitAuthorityReceiver filter 6489fc8
+          Action: "com.xtc.sync.record.trigger"
+          Action: "com.xtc.initservice.action.INIT_SUCCESS"
+          Action: "com.xtc.launcher.moduleswitch.INIT_ACTION"
+      com.xtc.i3launcher.action.ICON_CHANGE:
+        71f0214 com.xtc.i3launcher/com.xtc.themelib.server.ThemeChangeReceiver filter 64e59e3
+          Action: "com.xtc.i3launcher.action.ICON_CHANGE"
+          Action: "com.xtc.dialstore.action.CLOCK_CHANGE"
+          Action: "com.xtc.i3launcher.action.BACKGROUND_CHANGE"
+          Action: "com.xtc.i3launcher.action.THEME_PACK_CHANGE"
+          Action: "com.xtc.i3launcher.action.CHARGE_ANIM_CHANGE"
+      com.xtc.i3launcher.module.out.water.broadcast:
+        5443d2d com.xtc.i3launcher/.module.inwater.InWaterBroadcastReceiver filter e424450
+          Action: "com.xtc.i3launcher.module.in.water.broadcast"
+          Action: "com.xtc.i3launcher.module.out.water.broadcast"
+      com.xtc.initservice.action.FIRST_BIND_WATCH:
+        965ec0a com.xtc.i3launcher/.duration.receiver.ReportDurationReceiver filter d67428f
+          Action: "com.xtc.sync.record.trigger"
+          Action: "com.xtc.initservice.action.INIT_SUCCESS"
+          Action: "com.xtc.initservice.action.FIRST_BIND_WATCH"
+        b3f9247 com.xtc.i3launcher/com.xtc.sporthealth.SportHealthReceiver filter fc43862
+          Action: "com.xtc.sync.record.trigger"
+          Action: "ACTION_CREATE_WEAR_REMIND_NOTIFICATION"
+          Action: "ACTION_WEAR_REMIND"
+          Action: "ACTION_START_WEAR_REMIND_ALARM"
+          Action: "com.xtc.initservice.action.FIRST_BIND_WATCH"
+          Action: "ACTION_LOW_FEVER_REMINDER"
+          Action: "ACTION_UPDATE_WEAR_STATE"
+      com.xtc.i3launcher.action.UNLOCK:
+        2b09781 com.xtc.i3launcher/.module.iot.XtcIotReceiver filter 119346f
+          Action: "android.bluetooth.adapter.action.STATE_CHANGED"
+          Action: "xtc.iot.action.POP_DISMISS"
+          Action: "xtc.iot.action.POP_RESTART"
+          Action: "xtc.iot.action.POP_SHOW"
+          Action: "xtc.iot.action.CONNECT_STATE_CHANGE"
+          Action: "xtc.iot.action.UNBIND_DEVICE"
+          Action: "xtc.iot.action.BIND_DEVICE"
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.xtc.i3launcher.action.UNLOCK_PASSWORD_SUCCESS"
+          Action: "com.xtc.i3launcher.action.UNLOCK"
+          Action: "xtc.iot.action.SYNC_TEXT"
+          Action: "ACTION_SYNC_DATA_ALARM"
+          Action: "android.intent.action.DATE_CHANGED"
+          Action: "xtc.iot.action.TOUCH_SWITCH_CHANGED"
+          Action: "com.xtc.i3launcher.ACTION_IOT_BT_ON"
+          Action: "com.xtc.i3launcher.ACTION_IOT_BT_HALF_ON"
+          Action: "xtc.iot.action.IM_NOTIFICATION_CLICK"
+          Action: "android.bluetooth.adapter.action.CONNECTION_STATE_CHANGED"
+      com.xtc.setting.WATCH.LOSS:
+        2307fac com.xtc.i3launcher/.develop.kill.ForbidBroadcastReceiver filter a9756aa
+          Action: "com.xtc.setting.action.CLASS.ACTION"
+          Action: "xtc.setting.action.POWER_SAVE_CHANGE"
+          Action: "android.intent.action.KILL_APP"
+          Action: "com.xtc.i3launcher.action.LONG_BATTERY_LIFE_CHANGE"
+          Action: "com.xtc.i3launcher.action.ACTION_SMART_POWER_SAVE_STATUS"
+          Action: "com.xtc.setting.WATCH.LOSS"
+          Action: "hyc.test.kill"
+          Action: "hyc.test.kill.whitelist"
+          mPriority=1000, mHasPartialTypes=false
+        70b29c8 com.xtc.i3launcher/com.xtc.story.receiver.AlarmClockReceiver filter d1ad814
+          Action: "com.xtc.story.action.STOP_STORY"
+          Action: "android.intent.action.ACTION_POWER_CONNECTED"
+          Action: "android.intent.action.KILL_APP"
+          Action: "com.xtc.setting.WATCH.LOSS"
+          Action: "com.xtc.setting.action.CLASS.ACTION"
+      com.xtc.launcher.action.module_switch_alarm:
+        762944d com.xtc.i3launcher/.receiver.ModuleSwitchReceiver filter 3040d77
+          Action: "com.xtc.initservice.action.INIT_SUCCESS"
+          Action: "com.xtc.initservice.action.MODULE_SWITCH"
+          Action: "com.xtc.launcher.action.module_switch_alarm"
+      com.xtc.dial.ACTION.SCREEN_PASSWORD_SET:
+        16fd768 com.xtc.i3launcher/com.xtc.systemui.pop.screenpassword.ScreenPasswordReceiver filter aecab08
+          Action: "com.xtc.dial.ACTION.SCREEN_PASSWORD_SET"
+          Action: "com.xtc.dial.ACTION.SCREEN_PASSWORD_RESET"
+      android.provider.Telephony.SECRET_CODE:
+        16b4d76 com.xtc.i3launcher/.duration.receiver.StartDurationReceiver filter dbe6925
+          Action: "android.provider.Telephony.SECRET_CODE"
+      com.xtc.doze.ACTION_DOZE_NIGHT:
+        a203ff3 com.xtc.i3launcher/com.xtc.initservice.receiver.DozeReceiver filter 60120f1
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.xtc.launcher.moduleswitch.INIT_ACTION"
+          Action: "com.xtc.doze.ACTION_CHANGE"
+          Action: "com.xtc.doze.ACTION_DOZE_NIGHT"
+      com.xtc.initservice.action.LOTAION_PATH_GPS:
+        e388e50 com.xtc.i3launcher/com.xtc.initservice.receiver.AlarmReceiver filter be8d275
+          Action: "com.xtc.initservice.action.INIT_SERVICE"
+          Action: "com.xtc.initservice.action.POWER_OFF"
+          Action: "com.xtc.initservice.action.CLASS_MODE"
+          Action: "com.xtc.initservice.action.SCHOOL_GUARD"
+          Action: "com.xtc.initservice.action.HOLIDAY_GUARD"
+          Action: "com.xtc.initservice.action.INIT_RETRY"
+          Action: "com.xtc.initservice.action.ACCOUNT_RETRY"
+          Action: "com.xtc.initservice.action.WIFI_COLLECT"
+          Action: "com.xtc.initservice.action.CLOSE_WIFI"
+          Action: "com.xtc.initservice.action.WIFI_FINGER_COLLECT"
+          Action: "com.xtc.initservice.action.SCHOOL_WIFI_COLLECT"
+          Action: "com.xtc.initservice.action.CHECK_VERSION"
+          Action: "com.xtc.initservice.action.LOTAION_PATH_GPS"
+          Action: "com.xtc.initservice.action.LOSS_LOCATION"
+          Action: "com.android.server.xtclog.IDLE_MODE_ENABLE"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_OFF"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_ON"
+          Action: "com.xtc.initservice.action.CLASS_MODE_NOTIFY"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_ON_NOTIFY"
+      com.xtc.theme.font_changing:
+        a18e95f com.xtc.i3launcher/com.xtc.clockwidget.module.engine.CustomReceiver filter 63a4d68
+          Action: "com.xtc.theme.font_changing"
+          Action: "com.xtc.clockwidget.module.engine.update_preview"
+          Action: "com.xtc.customx.update_preview"
+          Action: "com.xtc.launcher.open_step"
+          Action: "com.xtc.launcher.update_level"
+          Action: "com.xtc.launcher.custom_behavior"
+      com.xtc.i3launcher.action.BIRTHDAY_ENTRANCE:
+        28d1a74 com.xtc.i3launcher/.receiver.BirthdayEntranceReceiver filter 5e01102
+          Action: "com.xtc.i3launcher.action.BIRTHDAY_ENTRANCE"
+      android.intent.action.TIMEZONE_CHANGED:
+        ddbcb9d com.xtc.i3launcher/.receiver.TimeZoneChangeReceiver filter f220a13
+          Action: "android.intent.action.TIMEZONE_CHANGED"
+      com.xtc.migration.action.MIGRATE_DONE:
+        70db812 com.xtc.i3launcher/com.xtc.initservice.receiver.MigrateReceiver filter 1eaa4d6
+          Action: "com.xtc.migration.action.MIGRATE_DONE"
+      com.xtc.initservice.action.BG_PLAY_ADDICTION:
+        b512849 com.xtc.i3launcher/.duration.receiver.AlarmClockReceiver filter ba52dee
+          Action: "com.xtc.initservice.action.ANTI_ADDICTION"
+          Action: "com.xtc.initservice.action.ANTI_ADDICTION_REMIND"
+          Action: "com.xtc.initservice.action.FIVE_MINUTES_ANTI_ADDICTION"
+          Action: "com.xtc.initservice.action.ZERO"
+          Action: "com.xtc.initservice.action.GET_DIVERT_REPORT"
+          Action: "com.xtc.initservice.action.ANTI_SINGLE_ADDICTION"
+          Action: "com.xtc.initservice.action.BG_PLAY_ADDICTION"
+      com.xtc.setting.binding_wifi_conn:
+        ed90be3 com.xtc.i3launcher/com.xtc.systemui.pop.PopWindowManager$BindBroadcastReceiver filter 8e10cc6
+          Action: "com.xtc.setting.binding_wifi_conn"
+      com.xtc.i3launcher.action.SYNC_DATA_STATUS:
+        89b69e0 com.xtc.i3launcher/.module.init.DataSyncStatusReceiver filter 1a4e638
+          Action: "com.xtc.i3launcher.action.SYNC_DATA_STATUS"
+      com.xtc.dialstore.action.CLOCK_CHANGE:
+        71f0214 com.xtc.i3launcher/com.xtc.themelib.server.ThemeChangeReceiver filter 64e59e3
+          Action: "com.xtc.i3launcher.action.ICON_CHANGE"
+          Action: "com.xtc.dialstore.action.CLOCK_CHANGE"
+          Action: "com.xtc.i3launcher.action.BACKGROUND_CHANGE"
+          Action: "com.xtc.i3launcher.action.THEME_PACK_CHANGE"
+          Action: "com.xtc.i3launcher.action.CHARGE_ANIM_CHANGE"
+      xtc.iot.action.SYNC_TEXT:
+        2b09781 com.xtc.i3launcher/.module.iot.XtcIotReceiver filter 119346f
+          Action: "android.bluetooth.adapter.action.STATE_CHANGED"
+          Action: "xtc.iot.action.POP_DISMISS"
+          Action: "xtc.iot.action.POP_RESTART"
+          Action: "xtc.iot.action.POP_SHOW"
+          Action: "xtc.iot.action.CONNECT_STATE_CHANGE"
+          Action: "xtc.iot.action.UNBIND_DEVICE"
+          Action: "xtc.iot.action.BIND_DEVICE"
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.xtc.i3launcher.action.UNLOCK_PASSWORD_SUCCESS"
+          Action: "com.xtc.i3launcher.action.UNLOCK"
+          Action: "xtc.iot.action.SYNC_TEXT"
+          Action: "ACTION_SYNC_DATA_ALARM"
+          Action: "android.intent.action.DATE_CHANGED"
+          Action: "xtc.iot.action.TOUCH_SWITCH_CHANGED"
+          Action: "com.xtc.i3launcher.ACTION_IOT_BT_ON"
+          Action: "com.xtc.i3launcher.ACTION_IOT_BT_HALF_ON"
+          Action: "xtc.iot.action.IM_NOTIFICATION_CLICK"
+          Action: "android.bluetooth.adapter.action.CONNECTION_STATE_CHANGED"
+      com.xtc.bigdata.action.UPLOAD_USE_TIME:
+        67ff262 com.xtc.i3launcher/com.xtc.initservice.other.preschool.receiver.UseTimeReceiver filter 2a59357
+          Action: "com.xtc.i3launcher.action.ACTION_LAUNCHER_START"
+          Action: "android.intent.action.ACTION_SHUTDOWN"
+          Action: "android.intent.action.DATE_CHANGED"
+          Action: "com.xtc.bigdata.action.UPLOAD_USE_TIME"
+      com.xtc.dial.action.looppicture.switchonoff:
+        7ae8499 com.xtc.i3launcher/.other.looppicture.reciver.LoopPictureSwitchBroadCastReceiver filter d2eee9e
+          Action: "com.xtc.dial.action.looppicture.switchonoff"
+          Action: "com.xtc.dial.action.looppicture.battery.status"
+          mPriority=1000, mHasPartialTypes=false
+      com.xtc.initservice.action.SCHOOL_WIFI_COLLECT:
+        e388e50 com.xtc.i3launcher/com.xtc.initservice.receiver.AlarmReceiver filter be8d275
+          Action: "com.xtc.initservice.action.INIT_SERVICE"
+          Action: "com.xtc.initservice.action.POWER_OFF"
+          Action: "com.xtc.initservice.action.CLASS_MODE"
+          Action: "com.xtc.initservice.action.SCHOOL_GUARD"
+          Action: "com.xtc.initservice.action.HOLIDAY_GUARD"
+          Action: "com.xtc.initservice.action.INIT_RETRY"
+          Action: "com.xtc.initservice.action.ACCOUNT_RETRY"
+          Action: "com.xtc.initservice.action.WIFI_COLLECT"
+          Action: "com.xtc.initservice.action.CLOSE_WIFI"
+          Action: "com.xtc.initservice.action.WIFI_FINGER_COLLECT"
+          Action: "com.xtc.initservice.action.SCHOOL_WIFI_COLLECT"
+          Action: "com.xtc.initservice.action.CHECK_VERSION"
+          Action: "com.xtc.initservice.action.LOTAION_PATH_GPS"
+          Action: "com.xtc.initservice.action.LOSS_LOCATION"
+          Action: "com.android.server.xtclog.IDLE_MODE_ENABLE"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_OFF"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_ON"
+          Action: "com.xtc.initservice.action.CLASS_MODE_NOTIFY"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_ON_NOTIFY"
+      com.xtc.im.core.push_info_changed:
+        90b435e com.xtc.i3launcher/.receiver.PushStatusChangedReceiver filter 4c23b4e
+          Action: "com.xtc.im.core.push_info_changed"
+        106833f com.xtc.i3launcher/com.xtc.initservice.other.mode.im.IMPushInfoReceiver filter fae6e44
+          Action: "com.xtc.im.core.push_info_changed"
+        d7d440c com.xtc.i3launcher/com.xtc.im.watch.receiver.PushInfoReceiver filter 25c0047
+          Action: "com.xtc.im.core.push_info_changed"
+      com.xtc.xws.friend.deal:
+        659d155 com.xtc.i3launcher/com.xtc.recentcall.receiver.FriendAddOrRemoveReceiver filter aca3f69
+          Action: "com.xtc.xws.friend.deal"
+      com.xtc.i3launcher.action.CHARGE_ANIM_CHANGE:
+        71f0214 com.xtc.i3launcher/com.xtc.themelib.server.ThemeChangeReceiver filter 64e59e3
+          Action: "com.xtc.i3launcher.action.ICON_CHANGE"
+          Action: "com.xtc.dialstore.action.CLOCK_CHANGE"
+          Action: "com.xtc.i3launcher.action.BACKGROUND_CHANGE"
+          Action: "com.xtc.i3launcher.action.THEME_PACK_CHANGE"
+          Action: "com.xtc.i3launcher.action.CHARGE_ANIM_CHANGE"
+      android.intent.action.BOOT_COMPLETED:
+        2b09781 com.xtc.i3launcher/.module.iot.XtcIotReceiver filter 119346f
+          Action: "android.bluetooth.adapter.action.STATE_CHANGED"
+          Action: "xtc.iot.action.POP_DISMISS"
+          Action: "xtc.iot.action.POP_RESTART"
+          Action: "xtc.iot.action.POP_SHOW"
+          Action: "xtc.iot.action.CONNECT_STATE_CHANGE"
+          Action: "xtc.iot.action.UNBIND_DEVICE"
+          Action: "xtc.iot.action.BIND_DEVICE"
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.xtc.i3launcher.action.UNLOCK_PASSWORD_SUCCESS"
+          Action: "com.xtc.i3launcher.action.UNLOCK"
+          Action: "xtc.iot.action.SYNC_TEXT"
+          Action: "ACTION_SYNC_DATA_ALARM"
+          Action: "android.intent.action.DATE_CHANGED"
+          Action: "xtc.iot.action.TOUCH_SWITCH_CHANGED"
+          Action: "com.xtc.i3launcher.ACTION_IOT_BT_ON"
+          Action: "com.xtc.i3launcher.ACTION_IOT_BT_HALF_ON"
+          Action: "xtc.iot.action.IM_NOTIFICATION_CLICK"
+          Action: "android.bluetooth.adapter.action.CONNECTION_STATE_CHANGED"
+        b0fd467 com.xtc.i3launcher/com.xtc.traffic.lowtrafficstatus.LowTrafficReceiver filter e82beb2
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.xtc.im.TCP_CONNECT_FAILED"
+        a203ff3 com.xtc.i3launcher/com.xtc.initservice.receiver.DozeReceiver filter 60120f1
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.xtc.launcher.moduleswitch.INIT_ACTION"
+          Action: "com.xtc.doze.ACTION_CHANGE"
+          Action: "com.xtc.doze.ACTION_DOZE_NIGHT"
+        b3b3c13 com.xtc.i3launcher/.status.battery.monitor.reciver.BatteryMonitorReceiver filter d2071ba
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.xtc.status.battery.action.BATTERY_MONITOR"
+          Action: "com.xtc.status.battery.action.TODAY_RANKINGS"
+          Action: "android.intent.action.ACTION_SHUTDOWN"
+          Action: "com.xtc.initservice.action.SYNC_ACCOUNT_SUCCESS"
+          Action: "android.action.BUGREPORT_FINISHED"
+          mPriority=2147483647, mHasPartialTypes=false
+      com.xtc.initservice.action.CLASS_MODE:
+        e388e50 com.xtc.i3launcher/com.xtc.initservice.receiver.AlarmReceiver filter be8d275
+          Action: "com.xtc.initservice.action.INIT_SERVICE"
+          Action: "com.xtc.initservice.action.POWER_OFF"
+          Action: "com.xtc.initservice.action.CLASS_MODE"
+          Action: "com.xtc.initservice.action.SCHOOL_GUARD"
+          Action: "com.xtc.initservice.action.HOLIDAY_GUARD"
+          Action: "com.xtc.initservice.action.INIT_RETRY"
+          Action: "com.xtc.initservice.action.ACCOUNT_RETRY"
+          Action: "com.xtc.initservice.action.WIFI_COLLECT"
+          Action: "com.xtc.initservice.action.CLOSE_WIFI"
+          Action: "com.xtc.initservice.action.WIFI_FINGER_COLLECT"
+          Action: "com.xtc.initservice.action.SCHOOL_WIFI_COLLECT"
+          Action: "com.xtc.initservice.action.CHECK_VERSION"
+          Action: "com.xtc.initservice.action.LOTAION_PATH_GPS"
+          Action: "com.xtc.initservice.action.LOSS_LOCATION"
+          Action: "com.android.server.xtclog.IDLE_MODE_ENABLE"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_OFF"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_ON"
+          Action: "com.xtc.initservice.action.CLASS_MODE_NOTIFY"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_ON_NOTIFY"
+      ACTION_CREATE_WEAR_REMIND_NOTIFICATION:
+        b3f9247 com.xtc.i3launcher/com.xtc.sporthealth.SportHealthReceiver filter fc43862
+          Action: "com.xtc.sync.record.trigger"
+          Action: "ACTION_CREATE_WEAR_REMIND_NOTIFICATION"
+          Action: "ACTION_WEAR_REMIND"
+          Action: "ACTION_START_WEAR_REMIND_ALARM"
+          Action: "com.xtc.initservice.action.FIRST_BIND_WATCH"
+          Action: "ACTION_LOW_FEVER_REMINDER"
+          Action: "ACTION_UPDATE_WEAR_STATE"
+      com.xtc.initservice.action.ACCOUNT_RETRY:
+        e388e50 com.xtc.i3launcher/com.xtc.initservice.receiver.AlarmReceiver filter be8d275
+          Action: "com.xtc.initservice.action.INIT_SERVICE"
+          Action: "com.xtc.initservice.action.POWER_OFF"
+          Action: "com.xtc.initservice.action.CLASS_MODE"
+          Action: "com.xtc.initservice.action.SCHOOL_GUARD"
+          Action: "com.xtc.initservice.action.HOLIDAY_GUARD"
+          Action: "com.xtc.initservice.action.INIT_RETRY"
+          Action: "com.xtc.initservice.action.ACCOUNT_RETRY"
+          Action: "com.xtc.initservice.action.WIFI_COLLECT"
+          Action: "com.xtc.initservice.action.CLOSE_WIFI"
+          Action: "com.xtc.initservice.action.WIFI_FINGER_COLLECT"
+          Action: "com.xtc.initservice.action.SCHOOL_WIFI_COLLECT"
+          Action: "com.xtc.initservice.action.CHECK_VERSION"
+          Action: "com.xtc.initservice.action.LOTAION_PATH_GPS"
+          Action: "com.xtc.initservice.action.LOSS_LOCATION"
+          Action: "com.android.server.xtclog.IDLE_MODE_ENABLE"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_OFF"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_ON"
+          Action: "com.xtc.initservice.action.CLASS_MODE_NOTIFY"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_ON_NOTIFY"
+      com.xtc.antiaddition.show_remind:
+        86ed2ae com.xtc.i3launcher/.duration.receiver.TestAntiReceiver filter 4d9191c
+          Action: "com.xtc.antiaddition.time"
+          Action: "com.xtc.antiaddition.show_remind"
+          Action: "com.xtc.antiaddition.show_top"
+      android.intent.action.ACTION_POWER_CONNECTED:
+        ec4376a com.xtc.i3launcher/.receiver.FlashReceiver filter 59f78ab
+          Action: "android.intent.action.ACTION_POWER_CONNECTED"
+        70b29c8 com.xtc.i3launcher/com.xtc.story.receiver.AlarmClockReceiver filter d1ad814
+          Action: "com.xtc.story.action.STOP_STORY"
+          Action: "android.intent.action.ACTION_POWER_CONNECTED"
+          Action: "android.intent.action.KILL_APP"
+          Action: "com.xtc.setting.WATCH.LOSS"
+          Action: "com.xtc.setting.action.CLASS.ACTION"
+      android.intent.action.DATE_CHANGED:
+        86a145b com.xtc.i3launcher/.behavior.receiver.DateChangeReceiver filter 394e595
+          Action: "android.intent.action.DATE_CHANGED"
+          mPriority=10000, mHasPartialTypes=false
+        2b09781 com.xtc.i3launcher/.module.iot.XtcIotReceiver filter 119346f
+          Action: "android.bluetooth.adapter.action.STATE_CHANGED"
+          Action: "xtc.iot.action.POP_DISMISS"
+          Action: "xtc.iot.action.POP_RESTART"
+          Action: "xtc.iot.action.POP_SHOW"
+          Action: "xtc.iot.action.CONNECT_STATE_CHANGE"
+          Action: "xtc.iot.action.UNBIND_DEVICE"
+          Action: "xtc.iot.action.BIND_DEVICE"
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.xtc.i3launcher.action.UNLOCK_PASSWORD_SUCCESS"
+          Action: "com.xtc.i3launcher.action.UNLOCK"
+          Action: "xtc.iot.action.SYNC_TEXT"
+          Action: "ACTION_SYNC_DATA_ALARM"
+          Action: "android.intent.action.DATE_CHANGED"
+          Action: "xtc.iot.action.TOUCH_SWITCH_CHANGED"
+          Action: "com.xtc.i3launcher.ACTION_IOT_BT_ON"
+          Action: "com.xtc.i3launcher.ACTION_IOT_BT_HALF_ON"
+          Action: "xtc.iot.action.IM_NOTIFICATION_CLICK"
+          Action: "android.bluetooth.adapter.action.CONNECTION_STATE_CHANGED"
+        67ff262 com.xtc.i3launcher/com.xtc.initservice.other.preschool.receiver.UseTimeReceiver filter 2a59357
+          Action: "com.xtc.i3launcher.action.ACTION_LAUNCHER_START"
+          Action: "android.intent.action.ACTION_SHUTDOWN"
+          Action: "android.intent.action.DATE_CHANGED"
+          Action: "com.xtc.bigdata.action.UPLOAD_USE_TIME"
+        4596bba com.xtc.i3launcher/com.xtc.motion.MotionReceiver filter ae9964f
+          Action: "android.intent.action.DATE_CHANGED"
+          Action: "com.xtc.motin.action.updatetarget"
+      com.xtc.initservice.im.data:
+        eb6cb02 com.xtc.i3launcher/com.xtc.initservice.receiver.InitServiceIMReceiver filter a69b3b9
+          Action: "com.xtc.initservice.im.data"
+          mPriority=1000, mHasPartialTypes=false
+      ACTION_UPDATE_WEAR_STATE:
+        b3f9247 com.xtc.i3launcher/com.xtc.sporthealth.SportHealthReceiver filter fc43862
+          Action: "com.xtc.sync.record.trigger"
+          Action: "ACTION_CREATE_WEAR_REMIND_NOTIFICATION"
+          Action: "ACTION_WEAR_REMIND"
+          Action: "ACTION_START_WEAR_REMIND_ALARM"
+          Action: "com.xtc.initservice.action.FIRST_BIND_WATCH"
+          Action: "ACTION_LOW_FEVER_REMINDER"
+          Action: "ACTION_UPDATE_WEAR_STATE"
+      android.bluetooth.adapter.action.CONNECTION_STATE_CHANGED:
+        2b09781 com.xtc.i3launcher/.module.iot.XtcIotReceiver filter 119346f
+          Action: "android.bluetooth.adapter.action.STATE_CHANGED"
+          Action: "xtc.iot.action.POP_DISMISS"
+          Action: "xtc.iot.action.POP_RESTART"
+          Action: "xtc.iot.action.POP_SHOW"
+          Action: "xtc.iot.action.CONNECT_STATE_CHANGE"
+          Action: "xtc.iot.action.UNBIND_DEVICE"
+          Action: "xtc.iot.action.BIND_DEVICE"
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.xtc.i3launcher.action.UNLOCK_PASSWORD_SUCCESS"
+          Action: "com.xtc.i3launcher.action.UNLOCK"
+          Action: "xtc.iot.action.SYNC_TEXT"
+          Action: "ACTION_SYNC_DATA_ALARM"
+          Action: "android.intent.action.DATE_CHANGED"
+          Action: "xtc.iot.action.TOUCH_SWITCH_CHANGED"
+          Action: "com.xtc.i3launcher.ACTION_IOT_BT_ON"
+          Action: "com.xtc.i3launcher.ACTION_IOT_BT_HALF_ON"
+          Action: "xtc.iot.action.IM_NOTIFICATION_CLICK"
+          Action: "android.bluetooth.adapter.action.CONNECTION_STATE_CHANGED"
+      com.xtc.launcher.update_level:
+        a18e95f com.xtc.i3launcher/com.xtc.clockwidget.module.engine.CustomReceiver filter 63a4d68
+          Action: "com.xtc.theme.font_changing"
+          Action: "com.xtc.clockwidget.module.engine.update_preview"
+          Action: "com.xtc.customx.update_preview"
+          Action: "com.xtc.launcher.open_step"
+          Action: "com.xtc.launcher.update_level"
+          Action: "com.xtc.launcher.custom_behavior"
+      com.xtc.share.start.app:
+        c094f8 com.xtc.i3launcher/.receiver.StartShareAppReceiver filter 3197dd
+          Action: "com.xtc.share.start.app"
+      com.xtc.i3launcher.action.LONG_BATTERY_LIFE_CHANGE:
+        2307fac com.xtc.i3launcher/.develop.kill.ForbidBroadcastReceiver filter a9756aa
+          Action: "com.xtc.setting.action.CLASS.ACTION"
+          Action: "xtc.setting.action.POWER_SAVE_CHANGE"
+          Action: "android.intent.action.KILL_APP"
+          Action: "com.xtc.i3launcher.action.LONG_BATTERY_LIFE_CHANGE"
+          Action: "com.xtc.i3launcher.action.ACTION_SMART_POWER_SAVE_STATUS"
+          Action: "com.xtc.setting.WATCH.LOSS"
+          Action: "hyc.test.kill"
+          Action: "hyc.test.kill.whitelist"
+          mPriority=1000, mHasPartialTypes=false
+        d4a954e com.xtc.i3launcher/com.xtc.traffic.TrafficControlReceiver filter 5bc48bd
+          Action: "com.xtc.android.NETWORK_POLICY_LIMIT"
+          Action: "com.xtc.android.OPEN_MOBILE_DATA"
+          Action: "com.xtc.android.CLOSE_MOBILE_DATA"
+          Action: "com.xtc.initservice.action.traffic.setting"
+          Action: "com.xtc.i3launcher.action.LONG_BATTERY_LIFE_CHANGE"
+          Action: "com.xtc.i3launcher.action.ACTION_SMART_POWER_SAVE_STATUS"
+      com.xtc.initservice.action.CHECK_VERSION:
+        e388e50 com.xtc.i3launcher/com.xtc.initservice.receiver.AlarmReceiver filter be8d275
+          Action: "com.xtc.initservice.action.INIT_SERVICE"
+          Action: "com.xtc.initservice.action.POWER_OFF"
+          Action: "com.xtc.initservice.action.CLASS_MODE"
+          Action: "com.xtc.initservice.action.SCHOOL_GUARD"
+          Action: "com.xtc.initservice.action.HOLIDAY_GUARD"
+          Action: "com.xtc.initservice.action.INIT_RETRY"
+          Action: "com.xtc.initservice.action.ACCOUNT_RETRY"
+          Action: "com.xtc.initservice.action.WIFI_COLLECT"
+          Action: "com.xtc.initservice.action.CLOSE_WIFI"
+          Action: "com.xtc.initservice.action.WIFI_FINGER_COLLECT"
+          Action: "com.xtc.initservice.action.SCHOOL_WIFI_COLLECT"
+          Action: "com.xtc.initservice.action.CHECK_VERSION"
+          Action: "com.xtc.initservice.action.LOTAION_PATH_GPS"
+          Action: "com.xtc.initservice.action.LOSS_LOCATION"
+          Action: "com.android.server.xtclog.IDLE_MODE_ENABLE"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_OFF"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_ON"
+          Action: "com.xtc.initservice.action.CLASS_MODE_NOTIFY"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_ON_NOTIFY"
+      com.xtc.initservice.action.ANTI_ADDICTION_REMIND:
+        b512849 com.xtc.i3launcher/.duration.receiver.AlarmClockReceiver filter ba52dee
+          Action: "com.xtc.initservice.action.ANTI_ADDICTION"
+          Action: "com.xtc.initservice.action.ANTI_ADDICTION_REMIND"
+          Action: "com.xtc.initservice.action.FIVE_MINUTES_ANTI_ADDICTION"
+          Action: "com.xtc.initservice.action.ZERO"
+          Action: "com.xtc.initservice.action.GET_DIVERT_REPORT"
+          Action: "com.xtc.initservice.action.ANTI_SINGLE_ADDICTION"
+          Action: "com.xtc.initservice.action.BG_PLAY_ADDICTION"
+      ACTION_START_WEAR_REMIND_ALARM:
+        b3f9247 com.xtc.i3launcher/com.xtc.sporthealth.SportHealthReceiver filter fc43862
+          Action: "com.xtc.sync.record.trigger"
+          Action: "ACTION_CREATE_WEAR_REMIND_NOTIFICATION"
+          Action: "ACTION_WEAR_REMIND"
+          Action: "ACTION_START_WEAR_REMIND_ALARM"
+          Action: "com.xtc.initservice.action.FIRST_BIND_WATCH"
+          Action: "ACTION_LOW_FEVER_REMINDER"
+          Action: "ACTION_UPDATE_WEAR_STATE"
+      com.xtc.initservice.action.SLEEP_MODE_ON:
+        e388e50 com.xtc.i3launcher/com.xtc.initservice.receiver.AlarmReceiver filter be8d275
+          Action: "com.xtc.initservice.action.INIT_SERVICE"
+          Action: "com.xtc.initservice.action.POWER_OFF"
+          Action: "com.xtc.initservice.action.CLASS_MODE"
+          Action: "com.xtc.initservice.action.SCHOOL_GUARD"
+          Action: "com.xtc.initservice.action.HOLIDAY_GUARD"
+          Action: "com.xtc.initservice.action.INIT_RETRY"
+          Action: "com.xtc.initservice.action.ACCOUNT_RETRY"
+          Action: "com.xtc.initservice.action.WIFI_COLLECT"
+          Action: "com.xtc.initservice.action.CLOSE_WIFI"
+          Action: "com.xtc.initservice.action.WIFI_FINGER_COLLECT"
+          Action: "com.xtc.initservice.action.SCHOOL_WIFI_COLLECT"
+          Action: "com.xtc.initservice.action.CHECK_VERSION"
+          Action: "com.xtc.initservice.action.LOTAION_PATH_GPS"
+          Action: "com.xtc.initservice.action.LOSS_LOCATION"
+          Action: "com.android.server.xtclog.IDLE_MODE_ENABLE"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_OFF"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_ON"
+          Action: "com.xtc.initservice.action.CLASS_MODE_NOTIFY"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_ON_NOTIFY"
+      qualcomm.intent.action.ACTION_LTE_RRC_DURATION:
+        a4e2abd com.xtc.i3launcher/.behavior.receiver.SystemBehaviorReceiver filter 3512f52
+          Action: "com.xtc.i11.restore.type"
+          Action: "qualcomm.intent.action.ACTION_LTE_RRC_DURATION"
+          Action: "com.xtc.storage.monitor"
+      com.xtc.i3launcher.ACTION_IOT_BT_ON:
+        2b09781 com.xtc.i3launcher/.module.iot.XtcIotReceiver filter 119346f
+          Action: "android.bluetooth.adapter.action.STATE_CHANGED"
+          Action: "xtc.iot.action.POP_DISMISS"
+          Action: "xtc.iot.action.POP_RESTART"
+          Action: "xtc.iot.action.POP_SHOW"
+          Action: "xtc.iot.action.CONNECT_STATE_CHANGE"
+          Action: "xtc.iot.action.UNBIND_DEVICE"
+          Action: "xtc.iot.action.BIND_DEVICE"
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.xtc.i3launcher.action.UNLOCK_PASSWORD_SUCCESS"
+          Action: "com.xtc.i3launcher.action.UNLOCK"
+          Action: "xtc.iot.action.SYNC_TEXT"
+          Action: "ACTION_SYNC_DATA_ALARM"
+          Action: "android.intent.action.DATE_CHANGED"
+          Action: "xtc.iot.action.TOUCH_SWITCH_CHANGED"
+          Action: "com.xtc.i3launcher.ACTION_IOT_BT_ON"
+          Action: "com.xtc.i3launcher.ACTION_IOT_BT_HALF_ON"
+          Action: "xtc.iot.action.IM_NOTIFICATION_CLICK"
+          Action: "android.bluetooth.adapter.action.CONNECTION_STATE_CHANGED"
+      xtc.iot.action.TOUCH_SWITCH_CHANGED:
+        2b09781 com.xtc.i3launcher/.module.iot.XtcIotReceiver filter 119346f
+          Action: "android.bluetooth.adapter.action.STATE_CHANGED"
+          Action: "xtc.iot.action.POP_DISMISS"
+          Action: "xtc.iot.action.POP_RESTART"
+          Action: "xtc.iot.action.POP_SHOW"
+          Action: "xtc.iot.action.CONNECT_STATE_CHANGE"
+          Action: "xtc.iot.action.UNBIND_DEVICE"
+          Action: "xtc.iot.action.BIND_DEVICE"
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.xtc.i3launcher.action.UNLOCK_PASSWORD_SUCCESS"
+          Action: "com.xtc.i3launcher.action.UNLOCK"
+          Action: "xtc.iot.action.SYNC_TEXT"
+          Action: "ACTION_SYNC_DATA_ALARM"
+          Action: "android.intent.action.DATE_CHANGED"
+          Action: "xtc.iot.action.TOUCH_SWITCH_CHANGED"
+          Action: "com.xtc.i3launcher.ACTION_IOT_BT_ON"
+          Action: "com.xtc.i3launcher.ACTION_IOT_BT_HALF_ON"
+          Action: "xtc.iot.action.IM_NOTIFICATION_CLICK"
+          Action: "android.bluetooth.adapter.action.CONNECTION_STATE_CHANGED"
+      xtc.setting.CALL_STANDBY_DISPLAY:
+        f332dd1 com.xtc.i3launcher/com.xtc.initservice.receiver.CallStandbyDisplayReceiver filter 51115ac
+          Action: "xtc.setting.CALL_STANDBY_DISPLAY"
+      com.xtc.status.battery.action.BATTERY_MONITOR:
+        b3b3c13 com.xtc.i3launcher/.status.battery.monitor.reciver.BatteryMonitorReceiver filter d2071ba
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.xtc.status.battery.action.BATTERY_MONITOR"
+          Action: "com.xtc.status.battery.action.TODAY_RANKINGS"
+          Action: "android.intent.action.ACTION_SHUTDOWN"
+          Action: "com.xtc.initservice.action.SYNC_ACCOUNT_SUCCESS"
+          Action: "android.action.BUGREPORT_FINISHED"
+          mPriority=2147483647, mHasPartialTypes=false
+      com.xtc.dial.action.looppicture.battery.status:
+        7ae8499 com.xtc.i3launcher/.other.looppicture.reciver.LoopPictureSwitchBroadCastReceiver filter d2eee9e
+          Action: "com.xtc.dial.action.looppicture.switchonoff"
+          Action: "com.xtc.dial.action.looppicture.battery.status"
+          mPriority=1000, mHasPartialTypes=false
+      android.net.wifi.COLLECT_SCAN_RESULTS:
+        1666036 com.xtc.i3launcher/.location.receiver.WifiCollectReceiver filter e1442e5
+          Action: "android.net.wifi.COLLECT_SCAN_RESULTS"
+      ACTION_SYNC_DATA_ALARM:
+        2b09781 com.xtc.i3launcher/.module.iot.XtcIotReceiver filter 119346f
+          Action: "android.bluetooth.adapter.action.STATE_CHANGED"
+          Action: "xtc.iot.action.POP_DISMISS"
+          Action: "xtc.iot.action.POP_RESTART"
+          Action: "xtc.iot.action.POP_SHOW"
+          Action: "xtc.iot.action.CONNECT_STATE_CHANGE"
+          Action: "xtc.iot.action.UNBIND_DEVICE"
+          Action: "xtc.iot.action.BIND_DEVICE"
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.xtc.i3launcher.action.UNLOCK_PASSWORD_SUCCESS"
+          Action: "com.xtc.i3launcher.action.UNLOCK"
+          Action: "xtc.iot.action.SYNC_TEXT"
+          Action: "ACTION_SYNC_DATA_ALARM"
+          Action: "android.intent.action.DATE_CHANGED"
+          Action: "xtc.iot.action.TOUCH_SWITCH_CHANGED"
+          Action: "com.xtc.i3launcher.ACTION_IOT_BT_ON"
+          Action: "com.xtc.i3launcher.ACTION_IOT_BT_HALF_ON"
+          Action: "xtc.iot.action.IM_NOTIFICATION_CLICK"
+          Action: "android.bluetooth.adapter.action.CONNECTION_STATE_CHANGED"
+      com.xtc.i3launcher.action.generate.ec:
+        9ab9b37 com.xtc.i3launcher/.receiver.CodeCoverageReceiver filter c83d320
+          Action: "com.xtc.i3launcher.action.generate.ec"
+      ACTION_LOW_FEVER_REMINDER:
+        b3f9247 com.xtc.i3launcher/com.xtc.sporthealth.SportHealthReceiver filter fc43862
+          Action: "com.xtc.sync.record.trigger"
+          Action: "ACTION_CREATE_WEAR_REMIND_NOTIFICATION"
+          Action: "ACTION_WEAR_REMIND"
+          Action: "ACTION_START_WEAR_REMIND_ALARM"
+          Action: "com.xtc.initservice.action.FIRST_BIND_WATCH"
+          Action: "ACTION_LOW_FEVER_REMINDER"
+          Action: "ACTION_UPDATE_WEAR_STATE"
+      hyc.test.kill.whitelist:
+        2307fac com.xtc.i3launcher/.develop.kill.ForbidBroadcastReceiver filter a9756aa
+          Action: "com.xtc.setting.action.CLASS.ACTION"
+          Action: "xtc.setting.action.POWER_SAVE_CHANGE"
+          Action: "android.intent.action.KILL_APP"
+          Action: "com.xtc.i3launcher.action.LONG_BATTERY_LIFE_CHANGE"
+          Action: "com.xtc.i3launcher.action.ACTION_SMART_POWER_SAVE_STATUS"
+          Action: "com.xtc.setting.WATCH.LOSS"
+          Action: "hyc.test.kill"
+          Action: "hyc.test.kill.whitelist"
+          mPriority=1000, mHasPartialTypes=false
+      com.xtc.launcher.ACTION_CHANGE_REGION:
+        ca03f7c com.xtc.i3launcher/com.xtc.bigdata.monitor.receiver.MonitorStartReceiver filter eb0e99d
+          Action: "com.xtc.launcher.ACTION_CHANGE_REGION"
+      com.android.xtc.CALL_ACTIVE:
+        ae608a4 com.xtc.i3launcher/.behavior.receiver.HeartbeatNetStatusReceiver filter 26c3376
+          Action: "com.xtc.sync.record.trigger"
+          Action: "com.android.xtc.CALL_ACTIVE"
+          mPriority=1000, mHasPartialTypes=false
+      com.xtc.test.monitor.dump:
+        f7bf8b2 com.xtc.i3launcher/.MonitorReceiver filter b256fb4
+          Action: "com.xtc.test.monitor.start"
+          Action: "com.xtc.test.monitor.stop"
+          Action: "com.xtc.test.monitor.dump"
+          mPriority=1000, mHasPartialTypes=false
+      com.xtc.test.monitor.stop:
+        f7bf8b2 com.xtc.i3launcher/.MonitorReceiver filter b256fb4
+          Action: "com.xtc.test.monitor.start"
+          Action: "com.xtc.test.monitor.stop"
+          Action: "com.xtc.test.monitor.dump"
+          mPriority=1000, mHasPartialTypes=false
+      android.richinfo.net.conn.CONNECTIVITY_CHANGE:
+        111844 com.xtc.i3launcher/cn.richinfo.mt.receiver.MTBroadCastReceiver filter 7590df0
+          Action: "cn.richinfo.mutm.action.HEARTBEAT"
+          Action: "android.richinfo.net.conn.CONNECTIVITY_CHANGE"
+      com.xtc.initservice.action.MODULE_SWITCH:
+        762944d com.xtc.i3launcher/.receiver.ModuleSwitchReceiver filter 3040d77
+          Action: "com.xtc.initservice.action.INIT_SUCCESS"
+          Action: "com.xtc.initservice.action.MODULE_SWITCH"
+          Action: "com.xtc.launcher.action.module_switch_alarm"
+      com.xtc.i3launcher.action.nodisturb:
+        d6bd60d com.xtc.i3launcher/.receiver.NoDisturbReceiver filter a8abe5a
+          Action: "com.xtc.i3launcher.action.nodisturb"
+      com.xtc.sync.record.trigger:
+        965ec0a com.xtc.i3launcher/.duration.receiver.ReportDurationReceiver filter d67428f
+          Action: "com.xtc.sync.record.trigger"
+          Action: "com.xtc.initservice.action.INIT_SUCCESS"
+          Action: "com.xtc.initservice.action.FIRST_BIND_WATCH"
+        ae608a4 com.xtc.i3launcher/.behavior.receiver.HeartbeatNetStatusReceiver filter 26c3376
+          Action: "com.xtc.sync.record.trigger"
+          Action: "com.android.xtc.CALL_ACTIVE"
+          mPriority=1000, mHasPartialTypes=false
+        b3f9247 com.xtc.i3launcher/com.xtc.sporthealth.SportHealthReceiver filter fc43862
+          Action: "com.xtc.sync.record.trigger"
+          Action: "ACTION_CREATE_WEAR_REMIND_NOTIFICATION"
+          Action: "ACTION_WEAR_REMIND"
+          Action: "ACTION_START_WEAR_REMIND_ALARM"
+          Action: "com.xtc.initservice.action.FIRST_BIND_WATCH"
+          Action: "ACTION_LOW_FEVER_REMINDER"
+          Action: "ACTION_UPDATE_WEAR_STATE"
+        fbea98 com.xtc.i3launcher/com.xtc.authoritymanage.receiver.InitAuthorityReceiver filter 6489fc8
+          Action: "com.xtc.sync.record.trigger"
+          Action: "com.xtc.initservice.action.INIT_SUCCESS"
+          Action: "com.xtc.launcher.moduleswitch.INIT_ACTION"
+      com.xtc.story.parent.recommend:
+        e2cedfe com.xtc.i3launcher/com.xtc.story.receiver.StoryImReceiver filter add4267
+          Action: "com.xtc.story.parent.recommend"
+      com.xtc.launcher.ACTIOON_CHANGE_LANGUAGE:
+        d3049c2 com.xtc.i3launcher/.language.ChangeLanguageReceiver filter daf487
+          Action: "com.xtc.launcher.ACTIOON_CHANGE_LANGUAGE"
+      android.intent.action.NEW_OUTGOING_CALL:
+        93b5003 com.xtc.i3launcher/com.xtc.systemui.pop.quickdial.OutCallReceiver filter 8ab4611
+          Action: "android.intent.action.NEW_OUTGOING_CALL"
+          Action: "com.xtc.close.refuse.switch"
+      ACTION_WEAR_REMIND:
+        b3f9247 com.xtc.i3launcher/com.xtc.sporthealth.SportHealthReceiver filter fc43862
+          Action: "com.xtc.sync.record.trigger"
+          Action: "ACTION_CREATE_WEAR_REMIND_NOTIFICATION"
+          Action: "ACTION_WEAR_REMIND"
+          Action: "ACTION_START_WEAR_REMIND_ALARM"
+          Action: "com.xtc.initservice.action.FIRST_BIND_WATCH"
+          Action: "ACTION_LOW_FEVER_REMINDER"
+          Action: "ACTION_UPDATE_WEAR_STATE"
+      com.xtc.bigdata.action.fixtimetriger:
+        214b3d3 com.xtc.i3launcher/com.xtc.bigdata.report.upload.FixTimeReceiver filter 4ef7e12
+          Action: "com.xtc.bigdata.action.fixtimetriger"
+      xtc.iot.action.CONNECT_STATE_CHANGE:
+        2b09781 com.xtc.i3launcher/.module.iot.XtcIotReceiver filter 119346f
+          Action: "android.bluetooth.adapter.action.STATE_CHANGED"
+          Action: "xtc.iot.action.POP_DISMISS"
+          Action: "xtc.iot.action.POP_RESTART"
+          Action: "xtc.iot.action.POP_SHOW"
+          Action: "xtc.iot.action.CONNECT_STATE_CHANGE"
+          Action: "xtc.iot.action.UNBIND_DEVICE"
+          Action: "xtc.iot.action.BIND_DEVICE"
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.xtc.i3launcher.action.UNLOCK_PASSWORD_SUCCESS"
+          Action: "com.xtc.i3launcher.action.UNLOCK"
+          Action: "xtc.iot.action.SYNC_TEXT"
+          Action: "ACTION_SYNC_DATA_ALARM"
+          Action: "android.intent.action.DATE_CHANGED"
+          Action: "xtc.iot.action.TOUCH_SWITCH_CHANGED"
+          Action: "com.xtc.i3launcher.ACTION_IOT_BT_ON"
+          Action: "com.xtc.i3launcher.ACTION_IOT_BT_HALF_ON"
+          Action: "xtc.iot.action.IM_NOTIFICATION_CLICK"
+          Action: "android.bluetooth.adapter.action.CONNECTION_STATE_CHANGED"
+      android.intent.action.ACTION_SHUTDOWN:
+        9cd0b10 com.xtc.i3launcher/com.xtc.initservice.receiver.ShutdownReceiver filter cfeca7b
+          Action: "android.intent.action.ACTION_SHUTDOWN"
+          mPriority=2147483647, mHasPartialTypes=false
+        67ff262 com.xtc.i3launcher/com.xtc.initservice.other.preschool.receiver.UseTimeReceiver filter 2a59357
+          Action: "com.xtc.i3launcher.action.ACTION_LAUNCHER_START"
+          Action: "android.intent.action.ACTION_SHUTDOWN"
+          Action: "android.intent.action.DATE_CHANGED"
+          Action: "com.xtc.bigdata.action.UPLOAD_USE_TIME"
+        b3b3c13 com.xtc.i3launcher/.status.battery.monitor.reciver.BatteryMonitorReceiver filter d2071ba
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.xtc.status.battery.action.BATTERY_MONITOR"
+          Action: "com.xtc.status.battery.action.TODAY_RANKINGS"
+          Action: "android.intent.action.ACTION_SHUTDOWN"
+          Action: "com.xtc.initservice.action.SYNC_ACCOUNT_SUCCESS"
+          Action: "android.action.BUGREPORT_FINISHED"
+          mPriority=2147483647, mHasPartialTypes=false
+      android.intent.action.KILL_APP:
+        2307fac com.xtc.i3launcher/.develop.kill.ForbidBroadcastReceiver filter a9756aa
+          Action: "com.xtc.setting.action.CLASS.ACTION"
+          Action: "xtc.setting.action.POWER_SAVE_CHANGE"
+          Action: "android.intent.action.KILL_APP"
+          Action: "com.xtc.i3launcher.action.LONG_BATTERY_LIFE_CHANGE"
+          Action: "com.xtc.i3launcher.action.ACTION_SMART_POWER_SAVE_STATUS"
+          Action: "com.xtc.setting.WATCH.LOSS"
+          Action: "hyc.test.kill"
+          Action: "hyc.test.kill.whitelist"
+          mPriority=1000, mHasPartialTypes=false
+        70b29c8 com.xtc.i3launcher/com.xtc.story.receiver.AlarmClockReceiver filter d1ad814
+          Action: "com.xtc.story.action.STOP_STORY"
+          Action: "android.intent.action.ACTION_POWER_CONNECTED"
+          Action: "android.intent.action.KILL_APP"
+          Action: "com.xtc.setting.WATCH.LOSS"
+          Action: "com.xtc.setting.action.CLASS.ACTION"
+      com.xtc.i3launcher.module.quickdial.broadcast:
+        40cc609 com.xtc.i3launcher/com.xtc.systemui.pop.quickdial.QuickDialReceiver filter 1685223
+          Action: "com.xtc.i3launcher.module.quickdial.broadcast"
+      com.xtc.initservice.action.POWER_OFF:
+        e388e50 com.xtc.i3launcher/com.xtc.initservice.receiver.AlarmReceiver filter be8d275
+          Action: "com.xtc.initservice.action.INIT_SERVICE"
+          Action: "com.xtc.initservice.action.POWER_OFF"
+          Action: "com.xtc.initservice.action.CLASS_MODE"
+          Action: "com.xtc.initservice.action.SCHOOL_GUARD"
+          Action: "com.xtc.initservice.action.HOLIDAY_GUARD"
+          Action: "com.xtc.initservice.action.INIT_RETRY"
+          Action: "com.xtc.initservice.action.ACCOUNT_RETRY"
+          Action: "com.xtc.initservice.action.WIFI_COLLECT"
+          Action: "com.xtc.initservice.action.CLOSE_WIFI"
+          Action: "com.xtc.initservice.action.WIFI_FINGER_COLLECT"
+          Action: "com.xtc.initservice.action.SCHOOL_WIFI_COLLECT"
+          Action: "com.xtc.initservice.action.CHECK_VERSION"
+          Action: "com.xtc.initservice.action.LOTAION_PATH_GPS"
+          Action: "com.xtc.initservice.action.LOSS_LOCATION"
+          Action: "com.android.server.xtclog.IDLE_MODE_ENABLE"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_OFF"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_ON"
+          Action: "com.xtc.initservice.action.CLASS_MODE_NOTIFY"
+          Action: "com.xtc.initservice.action.SLEEP_MODE_ON_NOTIFY"
+      xtc.action.Config_Gps.Reset_Interval:
+        f0ce4e5 com.xtc.i3launcher/.develop.gps.AgentConfigurationReceiver filter d860df3
+          Action: "xtc.action.Config_Gps"
+          Action: "xtc.action.Config_Gps.Reset_Interval"
+          Action: "xtc.action.Config_Gps.Set_Interval"
+          mPriority=2147483646, mHasPartialTypes=false
+      com.xtc.i3launcher.ACTION_IOT_BT_HALF_ON:
+        2b09781 com.xtc.i3launcher/.module.iot.XtcIotReceiver filter 119346f
+          Action: "android.bluetooth.adapter.action.STATE_CHANGED"
+          Action: "xtc.iot.action.POP_DISMISS"
+          Action: "xtc.iot.action.POP_RESTART"
+          Action: "xtc.iot.action.POP_SHOW"
+          Action: "xtc.iot.action.CONNECT_STATE_CHANGE"
+          Action: "xtc.iot.action.UNBIND_DEVICE"
+          Action: "xtc.iot.action.BIND_DEVICE"
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "com.xtc.i3launcher.action.UNLOCK_PASSWORD_SUCCESS"
+          Action: "com.xtc.i3launcher.action.UNLOCK"
+          Action: "xtc.iot.action.SYNC_TEXT"
+          Action: "ACTION_SYNC_DATA_ALARM"
+          Action: "android.intent.action.DATE_CHANGED"
+          Action: "xtc.iot.action.TOUCH_SWITCH_CHANGED"
+          Action: "com.xtc.i3launcher.ACTION_IOT_BT_ON"
+          Action: "com.xtc.i3launcher.ACTION_IOT_BT_HALF_ON"
+          Action: "xtc.iot.action.IM_NOTIFICATION_CLICK"
+          Action: "android.bluetooth.adapter.action.CONNECTION_STATE_CHANGED"
+      com.xtc.android.CLOSE_MOBILE_DATA:
+        d4a954e com.xtc.i3launcher/com.xtc.traffic.TrafficControlReceiver filter 5bc48bd
+          Action: "com.xtc.android.NETWORK_POLICY_LIMIT"
+          Action: "com.xtc.android.OPEN_MOBILE_DATA"
+          Action: "com.xtc.android.CLOSE_MOBILE_DATA"
+          Action: "com.xtc.initservice.action.traffic.setting"
+          Action: "com.xtc.i3launcher.action.LONG_BATTERY_LIFE_CHANGE"
+          Action: "com.xtc.i3launcher.action.ACTION_SMART_POWER_SAVE_STATUS"
+      com.xtc.story.action.STOP_STORY:
+        70b29c8 com.xtc.i3launcher/com.xtc.story.receiver.AlarmClockReceiver filter d1ad814
+          Action: "com.xtc.story.action.STOP_STORY"
+          Action: "android.intent.action.ACTION_POWER_CONNECTED"
+          Action: "android.intent.action.KILL_APP"
+          Action: "com.xtc.setting.WATCH.LOSS"
+          Action: "com.xtc.setting.action.CLASS.ACTION"
+
+Service Resolver Table:
+  Non-Data Actions:
+      com.xtc.im.app.revive.pushdata:
+        1bd400e com.xtc.i3launcher/com.xtc.im.core.app.bridge.AppReviveService filter d0b19a2
+          Action: "com.xtc.im.app.revive.pushinfo"
+          Action: "com.xtc.im.app.revive.pushdata"
+      com.xtc.im.app.revive.pushinfo:
+        1bd400e com.xtc.i3launcher/com.xtc.im.core.app.bridge.AppReviveService filter d0b19a2
+          Action: "com.xtc.im.app.revive.pushinfo"
+          Action: "com.xtc.im.app.revive.pushdata"
+      com.xtc.traffic.service.TrafficService:
+        fecba2f com.xtc.i3launcher/com.xtc.traffic.service.TrafficService filter 7e2f797
+          Action: "com.xtc.traffic.service.TrafficService"
+      com.xtc.location.action.LocationService:
+        7dfc83c com.xtc.i3launcher/.location.service.AgentLocationService filter 8dd9d84
+          Action: "com.xtc.location.action.LocationService"
+      com.xtc.i3launcher.action.FlipSnapService:
+        3b2b9c5 com.xtc.i3launcher/.other.camera.FlipSnapService filter dba7643
+          Action: "com.xtc.i3launcher.action.FlipSnapService"
+          mPriority=1000, mHasPartialTypes=false
+      com.xtc.story.MUSIC_SERVICE_SEARCH_PLAY:
+        b114f1a com.xtc.i3launcher/com.xtc.story.service.StoryPlayService filter 69f216
+          Action: "com.xtc.story.MUSIC_SERVICE_SEARCH_PLAY"
+      com.xtc.im.core.push.PushService:
+        494ca4b com.xtc.i3launcher/com.xtc.im.core.push.PushService filter 472796d
+          Action: "com.xtc.im.core.push.PushService"
+      android.service.notification.NotificationListenerService:
+        9ff2c28 com.xtc.i3launcher/com.xtc.systemui.statusbar.notification.NotificationListener filter ce0e5f9
+          Action: "android.service.notification.NotificationListenerService"
+      com.xtc.assistantapi.directive:
+        a2d41 com.xtc.i3launcher/.assistant.AssistantIntentService filter 33ef4c0
+          Action: "com.xtc.assistantapi.directive"
+          Category: "android.intent.category.DEFAULT"
+      com.xtc.contact.dialer.ContactDialerService:
+        f6542e6 com.xtc.i3launcher/.other.contact.service.ContactDialerService filter 202cff2
+          Action: "com.xtc.contact.dialer.ContactDialerService"
+          Category: "android.intent.category.DEFAULT"
+      android.service.wallpaper.WallpaperService:
+        c63c027 com.xtc.i3launcher/com.xtc.clockwidget.module.wallpaper.GreenPointWallpaperService filter 969f93e
+          Action: "android.service.wallpaper.WallpaperService"
+        2ee2d4 com.xtc.i3launcher/com.xtc.clockwidget.module.engine.CLWallpaperService filter 4339f
+          Action: "android.service.wallpaper.WallpaperService"
+        10b5c7d com.xtc.i3launcher/com.xtc.clockwidget.module.engine.StaticWallpaperService filter 57e9cec
+          Action: "android.service.wallpaper.WallpaperService"
+        db2a772 com.xtc.i3launcher/com.xtc.clockwidget.module.engine.SpecialDialWallpaperService filter 540e8b5
+          Action: "android.service.wallpaper.WallpaperService"
+        84237c3 com.xtc.i3launcher/com.xtc.clockwidget.module.engine.PreschoolWallpaperService filter 4886b4a
+          Action: "android.service.wallpaper.WallpaperService"
+        5015840 com.xtc.i3launcher/com.xtc.clockwidget.module.engine.XTCWallpaperService filter 4026abb
+          Action: "android.service.wallpaper.WallpaperService"
+        bf64379 com.xtc.i3launcher/com.xtc.clockwidget.module.engine.XTCWallpaperService2 filter 92e9bd8
+          Action: "android.service.wallpaper.WallpaperService"
+        8ffc8be com.xtc.i3launcher/com.xtc.clockwidget.module.engine.EmptyWallpaperService filter d645b31
+          Action: "android.service.wallpaper.WallpaperService"
+      com.xtc.im.watch.bridge:
+        5068d1f com.xtc.i3launcher/com.xtc.im.watch.bridge.BridgeService filter 4d57633
+          Action: "com.xtc.im.watch.bridge"
+
+Permissions:
+  Permission [com.xtc.headset.permission.HEADSET] (7c3b86c):
+    sourcePackage=com.xtc.i3launcher
+    uid=1000 gids=null type=0 prot=signature
+    perm=Permission{e9e35 com.xtc.headset.permission.HEADSET}
+    packageSetting=PackageSetting{64be2c5 com.xtc.i3launcher/1000}
+  Permission [com.xtc.i3launcher.permission.READ_DNS] (c6bb2ca):
+    sourcePackage=com.xtc.i3launcher
+    uid=1000 gids=null type=0 prot=normal
+    perm=Permission{c90dc3b com.xtc.i3launcher.permission.READ_DNS}
+    packageSetting=PackageSetting{64be2c5 com.xtc.i3launcher/1000}
+  Permission [com.xtc.i3launcher.permission.RECEIVE_FIRST_LOAD_BROADCAST] (d69ef58):
+    sourcePackage=com.xtc.i3launcher
+    uid=1000 gids=null type=0 prot=signature|privileged
+    perm=Permission{317e8b1 com.xtc.i3launcher.permission.RECEIVE_FIRST_LOAD_BROADCAST}
+    packageSetting=PackageSetting{64be2c5 com.xtc.i3launcher/1000}
+  Permission [com.xtc.motion.permission.READ_MOTION_STATE] (3fa3196):
+    sourcePackage=com.xtc.i3launcher
+    uid=1000 gids=null type=0 prot=dangerous
+    perm=Permission{ca70117 com.xtc.motion.permission.READ_MOTION_STATE}
+    packageSetting=PackageSetting{64be2c5 com.xtc.i3launcher/1000}
+  Permission [com.xtc.i3launcher.permission.RECEIVE_LAUNCH_BROADCASTS] (43aa904):
+    sourcePackage=com.xtc.i3launcher
+    uid=1000 gids=null type=0 prot=signature
+    perm=Permission{9915eed com.xtc.i3launcher.permission.RECEIVE_LAUNCH_BROADCASTS}
+    packageSetting=PackageSetting{64be2c5 com.xtc.i3launcher/1000}
+  Permission [com.xtc.i3launcher.permission.UNLOCK_PASSWORD] (61fd122):
+    sourcePackage=com.xtc.i3launcher
+    uid=1000 gids=null type=0 prot=signature
+    perm=Permission{f9097b3 com.xtc.i3launcher.permission.UNLOCK_PASSWORD}
+    packageSetting=PackageSetting{64be2c5 com.xtc.i3launcher/1000}
+  Permission [com.xtc.permission.SEND_PUSH_MESSAGE] (63b5170):
+    sourcePackage=com.xtc.i3launcher
+    uid=1000 gids=null type=0 prot=signature|privileged
+    perm=Permission{6b1fce9 com.xtc.permission.SEND_PUSH_MESSAGE}
+    packageSetting=PackageSetting{64be2c5 com.xtc.i3launcher/1000}
+  Permission [com.xtc.i3launcher.oldcontact.PROVIDER] (a0ddd6e):
+    sourcePackage=com.xtc.i3launcher
+    uid=1000 gids=null type=0 prot=normal
+    perm=Permission{272fc0f com.xtc.i3launcher.oldcontact.PROVIDER}
+    packageSetting=PackageSetting{64be2c5 com.xtc.i3launcher/1000}
+
+Registered ContentProviders:
+  com.xtc.i3launcher/com.xtc.contact.provider.OldLauncherContactForXWSProvider:
+    Provider{65c149c com.xtc.i3launcher/com.xtc.contact.provider.OldLauncherContactForXWSProvider}
+  com.xtc.i3launcher/com.xtc.funmanager.provider.FunDataProvider:
+    Provider{247ea5 com.xtc.i3launcher/com.xtc.funmanager.provider.FunDataProvider}
+  com.xtc.i3launcher/com.xtc.gdprmanager.GdprDataProvider:
+    Provider{6be627a com.xtc.i3launcher/com.xtc.gdprmanager.GdprDataProvider}
+  com.xtc.i3launcher/.module.apptransfer.AppProvider:
+    Provider{56d4a2b com.xtc.i3launcher/.module.apptransfer.AppProvider}
+  com.xtc.i3launcher/com.xtc.initservice.other.mode.service.official_disable.data.OfficialDisabledProvider:
+    Provider{463de88 com.xtc.i3launcher/com.xtc.initservice.other.mode.service.official_disable.data.OfficialDisabledProvider}
+  com.xtc.i3launcher/.provider.PresetIconAccountProvider:
+    Provider{1836021 com.xtc.i3launcher/.provider.PresetIconAccountProvider}
+  com.xtc.i3launcher/com.xtc.initservice.provider.WatchAccountProvider:
+    Provider{6c02c46 com.xtc.i3launcher/com.xtc.initservice.provider.WatchAccountProvider}
+  com.xtc.i3launcher/leakcanary.internal.PlumberInstaller:
+    Provider{1745e07 com.xtc.i3launcher/leakcanary.internal.PlumberInstaller}
+  com.xtc.i3launcher/com.xtc.contact.provider.other.ClassModeDialWhiteProvider:
+    Provider{39c5b34 com.xtc.i3launcher/com.xtc.contact.provider.other.ClassModeDialWhiteProvider}
+  com.xtc.i3launcher/com.xtc.sporthealth.legacy.SportSummaryProvider:
+    Provider{b94dd5d com.xtc.i3launcher/com.xtc.sporthealth.legacy.SportSummaryProvider}
+  com.xtc.i3launcher/.provider.PresetIconProvider:
+    Provider{cc2c6d2 com.xtc.i3launcher/.provider.PresetIconProvider}
+  com.xtc.i3launcher/.module.apptransfer.AppDataProvider:
+    Provider{feed3a3 com.xtc.i3launcher/.module.apptransfer.AppDataProvider}
+  com.xtc.i3launcher/com.xtc.domain.provider.DomainConfigFileProvider:
+    Provider{3df6a0 com.xtc.i3launcher/com.xtc.domain.provider.DomainConfigFileProvider}
+  com.xtc.i3launcher/.provider.SelfStartProvider:
+    Provider{b46f259 com.xtc.i3launcher/.provider.SelfStartProvider}
+  com.xtc.i3launcher/leakcanary.internal.MainProcessAppWatcherInstaller:
+    Provider{4e27e1e com.xtc.i3launcher/leakcanary.internal.MainProcessAppWatcherInstaller}
+  com.xtc.i3launcher/com.xtc.authoritymanage.provider.AuthorityWhiteListProvider:
+    Provider{1106ff com.xtc.i3launcher/com.xtc.authoritymanage.provider.AuthorityWhiteListProvider}
+  com.xtc.i3launcher/com.xtc.sporthealth.legacy.HeartRateContentProvider:
+    Provider{f9bdccc com.xtc.i3launcher/com.xtc.sporthealth.legacy.HeartRateContentProvider}
+  com.xtc.i3launcher/com.xtc.systemui.lockscreen.PasswordContentProvider:
+    Provider{46b5b15 com.xtc.i3launcher/com.xtc.systemui.lockscreen.PasswordContentProvider}
+  com.xtc.i3launcher/com.xtc.business.iot.provider.DeviceInfoProvider:
+    Provider{eb45e2a com.xtc.i3launcher/com.xtc.business.iot.provider.DeviceInfoProvider}
+  com.xtc.i3launcher/com.xtc.initservice.provider.BaseDataProvider:
+    Provider{5f9141b com.xtc.i3launcher/com.xtc.initservice.provider.BaseDataProvider}
+  com.xtc.i3launcher/.duration.provider.AntiAddictionProvider:
+    Provider{70ff9b8 com.xtc.i3launcher/.duration.provider.AntiAddictionProvider}
+  com.xtc.i3launcher/com.xtc.web.core.provider.JumpContentProvider:
+    Provider{c339391 com.xtc.i3launcher/com.xtc.web.core.provider.JumpContentProvider}
+  com.xtc.i3launcher/com.xtc.initservice.other.mode.service.official_disable.data.AbnormalDisabledProvider:
+    Provider{c1232f6 com.xtc.i3launcher/com.xtc.initservice.other.mode.service.official_disable.data.AbnormalDisabledProvider}
+  com.xtc.i3launcher/.duration.provider.DurationProvider:
+    Provider{f8ad6f7 com.xtc.i3launcher/.duration.provider.DurationProvider}
+  com.xtc.i3launcher/com.xtc.osweichat.provider.WeiChatCtaPermissionProvider:
+    Provider{5a6f964 com.xtc.i3launcher/com.xtc.osweichat.provider.WeiChatCtaPermissionProvider}
+  com.xtc.i3launcher/com.xtc.clockwidget.provider.UserRankInfoProvider:
+    Provider{f6cd7cd com.xtc.i3launcher/com.xtc.clockwidget.provider.UserRankInfoProvider}
+  com.xtc.i3launcher/com.xtc.dns.provider.HttpDnsContentProvider:
+    Provider{a68882 com.xtc.i3launcher/com.xtc.dns.provider.HttpDnsContentProvider}
+  com.xtc.i3launcher/com.xtc.initservice.provider.watch.WatchDataProvider:
+    Provider{b0beb93 com.xtc.i3launcher/com.xtc.initservice.provider.watch.WatchDataProvider}
+  com.xtc.i3launcher/com.xtc.sporthealth.legacy.XtcSensorProvider:
+    Provider{c8c47d0 com.xtc.i3launcher/com.xtc.sporthealth.legacy.XtcSensorProvider}
+  com.xtc.i3launcher/com.xtc.initservice.provider.AppInfoProvider:
+    Provider{7c23c9 com.xtc.i3launcher/com.xtc.initservice.provider.AppInfoProvider}
+  com.xtc.i3launcher/com.xtc.clockwidget.provider.DialVersionProvider:
+    Provider{e38aace com.xtc.i3launcher/com.xtc.clockwidget.provider.DialVersionProvider}
+  com.xtc.i3launcher/com.xtc.systemui.statusbar.data.SystemUiProvider:
+    Provider{b7fadef com.xtc.i3launcher/com.xtc.systemui.statusbar.data.SystemUiProvider}
+  com.xtc.i3launcher/com.xtc.authoritymanage.provider.OauthRelationProvider:
+    Provider{23610fc com.xtc.i3launcher/com.xtc.authoritymanage.provider.OauthRelationProvider}
+  com.xtc.i3launcher/com.xtc.faceunlock.provider.QueryFaceDataProvider:
+    Provider{91a3385 com.xtc.i3launcher/com.xtc.faceunlock.provider.QueryFaceDataProvider}
+  com.xtc.i3launcher/com.xtc.authoritymanage.provider.PersonalAuthProvider:
+    Provider{9b8a5da com.xtc.i3launcher/com.xtc.authoritymanage.provider.PersonalAuthProvider}
+  com.xtc.i3launcher/leakcanary.internal.LeakCanaryFileProvider:
+    Provider{6c33a0b com.xtc.i3launcher/leakcanary.internal.LeakCanaryFileProvider}
+  com.xtc.i3launcher/.assistant.provider.AssistantProvider:
+    Provider{c5140e8 com.xtc.i3launcher/.assistant.provider.AssistantProvider}
+  com.xtc.i3launcher/.provider.ServerTimeProvider:
+    Provider{bcf8301 com.xtc.i3launcher/.provider.ServerTimeProvider}
+  com.xtc.i3launcher/.duration.provider.AntiAddictionConfigProvider:
+    Provider{50b45a6 com.xtc.i3launcher/.duration.provider.AntiAddictionConfigProvider}
+  com.xtc.i3launcher/com.xtc.motion.MotionContentProvider:
+    Provider{9696be7 com.xtc.i3launcher/com.xtc.motion.MotionContentProvider}
+  com.xtc.i3launcher/com.xtc.modulemanager.provider.ModuleDataProvider:
+    Provider{c6d8394 com.xtc.i3launcher/com.xtc.modulemanager.provider.ModuleDataProvider}
+  com.xtc.i3launcher/com.xtc.bigdata.report.db.UserBehaviorProvider:
+    Provider{1304e3d com.xtc.i3launcher/com.xtc.bigdata.report.db.UserBehaviorProvider}
+  com.xtc.i3launcher/com.xtc.themelib.server.ThemeServerProvider:
+    Provider{9961632 com.xtc.i3launcher/com.xtc.themelib.server.ThemeServerProvider}
+
+ContentProvider Authorities:
+  [com.xtc.i3launcher.assistant]:
+    Provider{c5140e8 com.xtc.i3launcher/.assistant.provider.AssistantProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.squareup.leakcanary.fileprovider.com.xtc.i3launcher]:
+    Provider{6c33a0b com.xtc.i3launcher/leakcanary.internal.LeakCanaryFileProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.server_time]:
+    Provider{bcf8301 com.xtc.i3launcher/.provider.ServerTimeProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.i3launcher.oldcontact]:
+    Provider{65c149c com.xtc.i3launcher/com.xtc.contact.provider.OldLauncherContactForXWSProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.i3launcher.oauth.relation]:
+    Provider{23610fc com.xtc.i3launcher/com.xtc.authoritymanage.provider.OauthRelationProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.i3launcher.anti.duration]:
+    Provider{f8ad6f7 com.xtc.i3launcher/.duration.provider.DurationProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.business.iot.DeviceInfoProvider]:
+    Provider{eb45e2a com.xtc.i3launcher/com.xtc.business.iot.provider.DeviceInfoProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.i3launcher.official.disabled]:
+    Provider{463de88 com.xtc.i3launcher/com.xtc.initservice.other.mode.service.official_disable.data.OfficialDisabledProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.gdprdata]:
+    Provider{6be627a com.xtc.i3launcher/com.xtc.gdprmanager.GdprDataProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.heartrate]:
+    Provider{f9bdccc com.xtc.i3launcher/com.xtc.sporthealth.legacy.HeartRateContentProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.moduledata]:
+    Provider{c6d8394 com.xtc.i3launcher/com.xtc.modulemanager.provider.ModuleDataProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.i3launcher.com.xtc.httpdns.provider]:
+    Provider{a68882 com.xtc.i3launcher/com.xtc.dns.provider.HttpDnsContentProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.sportsummary]:
+    Provider{b94dd5d com.xtc.i3launcher/com.xtc.sporthealth.legacy.SportSummaryProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.anti.addiction]:
+    Provider{70ff9b8 com.xtc.i3launcher/.duration.provider.AntiAddictionProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.preset.icon.account]:
+    Provider{1836021 com.xtc.i3launcher/.provider.PresetIconAccountProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.i3launcher.abnormal.disabled]:
+    Provider{c1232f6 com.xtc.i3launcher/com.xtc.initservice.other.mode.service.official_disable.data.AbnormalDisabledProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.launcher.preset.icon]:
+    Provider{cc2c6d2 com.xtc.i3launcher/.provider.PresetIconProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.motion]:
+    Provider{9696be7 com.xtc.i3launcher/com.xtc.motion.MotionContentProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.i3launcher.gdpr.white.list]:
+    Provider{1106ff com.xtc.i3launcher/com.xtc.authoritymanage.provider.AuthorityWhiteListProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.appdata]:
+    Provider{feed3a3 com.xtc.i3launcher/.module.apptransfer.AppDataProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.watch.status.data]:
+    Provider{b0beb93 com.xtc.i3launcher/com.xtc.initservice.provider.watch.WatchDataProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.initservice.watchaccount]:
+    Provider{6c02c46 com.xtc.i3launcher/com.xtc.initservice.provider.WatchAccountProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.fundata]:
+    Provider{247ea5 com.xtc.i3launcher/com.xtc.funmanager.provider.FunDataProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.i3launcher.plumber-installer]:
+    Provider{1745e07 com.xtc.i3launcher/leakcanary.internal.PlumberInstaller}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.i3launcher.JumpContentProvider]:
+    Provider{c339391 com.xtc.i3launcher/com.xtc.web.core.provider.JumpContentProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.launcher.self.start]:
+    Provider{b46f259 com.xtc.i3launcher/.provider.SelfStartProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.i3launcher.leakcanary-installer]:
+    Provider{4e27e1e com.xtc.i3launcher/leakcanary.internal.MainProcessAppWatcherInstaller}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.systemui.statusbar]:
+    Provider{b7fadef com.xtc.i3launcher/com.xtc.systemui.statusbar.data.SystemUiProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.initservice]:
+    Provider{7c23c9 com.xtc.i3launcher/com.xtc.initservice.provider.AppInfoProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.dialversion]:
+    Provider{e38aace com.xtc.i3launcher/com.xtc.clockwidget.provider.DialVersionProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.i3launcher.personal.auth]:
+    Provider{9b8a5da com.xtc.i3launcher/com.xtc.authoritymanage.provider.PersonalAuthProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.provider]:
+    Provider{5f9141b com.xtc.i3launcher/com.xtc.initservice.provider.BaseDataProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.i3launcher.provider]:
+    Provider{1304e3d com.xtc.i3launcher/com.xtc.bigdata.report.db.UserBehaviorProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.i3launcher.anti.config]:
+    Provider{50b45a6 com.xtc.i3launcher/.duration.provider.AntiAddictionConfigProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.i3launcher]:
+    Provider{56d4a2b com.xtc.i3launcher/.module.apptransfer.AppProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.lockscreen]:
+    Provider{46b5b15 com.xtc.i3launcher/com.xtc.systemui.lockscreen.PasswordContentProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.contact.provider.classmode]:
+    Provider{39c5b34 com.xtc.i3launcher/com.xtc.contact.provider.other.ClassModeDialWhiteProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.faceunlock.queryFaceData]:
+    Provider{91a3385 com.xtc.i3launcher/com.xtc.faceunlock.provider.QueryFaceDataProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.i3launcher.domain-provider]:
+    Provider{3df6a0 com.xtc.i3launcher/com.xtc.domain.provider.DomainConfigFileProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.userrank]:
+    Provider{f6cd7cd com.xtc.i3launcher/com.xtc.clockwidget.provider.UserRankInfoProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.themelib.server.current_theme]:
+    Provider{9961632 com.xtc.i3launcher/com.xtc.themelib.server.ThemeServerProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.xtcsensor]:
+    Provider{c8c47d0 com.xtc.i3launcher/com.xtc.sporthealth.legacy.XtcSensorProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+  [com.xtc.osweichat.WeiChatCtaPermissionProvider]:
+    Provider{5a6f964 com.xtc.i3launcher/com.xtc.osweichat.provider.WeiChatCtaPermissionProvider}
+      applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+
+Key Set Manager:
+  [com.xtc.i3launcher]
+      Signing KeySets: 1
+
+Packages:
+  Package [com.xtc.i3launcher] (64be2c5):
+    userId=1000
+    sharedUser=SharedUserSetting{b694500 android.uid.system/1000}
+    pkg=Package{cd89139 com.xtc.i3launcher}
+    codePath=/system/app/XTCLauncher
+    resourcePath=/system/app/XTCLauncher
+    legacyNativeLibraryDir=/system/app/XTCLauncher/lib
+    primaryCpuAbi=armeabi
+    secondaryCpuAbi=null
+    versionCode=111210 minSdk=19 targetSdk=27
+    versionName=11.1.21.Develop_Qcom_AW_Launcher_J854_G4f02d93_D45291c10
+    splits=[base]
+    apkSigningVersion=1
+    applicationInfo=ApplicationInfo{c56df83 com.xtc.i3launcher}
+    flags=[ SYSTEM HAS_CODE PERSISTENT ALLOW_CLEAR_USER_DATA ALLOW_BACKUP KILL_AFTER_RESTORE RESTORE_ANY_VERSION ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ]
+    dataDir=/data/user/0/com.xtc.i3launcher
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    timeStamp=2009-01-01 00:00:00
+    firstInstallTime=2009-01-01 00:00:00
+    lastUpdateTime=2009-01-01 00:00:00
+    signatures=PackageSignatures{f8b637e [feb3fee]}
+    installPermissionsFixed=true installStatus=1
+    pkgFlags=[ SYSTEM HAS_CODE PERSISTENT ALLOW_CLEAR_USER_DATA ALLOW_BACKUP KILL_AFTER_RESTORE RESTORE_ANY_VERSION ]
+    declared permissions:
+      com.xtc.i3launcher.permission.RECEIVE_LAUNCH_BROADCASTS: prot=signature, INSTALLED
+      com.xtc.i3launcher.permission.RECEIVE_FIRST_LOAD_BROADCAST: prot=signature|privileged, INSTALLED
+      com.xtc.i3launcher.permission.UNLOCK_PASSWORD: prot=signature, INSTALLED
+      android.permission.BIND_WALLPAPER: prot=signature|privileged
+      com.xtc.i3launcher.oldcontact.PROVIDER: prot=normal, INSTALLED
+      com.xtc.headset.permission.HEADSET: prot=signature, INSTALLED
+      com.xtc.motion.permission.READ_MOTION_STATE: prot=dangerous, INSTALLED
+      com.xtc.i3launcher.permission.READ_DNS: prot=normal, INSTALLED
+      com.xtc.permission.SEND_PUSH_MESSAGE: prot=signature|privileged, INSTALLED
+    requested permissions:
+      android.Manifest.permission#WRITE_SECURE_SETTINGS
+      android.Manifest.permission.FORCE_STOP_PACKAGES
+      com.xtc.i3launcher.permission.RECEIVE_LAUNCH_BROADCASTS
+      com.xtc.i3launcher.permission.RECEIVE_FIRST_LOAD_BROADCAST
+      com.xtc.initservice.permission.INIT_DATA
+      com.xtc.location.permission.LOCATION
+      android.permission.READ_CONTACTS
+      android.permission.WRITE_CONTACTS
+      android.permission.INTERNET
+      android.permission.RECORD_AUDIO
+      android.permission.WAKE_LOCK
+      android.permission.CALL_PHONE
+      android.permission.READ_PHONE_STATE
+      android.permission.PROCESS_OUTGOING_CALLS
+      android.permission.VIBRATE
+      android.permission.BROADCAST_STICKY
+      android.permission.READ_EXTERNAL_STORAGE
+      android.permission.WRITE_EXTERNAL_STORAGE
+      android.permission.ACCESS_WIFI_STATE
+      android.permission.CHANGE_WIFI_STATE
+      android.permission.CHANGE_NETWORK_STATE
+      android.permission.ACCESS_NETWORK_STATE
+      android.permission.BLUETOOTH
+      android.permission.BLUETOOTH_CONNECT
+      android.permission.SEND_SMS
+      android.permission.READ_SMS
+      android.permission.RECEIVE_SMS
+      android.permission.BLUETOOTH_ADMIN
+      android.permission.ACCESS_FINE_LOCATION
+      android.permission.ACCESS_COARSE_LOCATION
+      android.permission.SHUTDOWN
+      android.permission.CAMERA
+      android.permission.FLASHLIGHT
+      android.permission.MODIFY_AUDIO_SETTINGS
+      android.permission.KILL_BACKGROUND_PROCESSES
+      android.permission.MOUNT_UNMOUNT_FILESYSTEMS
+      android.permission.PACKAGE_USAGE_STATS
+      android.permission.CHANGE_CONFIGURATION
+      android.permission.READ_NETWORK_USAGE_HISTORY
+      android.permission.DEVICE_POWER
+      android.permission.SET_TIME
+      android.permission.INSTALL_PACKAGES
+      android.permission.REBOOT
+      android.permission.CLEAR_APP_USER_DATA
+      android.permission.FORCE_STOP_PACKAGES
+      android.permission.MODIFY_PHONE_STATE
+      android.permission.CONNECTIVITY_INTERNAL
+      android.permission.SET_ACTIVITY_WATCHER
+      android.permission.MANAGE_NETWORK_POLICY
+      android.permission.SET_WALLPAPER_COMPONENT
+      android.permission.SET_WALLPAPER
+      android.permission.RECEIVE_BOOT_COMPLETED
+      android.permission.WRITE_SETTINGS
+      android.permission.WRITE_SECURE_SETTINGS
+      android.permission.SET_TIME_ZONE
+      android.permission.CALL_PRIVILEGED
+      android.permission.READ_CALL_LOG
+      android.permission.WRITE_CALL_LOG
+      android.permission.DISABLE_KEYGUARD
+      android.permission.SET_ALARM
+      android.permission.FOREGROUND_SERVICE
+      android.perminssion.WRITE_MEDIA_STORAGE
+      android.permission.SYSTEM_ALERT_WINDOW
+      com.xtc.i3launcher.permission.READ_DNS
+      android.permission.RECEIVE_USER_PRESENT
+      android.permission.GET_TASKS
+      android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS
+      com.xtc.permission.SEND_PUSH_MESSAGE
+      android.permission.READ_LOGS
+    install permissions:
+      android.permission.DOWNLOAD_WITHOUT_NOTIFICATION: granted=true
+      android.permission.BIND_INCALL_SERVICE: granted=true
+      android.permission.WRITE_SETTINGS: granted=true
+      android.permission.CONFIGURE_WIFI_DISPLAY: granted=true
+      android.permission.CONFIGURE_DISPLAY_COLOR_MODE: granted=true
+      android.permission.ACCESS_WIMAX_STATE: granted=true
+      android.permission.RESTART_PACKAGES: granted=true
+      android.permission.USE_CREDENTIALS: granted=true
+      android.permission.BIND_DEVICE_ADMIN: granted=true
+      android.permission.MODIFY_AUDIO_SETTINGS: granted=true
+      android.permission.ACCESS_CHECKIN_PROPERTIES: granted=true
+      android.permission.KILL_UID: granted=true
+      android.permission.INSTALL_LOCATION_PROVIDER: granted=true
+      android.permission.SYSTEM_ALERT_WINDOW: granted=true
+      android.permission.BROADCAST_PHONE_ACCOUNT_REGISTRATION: granted=true
+      android.permission.CLEAR_APP_USER_DATA: granted=true
+      android.permission.BROADCAST_CALLLOG_INFO: granted=true
+      android.permission.INSTALL_PACKAGES: granted=true
+      android.permission.SHUTDOWN: granted=true
+      android.permission.NFC: granted=true
+      android.permission.NETWORK_SETTINGS: granted=true
+      android.permission.CALL_PRIVILEGED: granted=true
+      android.permission.CHANGE_NETWORK_STATE: granted=true
+      android.permission.MASTER_CLEAR: granted=true
+      android.permission.WRITE_SYNC_SETTINGS: granted=true
+      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      android.permission.PEERS_MAC_ADDRESS: granted=true
+      android.permission.DEVICE_POWER: granted=true
+      android.permission.SET_TIME_ZONE: granted=true
+      android.permission.READ_PRINT_SERVICES: granted=true
+      com.xtc.appupdate.permission.READ_DNS: granted=true
+      android.permission.MANAGE_PROFILE_AND_DEVICE_OWNERS: granted=true
+      android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS: granted=true
+      android.permission.READ_PROFILE: granted=true
+      android.permission.BLUETOOTH: granted=true
+      android.permission.WRITE_MEDIA_STORAGE: granted=true
+      android.permission.WRITE_BLOCKED_NUMBERS: granted=true
+      android.permission.GET_TASKS: granted=true
+      android.permission.INTERNET: granted=true
+      com.xtc.i3launcher.permission.READ_DNS: granted=true
+      android.permission.BLUETOOTH_ADMIN: granted=true
+      android.permission.CONTROL_VPN: granted=true
+      android.permission.MANAGE_FINGERPRINT: granted=true
+      android.permission.BIND_CONNECTION_SERVICE: granted=true
+      android.permission.INSTALL_GRANT_RUNTIME_PERMISSIONS: granted=true
+      android.permission.ACCESS_INSTANT_APPS: granted=true
+      android.permission.GET_PACKAGE_SIZE: granted=true
+      android.permission.MANAGE_USB: granted=true
+      android.permission.INTERACT_ACROSS_USERS_FULL: granted=true
+      android.permission.STOP_APP_SWITCHES: granted=true
+      android.permission.BATTERY_STATS: granted=true
+      android.permission.PACKAGE_USAGE_STATS: granted=true
+      android.permission.MOUNT_UNMOUNT_FILESYSTEMS: granted=true
+      android.permission.TETHER_PRIVILEGED: granted=true
+      android.permission.WRITE_SECURE_SETTINGS: granted=true
+      android.permission.CAPTURE_AUDIO_OUTPUT: granted=true
+      android.permission.MOVE_PACKAGE: granted=true
+      android.permission.SET_ACTIVITY_WATCHER: granted=true
+      android.permission.READ_BLOCKED_NUMBERS: granted=true
+      android.permission.READ_SEARCH_INDEXABLES: granted=true
+      android.permission.TRIGGER_TIME_ZONE_RULES_CHECK: granted=true
+      android.permission.ACCESS_DOWNLOAD_MANAGER: granted=true
+      android.permission.BROADCAST_STICKY: granted=true
+      android.permission.BLUETOOTH_PRIVILEGED: granted=true
+      com.xtc.i3launcher.permission.RECEIVE_FIRST_LOAD_BROADCAST: granted=true
+      android.permission.HARDWARE_TEST: granted=true
+      android.permission.SUBSTITUTE_NOTIFICATION_APP_NAME: granted=true
+      android.intent.category.MASTER_CLEAR.permission.C2D_MESSAGE: granted=true
+      android.permission.BIND_JOB_SERVICE: granted=true
+      android.permission.CONFIRM_FULL_BACKUP: granted=true
+      android.permission.SET_TIME: granted=true
+      android.permission.WRITE_APN_SETTINGS: granted=true
+      android.permission.CHANGE_WIFI_STATE: granted=true
+      android.permission.READ_INSTALL_SESSIONS: granted=true
+      android.permission.REVOKE_RUNTIME_PERMISSIONS: granted=true
+      android.permission.MANAGE_USERS: granted=true
+      android.permission.SET_PREFERRED_APPLICATIONS: granted=true
+      android.permission.FLASHLIGHT: granted=true
+      android.permission.SET_WALLPAPER_COMPONENT: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      com.xtc.videochat.permission.READ_DNS: granted=true
+      android.permission.DISABLE_KEYGUARD: granted=true
+      android.permission.BACKUP: granted=true
+      android.permission.CHANGE_CONFIGURATION: granted=true
+      android.permission.USER_ACTIVITY: granted=true
+      android.permission.LOCAL_MAC_ADDRESS: granted=true
+      android.permission.READ_LOGS: granted=true
+      android.permission.COPY_PROTECTED_DATA: granted=true
+      android.permission.INTERACT_ACROSS_USERS: granted=true
+      android.permission.SET_WALLPAPER: granted=true
+      android.permission.SET_KEYBOARD_LAYOUT: granted=true
+      android.permission.ACCESS_NETWORK_CONDITIONS: granted=true
+      com.xtc.i3launcher.permission.RECEIVE_LAUNCH_BROADCASTS: granted=true
+      android.permission.READ_NETWORK_USAGE_HISTORY: granted=true
+      com.xtc.i3launcher.permission.UNLOCK_PASSWORD: granted=true
+      com.xtc.systemagent.permission.READ_DNS: granted=true
+      android.permission.MANAGE_APP_OPS_RESTRICTIONS: granted=true
+      android.permission.KILL_BACKGROUND_PROCESSES: granted=true
+      android.permission.MANAGE_USER_OEM_UNLOCK_STATE: granted=true
+      android.permission.USE_FINGERPRINT: granted=true
+      android.permission.REQUEST_NETWORK_SCORES: granted=true
+      android.permission.WRITE_USER_DICTIONARY: granted=true
+      com.xtc.permission.SEND_PUSH_MESSAGE: granted=true
+      android.permission.READ_SYNC_STATS: granted=true
+      com.xtc.xws.permission.READ_DNS: granted=true
+      broadcast.cne.permission: granted=true
+      android.permission.REBOOT: granted=true
+      android.permission.OEM_UNLOCK_STATE: granted=true
+      android.permission.MANAGE_DEVICE_ADMINS: granted=true
+      android.permission.CLEAR_APP_CACHE: granted=true
+      android.permission.CHANGE_APP_IDLE_STATE: granted=true
+      com.xtc.personalcenter.permission.READ_DNS: granted=true
+      android.permission.MANAGE_NETWORK_POLICY: granted=true
+      android.permission.GRANT_RUNTIME_PERMISSIONS: granted=true
+      android.permission.SET_POINTER_SPEED: granted=true
+      android.permission.MANAGE_NOTIFICATIONS: granted=true
+      com.xtc.migration.permission.READ_DNS: granted=true
+      android.permission.CONNECTIVITY_INTERNAL: granted=true
+      android.permission.READ_SYNC_SETTINGS: granted=true
+      android.permission.BROADCAST_PACKAGE_REMOVED: granted=true
+      android.permission.OVERRIDE_WIFI_CONFIG: granted=true
+      android.permission.FORCE_STOP_PACKAGES: granted=true
+      android.permission.HIDE_NON_SYSTEM_OVERLAY_WINDOWS: granted=true
+      com.xtc.i3launcher.oldcontact.PROVIDER: granted=true
+      android.permission.ACCESS_NOTIFICATIONS: granted=true
+      android.permission.VIBRATE: granted=true
+      com.xtc.location.permission.LOCATION: granted=true
+      com.android.certinstaller.INSTALL_AS_USER: granted=true
+      com.xtc.datacenter.permission.READ_DNS: granted=true
+      com.xtc.bleaddfriend.permission.READ_DNS: granted=true
+      android.permission.READ_USER_DICTIONARY: granted=true
+      android.permission.ACCESS_WIFI_STATE: granted=true
+      com.xtc.theme.permission.READ_DNS: granted=true
+      android.permission.CHANGE_WIMAX_STATE: granted=true
+      android.permission.MODIFY_PHONE_STATE: granted=true
+      android.permission.PACKET_KEEPALIVE_OFFLOAD: granted=true
+      com.android.launcher.permission.INSTALL_SHORTCUT: granted=true
+      android.permission.STATUS_BAR: granted=true
+      com.xtc.setting.permission.READ_DNS: granted=true
+      android.permission.LOCATION_HARDWARE: granted=true
+      android.permission.WAKE_LOCK: granted=true
+      android.permission.BIND_NETWORK_RECOMMENDATION_SERVICE: granted=true
+      android.permission.UPDATE_APP_OPS_STATS: granted=true
+      android.permission.OBSERVE_GRANT_REVOKE_PERMISSIONS: granted=true
+      android.permission.DELETE_PACKAGES: granted=true
+      com.xtc.message.permission.READ_DNS: granted=true
+    User 0: ceDataInode=-4294523824 installed=true hidden=false suspended=false stopped=false notLaunched=false enabled=0 instant=false virtual=false
+      disabledComponents:
+        leakcanary.internal.activity.LeakLauncherActivity
+        leakcanary.internal.activity.LeakActivity
+
+Shared users:
+  SharedUser [android.uid.system] (b694500):
+    userId=1000
+    install permissions:
+      android.permission.DOWNLOAD_WITHOUT_NOTIFICATION: granted=true
+      android.permission.BIND_INCALL_SERVICE: granted=true
+      android.permission.WRITE_SETTINGS: granted=true
+      android.permission.CONFIGURE_WIFI_DISPLAY: granted=true
+      android.permission.CONFIGURE_DISPLAY_COLOR_MODE: granted=true
+      android.permission.ACCESS_WIMAX_STATE: granted=true
+      android.permission.RESTART_PACKAGES: granted=true
+      android.permission.USE_CREDENTIALS: granted=true
+      android.permission.BIND_DEVICE_ADMIN: granted=true
+      android.permission.MODIFY_AUDIO_SETTINGS: granted=true
+      android.permission.ACCESS_CHECKIN_PROPERTIES: granted=true
+      android.permission.KILL_UID: granted=true
+      android.permission.INSTALL_LOCATION_PROVIDER: granted=true
+      android.permission.SYSTEM_ALERT_WINDOW: granted=true
+      android.permission.BROADCAST_PHONE_ACCOUNT_REGISTRATION: granted=true
+      android.permission.CLEAR_APP_USER_DATA: granted=true
+      android.permission.BROADCAST_CALLLOG_INFO: granted=true
+      android.permission.INSTALL_PACKAGES: granted=true
+      android.permission.SHUTDOWN: granted=true
+      android.permission.NFC: granted=true
+      android.permission.NETWORK_SETTINGS: granted=true
+      android.permission.CALL_PRIVILEGED: granted=true
+      android.permission.CHANGE_NETWORK_STATE: granted=true
+      android.permission.MASTER_CLEAR: granted=true
+      android.permission.WRITE_SYNC_SETTINGS: granted=true
+      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      android.permission.PEERS_MAC_ADDRESS: granted=true
+      android.permission.DEVICE_POWER: granted=true
+      android.permission.SET_TIME_ZONE: granted=true
+      android.permission.READ_PRINT_SERVICES: granted=true
+      com.xtc.appupdate.permission.READ_DNS: granted=true
+      android.permission.MANAGE_PROFILE_AND_DEVICE_OWNERS: granted=true
+      android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS: granted=true
+      android.permission.READ_PROFILE: granted=true
+      android.permission.BLUETOOTH: granted=true
+      android.permission.WRITE_MEDIA_STORAGE: granted=true
+      android.permission.WRITE_BLOCKED_NUMBERS: granted=true
+      android.permission.GET_TASKS: granted=true
+      android.permission.INTERNET: granted=true
+      com.xtc.i3launcher.permission.READ_DNS: granted=true
+      android.permission.BLUETOOTH_ADMIN: granted=true
+      android.permission.CONTROL_VPN: granted=true
+      android.permission.MANAGE_FINGERPRINT: granted=true
+      android.permission.BIND_CONNECTION_SERVICE: granted=true
+      android.permission.INSTALL_GRANT_RUNTIME_PERMISSIONS: granted=true
+      android.permission.ACCESS_INSTANT_APPS: granted=true
+      android.permission.GET_PACKAGE_SIZE: granted=true
+      android.permission.MANAGE_USB: granted=true
+      android.permission.INTERACT_ACROSS_USERS_FULL: granted=true
+      android.permission.STOP_APP_SWITCHES: granted=true
+      android.permission.BATTERY_STATS: granted=true
+      android.permission.PACKAGE_USAGE_STATS: granted=true
+      android.permission.MOUNT_UNMOUNT_FILESYSTEMS: granted=true
+      android.permission.TETHER_PRIVILEGED: granted=true
+      android.permission.WRITE_SECURE_SETTINGS: granted=true
+      android.permission.CAPTURE_AUDIO_OUTPUT: granted=true
+      android.permission.MOVE_PACKAGE: granted=true
+      android.permission.SET_ACTIVITY_WATCHER: granted=true
+      android.permission.READ_BLOCKED_NUMBERS: granted=true
+      android.permission.READ_SEARCH_INDEXABLES: granted=true
+      android.permission.TRIGGER_TIME_ZONE_RULES_CHECK: granted=true
+      android.permission.ACCESS_DOWNLOAD_MANAGER: granted=true
+      android.permission.BROADCAST_STICKY: granted=true
+      android.permission.BLUETOOTH_PRIVILEGED: granted=true
+      com.xtc.i3launcher.permission.RECEIVE_FIRST_LOAD_BROADCAST: granted=true
+      android.permission.HARDWARE_TEST: granted=true
+      android.permission.SUBSTITUTE_NOTIFICATION_APP_NAME: granted=true
+      android.intent.category.MASTER_CLEAR.permission.C2D_MESSAGE: granted=true
+      android.permission.BIND_JOB_SERVICE: granted=true
+      android.permission.CONFIRM_FULL_BACKUP: granted=true
+      android.permission.SET_TIME: granted=true
+      android.permission.WRITE_APN_SETTINGS: granted=true
+      android.permission.CHANGE_WIFI_STATE: granted=true
+      android.permission.READ_INSTALL_SESSIONS: granted=true
+      android.permission.REVOKE_RUNTIME_PERMISSIONS: granted=true
+      android.permission.MANAGE_USERS: granted=true
+      android.permission.SET_PREFERRED_APPLICATIONS: granted=true
+      android.permission.FLASHLIGHT: granted=true
+      android.permission.SET_WALLPAPER_COMPONENT: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      com.xtc.videochat.permission.READ_DNS: granted=true
+      android.permission.DISABLE_KEYGUARD: granted=true
+      android.permission.BACKUP: granted=true
+      android.permission.CHANGE_CONFIGURATION: granted=true
+      android.permission.USER_ACTIVITY: granted=true
+      android.permission.LOCAL_MAC_ADDRESS: granted=true
+      android.permission.READ_LOGS: granted=true
+      android.permission.COPY_PROTECTED_DATA: granted=true
+      android.permission.INTERACT_ACROSS_USERS: granted=true
+      android.permission.SET_WALLPAPER: granted=true
+      android.permission.SET_KEYBOARD_LAYOUT: granted=true
+      android.permission.ACCESS_NETWORK_CONDITIONS: granted=true
+      com.xtc.i3launcher.permission.RECEIVE_LAUNCH_BROADCASTS: granted=true
+      android.permission.READ_NETWORK_USAGE_HISTORY: granted=true
+      com.xtc.i3launcher.permission.UNLOCK_PASSWORD: granted=true
+      com.xtc.systemagent.permission.READ_DNS: granted=true
+      android.permission.MANAGE_APP_OPS_RESTRICTIONS: granted=true
+      android.permission.KILL_BACKGROUND_PROCESSES: granted=true
+      android.permission.MANAGE_USER_OEM_UNLOCK_STATE: granted=true
+      android.permission.USE_FINGERPRINT: granted=true
+      android.permission.REQUEST_NETWORK_SCORES: granted=true
+      android.permission.WRITE_USER_DICTIONARY: granted=true
+      com.xtc.permission.SEND_PUSH_MESSAGE: granted=true
+      android.permission.READ_SYNC_STATS: granted=true
+      com.xtc.xws.permission.READ_DNS: granted=true
+      broadcast.cne.permission: granted=true
+      android.permission.REBOOT: granted=true
+      android.permission.OEM_UNLOCK_STATE: granted=true
+      android.permission.MANAGE_DEVICE_ADMINS: granted=true
+      android.permission.CLEAR_APP_CACHE: granted=true
+      android.permission.CHANGE_APP_IDLE_STATE: granted=true
+      com.xtc.personalcenter.permission.READ_DNS: granted=true
+      android.permission.MANAGE_NETWORK_POLICY: granted=true
+      android.permission.GRANT_RUNTIME_PERMISSIONS: granted=true
+      android.permission.SET_POINTER_SPEED: granted=true
+      android.permission.MANAGE_NOTIFICATIONS: granted=true
+      com.xtc.migration.permission.READ_DNS: granted=true
+      android.permission.CONNECTIVITY_INTERNAL: granted=true
+      android.permission.READ_SYNC_SETTINGS: granted=true
+      android.permission.BROADCAST_PACKAGE_REMOVED: granted=true
+      android.permission.OVERRIDE_WIFI_CONFIG: granted=true
+      android.permission.FORCE_STOP_PACKAGES: granted=true
+      android.permission.HIDE_NON_SYSTEM_OVERLAY_WINDOWS: granted=true
+      com.xtc.i3launcher.oldcontact.PROVIDER: granted=true
+      android.permission.ACCESS_NOTIFICATIONS: granted=true
+      android.permission.VIBRATE: granted=true
+      com.xtc.location.permission.LOCATION: granted=true
+      com.android.certinstaller.INSTALL_AS_USER: granted=true
+      com.xtc.datacenter.permission.READ_DNS: granted=true
+      com.xtc.bleaddfriend.permission.READ_DNS: granted=true
+      android.permission.READ_USER_DICTIONARY: granted=true
+      android.permission.ACCESS_WIFI_STATE: granted=true
+      com.xtc.theme.permission.READ_DNS: granted=true
+      android.permission.CHANGE_WIMAX_STATE: granted=true
+      android.permission.MODIFY_PHONE_STATE: granted=true
+      android.permission.PACKET_KEEPALIVE_OFFLOAD: granted=true
+      com.android.launcher.permission.INSTALL_SHORTCUT: granted=true
+      android.permission.STATUS_BAR: granted=true
+      com.xtc.setting.permission.READ_DNS: granted=true
+      android.permission.LOCATION_HARDWARE: granted=true
+      android.permission.WAKE_LOCK: granted=true
+      android.permission.BIND_NETWORK_RECOMMENDATION_SERVICE: granted=true
+      android.permission.UPDATE_APP_OPS_STATS: granted=true
+      android.permission.OBSERVE_GRANT_REVOKE_PERMISSIONS: granted=true
+      android.permission.DELETE_PACKAGES: granted=true
+      com.xtc.message.permission.READ_DNS: granted=true
+    User 0: 
+      gids=[3002, 1023, 1015, 3003, 3001, 1007, 3006]
+      runtime permissions:
+        android.permission.READ_SMS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.READ_CALL_LOG: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.ACCESS_FINE_LOCATION: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        org.simalliance.openmobileapi.SMARTCARD: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.BODY_SENSORS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.RECEIVE_SMS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.READ_EXTERNAL_STORAGE: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.ACCESS_COARSE_LOCATION: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.READ_PHONE_STATE: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.SEND_SMS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.CALL_PHONE: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.WRITE_CONTACTS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.CAMERA: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        com.xtc.motion.permission.READ_MOTION_STATE: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.WRITE_CALL_LOG: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.PROCESS_OUTGOING_CALLS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.GET_ACCOUNTS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.WRITE_EXTERNAL_STORAGE: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.RECORD_AUDIO: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+        android.permission.READ_CONTACTS: granted=true, flags=[ SYSTEM_FIXED GRANTED_BY_DEFAULT ]
+
+Package Changes:
+  Sequence number=0
+
+
+Dexopt state:
+  [com.xtc.i3launcher]
+    path: /system/app/XTCLauncher/XTCLauncher.apk
+      arm: /system/app/XTCLauncher/oat/arm/XTCLauncher.odex[status=kOatUpToDate, compilation_filter=quicken]
+
+
+Compiler stats:
+  [com.xtc.i3launcher]
+    (No recorded stats)

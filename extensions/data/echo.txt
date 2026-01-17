@@ -1,0 +1,5 @@
+name=1-Infinity的数列
+author=十三怀旧
+version=1.0.0（debug）
+force_start_mode=1
+description=一个弹数字very-very-very-very-fast的fvv拓展包

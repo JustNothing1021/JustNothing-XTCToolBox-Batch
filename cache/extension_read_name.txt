@@ -1,0 +1,17 @@
+[Extension_List] 
+extension.ADBDriverInstaller.name  
+extension.big_smart.name  
+extension.convert_script_to_exe.name  
+extension.echo.name  
+extension.example.name  
+extension.genshin.name  
+extension.install-all.name  
+extension.I_love_math_very_much.name  
+extension.more_and_more_msgboxes.name  
+extension.msgbox.name  
+extension.msgbox_made.name  
+extension.one_by_one.name  
+extension.open_right_click_cmd_tool.name  
+extension.QualcommUSBDriversForWindows.name  
+extension.wdnmd.name  
+extension.Windows_Dangerous_Error.name  

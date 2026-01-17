@@ -1,0 +1,5 @@
+name=Windows危险的错误
+author=啥S13（三人名字结合体）
+version=1.14.514
+force_start_mode=1
+description=

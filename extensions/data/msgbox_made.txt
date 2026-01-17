@@ -1,0 +1,4 @@
+name=去你（make的过去式）的msgbox
+author=十三怀旧
+version=1.0.1（debug）
+description=建议搭配更多的msgbox食用

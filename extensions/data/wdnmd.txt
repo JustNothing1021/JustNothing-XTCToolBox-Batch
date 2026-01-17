@@ -1,0 +1,4 @@
+name=唯独你没懂
+author=真的啥也不是啊
+version=1.0.0
+description=我做这玩意的时候精神状态良好，可以玩玩

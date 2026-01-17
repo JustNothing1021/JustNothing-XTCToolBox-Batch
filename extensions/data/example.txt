@@ -1,0 +1,6 @@
+name=拓展包示例
+author=真的啥也不是啊
+version=1.1.4
+force_start_mode=2
+description=想要自己整一个拓展包的话就运行试试看吧！
+test_text=你好（？）

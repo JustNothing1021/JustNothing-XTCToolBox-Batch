@@ -1,0 +1,12 @@
+set ws = CreateObject("Wscript.Shell")
+msgbox "Œ®∂¿ƒ„√ª∂Æ",16,"wdnmd"
+ws.run "extensions\more_and_more_msgboxes.vbs"
+ws.run "extensions\more_and_more_msgboxes.vbs"
+ws.run "extensions\more_and_more_msgboxes.vbs"
+ws.run "extensions\more_and_more_msgboxes.vbs"
+ws.run "extensions\more_and_more_msgboxes.vbs"
+ws.run "extensions\more_and_more_msgboxes.vbs"
+ws.run "extensions\more_and_more_msgboxes.vbs"
+ws.run "extensions\more_and_more_msgboxes.vbs"
+ws.run "extensions\more_and_more_msgboxes.vbs"
+ws.run "extensions\more_and_more_msgboxes.vbs"

@@ -1,0 +1,506 @@
+日志是Python记录的，比Bat好用的多（虽然前几行还是用命令行做的） 
+格式：[时间]                            类型    记录者                      [PID]   信息
+[2024/02/22_23:14:34.596]   信息   script_pyversion.exe[13832]     工具箱，启动！(时间为1708614874.508895,2024/02/22_23:14:34.508)
+[2024/02/22_23:14:34.620]   信息   script_pyversion.exe[13832]     读取data\defaultsettings_pyversion\started_times.txt作为启动次数......
+[2024/02/22_23:14:34.637]   信息   script_pyversion.exe[13832]     这是第33次启动了，加油，不要爆炸
+[2024/02/22_23:14:34.654]   信息   script_pyversion.exe[13832]     切换代码页到936（ANSI）......
+[2024/02/22_23:14:34.700]   信息   script_pyversion.exe[13832]     代码页切换完成。
+[2024/02/22_23:14:34.741]   信息   script_pyversion.exe[13832]     data\defaultsettings_pyversion\running_on_WIN11存在，设置为在win11上运行......
+[2024/02/22_23:14:34.766]   信息   script_pyversion.exe[13832]     同步当前路径(C:\Users\ljy09\Desktop\啥也不是的工具箱-1.1.3)至文件extensions\data\current_directory(1/2)......
+[2024/02/22_23:14:34.783]   极详   script_pyversion.exe[13832]     loadpercentui:更新动画，百分比：0.0，阶段：同步路径（1/2）
+[2024/02/22_23:14:34.808]   信息   script_pyversion.exe[13832]     同步路径至文件modules\current_directory(2/2)......
+[2024/02/22_23:14:34.824]   极详   script_pyversion.exe[13832]     loadpercentui:更新动画，百分比：0.1，阶段：同步路径（2/2）
+[2024/02/22_23:14:34.850]   信息   script_pyversion.exe[13832]     开始读取options_python.ini......
+[2024/02/22_23:14:34.865]   极详   script_pyversion.exe[13832]     loadpercentui:更新动画，百分比：0.2，阶段：预读文件（1/1）
+[2024/02/22_23:14:34.895]   信息   script_pyversion.exe[13832]     此次启动不需要读取提示文本。
+[2024/02/22_23:14:34.919]   信息   script_pyversion.exe[13832]     此次启动不会检查文件。
+[2024/02/22_23:14:34.943]   详细   script_pyversion.exe[13832]     options_python.ini中的项目数：14（占比100）
+[2024/02/22_23:14:34.958]   信息   script_pyversion.exe[13832]     设置提示文本......
+[2024/02/22_23:14:34.973]   极详   script_pyversion.exe[13832]     loadpercentui:更新动画，百分比：0.4，阶段：读取options_python.ini（0/0）
+[2024/02/22_23:14:35.002]   信息   script_pyversion.exe[13832]     开始读取options_python.ini，时间戳:1708614874.9860313
+[2024/02/22_23:14:35.018]   调试   script_pyversion.exe[13832]     readvariablefile:开始读取......
+[2024/02/22_23:14:35.042]   极详   script_pyversion.exe[13832]     readvariablefile:打开文件：options_python.ini......
+[2024/02/22_23:14:35.059]   极详   script_pyversion.exe[13832]     readvariablefile:读取文件......
+[2024/02/22_23:14:35.074]   极详   script_pyversion.exe[13832]     readvariablefile:重置进度......
+[2024/02/22_23:14:35.091]   极详   script_pyversion.exe[13832]     readvariablefile:设置每行的占比：6.666666666666667
+[2024/02/22_23:14:35.105]   极详   script_pyversion.exe[13832]     readvariablefile:更新动画......
+[2024/02/22_23:14:35.121]   极详   script_pyversion.exe[13832]     loadpercentui:更新动画，百分比：6.666666666666667，阶段：读取options_python.ini（1/15）
+[2024/02/22_23:14:35.146]   极详   script_pyversion.exe[13832]     readvariablefile:该行[第1行]格式不正确，跳过
+[2024/02/22_23:14:35.159]   极详   script_pyversion.exe[13832]     readvariablefile:更新动画......
+[2024/02/22_23:14:35.172]   极详   script_pyversion.exe[13832]     loadpercentui:更新动画，百分比：13.333333333333334，阶段：读取options_python.ini（2/15）
+[2024/02/22_23:14:35.191]   调试   script_pyversion.exe[13832]     readvariablefile:设置字典中的项目：debugmode:False
+[2024/02/22_23:14:35.203]   极详   script_pyversion.exe[13832]     readvariablefile:更新动画......
+[2024/02/22_23:14:35.216]   极详   script_pyversion.exe[13832]     loadpercentui:更新动画，百分比：20.0，阶段：读取options_python.ini（3/15）
+[2024/02/22_23:14:35.235]   调试   script_pyversion.exe[13832]     readvariablefile:设置字典中的项目：showskillcontent:True
+[2024/02/22_23:14:35.247]   极详   script_pyversion.exe[13832]     readvariablefile:更新动画......
+[2024/02/22_23:14:35.259]   极详   script_pyversion.exe[13832]     loadpercentui:更新动画，百分比：26.666666666666668，阶段：读取options_python.ini（4/15）
+[2024/02/22_23:14:35.277]   调试   script_pyversion.exe[13832]     readvariablefile:设置字典中的项目：logging:True
+[2024/02/22_23:14:35.288]   极详   script_pyversion.exe[13832]     readvariablefile:更新动画......
+[2024/02/22_23:14:35.301]   极详   script_pyversion.exe[13832]     loadpercentui:更新动画，百分比：33.333333333333336，阶段：读取options_python.ini（5/15）
+[2024/02/22_23:14:35.319]   调试   script_pyversion.exe[13832]     readvariablefile:设置字典中的项目：firststart:False
+[2024/02/22_23:14:35.331]   极详   script_pyversion.exe[13832]     readvariablefile:更新动画......
+[2024/02/22_23:14:35.344]   极详   script_pyversion.exe[13832]     loadpercentui:更新动画，百分比：40.0，阶段：读取options_python.ini（6/15）
+[2024/02/22_23:14:35.389]   调试   script_pyversion.exe[13832]     readvariablefile:设置字典中的项目：lastupdate:2024/02/05_16:46:02
+[2024/02/22_23:14:35.404]   极详   script_pyversion.exe[13832]     readvariablefile:更新动画......
+[2024/02/22_23:14:35.426]   极详   script_pyversion.exe[13832]     loadpercentui:更新动画，百分比：46.666666666666664，阶段：读取options_python.ini（7/15）
+[2024/02/22_23:14:35.450]   调试   script_pyversion.exe[13832]     readvariablefile:设置字典中的项目：versionname:1.1.4
+[2024/02/22_23:14:35.464]   极详   script_pyversion.exe[13832]     readvariablefile:更新动画......
+[2024/02/22_23:14:35.478]   极详   script_pyversion.exe[13832]     loadpercentui:更新动画，百分比：53.33333333333333，阶段：读取options_python.ini（8/15）
+[2024/02/22_23:14:35.498]   调试   script_pyversion.exe[13832]     readvariablefile:设置字典中的项目：showstartcompletedpercent:True
+[2024/02/22_23:14:35.518]   极详   script_pyversion.exe[13832]     readvariablefile:更新动画......
+[2024/02/22_23:14:35.532]   极详   script_pyversion.exe[13832]     loadpercentui:更新动画，百分比：59.99999999999999，阶段：读取options_python.ini（9/15）
+[2024/02/22_23:14:35.551]   调试   script_pyversion.exe[13832]     readvariablefile:设置字典中的项目：showeditor:True
+[2024/02/22_23:14:35.563]   极详   script_pyversion.exe[13832]     readvariablefile:更新动画......
+[2024/02/22_23:14:35.575]   极详   script_pyversion.exe[13832]     loadpercentui:更新动画，百分比：66.66666666666666，阶段：读取options_python.ini（10/15）
+[2024/02/22_23:14:35.598]   调试   script_pyversion.exe[13832]     readvariablefile:设置字典中的项目：preloadtips:False
+[2024/02/22_23:14:35.613]   极详   script_pyversion.exe[13832]     readvariablefile:更新动画......
+[2024/02/22_23:14:35.632]   极详   script_pyversion.exe[13832]     loadpercentui:更新动画，百分比：73.33333333333333，阶段：读取options_python.ini（11/15）
+[2024/02/22_23:14:35.655]   调试   script_pyversion.exe[13832]     readvariablefile:设置字典中的项目：furtherstartinformation:True
+[2024/02/22_23:14:35.668]   极详   script_pyversion.exe[13832]     readvariablefile:更新动画......
+[2024/02/22_23:14:35.681]   极详   script_pyversion.exe[13832]     loadpercentui:更新动画，百分比：80.0，阶段：读取options_python.ini（12/15）
+[2024/02/22_23:14:35.699]   调试   script_pyversion.exe[13832]     readvariablefile:设置字典中的项目：startwithadmin:False
+[2024/02/22_23:14:35.720]   极详   script_pyversion.exe[13832]     readvariablefile:更新动画......
+[2024/02/22_23:14:35.735]   极详   script_pyversion.exe[13832]     loadpercentui:更新动画，百分比：86.66666666666667，阶段：读取options_python.ini（13/15）
+[2024/02/22_23:14:35.771]   调试   script_pyversion.exe[13832]     readvariablefile:设置字典中的项目：checkfiles:False
+[2024/02/22_23:14:35.792]   极详   script_pyversion.exe[13832]     readvariablefile:更新动画......
+[2024/02/22_23:14:35.812]   极详   script_pyversion.exe[13832]     loadpercentui:更新动画，百分比：93.33333333333334，阶段：读取options_python.ini（14/15）
+[2024/02/22_23:14:35.839]   调试   script_pyversion.exe[13832]     readvariablefile:设置字典中的项目：noflashlight:False
+[2024/02/22_23:14:35.858]   极详   script_pyversion.exe[13832]     readvariablefile:更新动画......
+[2024/02/22_23:14:35.875]   极详   script_pyversion.exe[13832]     loadpercentui:更新动画，百分比：100.00000000000001，阶段：读取options_python.ini（15/15）
+[2024/02/22_23:14:35.895]   调试   script_pyversion.exe[13832]     readvariablefile:设置字典中的项目：defaultcolor:07
+[2024/02/22_23:14:35.906]   极详   script_pyversion.exe[13832]     readvariablefile:关闭文件......
+[2024/02/22_23:14:35.920]   调试   script_pyversion.exe[13832]     readvariablefile:顺利完成！
+[2024/02/22_23:14:35.933]   极详   script_pyversion.exe[13832]     loadpercentui:更新动画，百分比：100，阶段：解析数据（1/1）
+[2024/02/22_23:14:35.954]   信息   script_pyversion.exe[13832]     读取options_python.ini完毕，0.953516960144043秒内读取了14条（14.682486610290699条/秒）
+[2024/02/22_23:14:35.988]   极详   script_pyversion.exe[13832]     loadpercentui:更新动画，百分比：100，阶段：更新启动进度（1/1）
+[2024/02/22_23:14:36.012]   信息   script_pyversion.exe[13832]     更新配置，此次启动不需要读取提示文本......
+[2024/02/22_23:14:36.029]   信息   script_pyversion.exe[13832]     更新配置，此次启动不会检查文件......
+[2024/02/22_23:14:36.057]   详细   script_pyversion.exe[13832]     options_python.ini中的项目数：14（占比100）
+[2024/02/22_23:14:36.081]   信息   script_pyversion.exe[13832]     logging为True，添加logging_sign(有了也没事)
+[2024/02/22_23:14:36.100]   信息   script_pyversion.exe[13832]     first_start_sign不存在，options_python.ini中firststart也为False，所以此次不为第一次启动。
+[2024/02/22_23:14:36.112]   信息   script_pyversion.exe[13832]     preloadtips=False，将会移除pre-load_tip_text_sign
+[2024/02/22_23:14:36.133]   极详   script_pyversion.exe[13832]     loadpercentui:更新动画，百分比：100，阶段：启动ADB服务（1/1）
+[2024/02/22_23:14:36.164]   调试   adb[13832]                      runcommand:运行的是一个命令拓展。
+[2024/02/22_23:14:36.297]   调试   adb.exe[4628]                   runcommand:运行的是一个ADB命令。
+[2024/02/22_23:14:36.313]   调试   adb.exe[4628]                   runcommand:开始运行，类型为一般adb命令（已选择设备）。
+[2024/02/22_23:14:36.328]   调试   adb.exe[4628]                   runcommand:运行命令:[adb  start-server]
+[2024/02/22_23:14:36.374]   输出   adb.exe[4628]                   runcommand:输出:
+[2024/02/22_23:14:36.388]   输出   adb.exe[4628]                   	(无输出)
+[2024/02/22_23:14:36.404]   极详   script_pyversion.exe[13832]     loadpercentui:更新动画，百分比：100，阶段：启动完毕（1/1）
+[2024/02/22_23:14:36.428]   信息   script_pyversion.exe[13832]     启动完成！
+[2024/02/22_23:14:36.442]   信息   script_pyversion.exe[13832]     读取options_python.ini的速度：14.6825条/秒
+[2024/02/22_23:14:36.455]   信息   script_pyversion.exe[13832]     这速度算快的了
+[2024/02/22_23:14:36.475]   信息   script_pyversion.exe[13832]     在3秒后进入主菜单......
+[2024/02/22_23:14:39.533]   详细   script_pyversion.exe[13832]     loadmainmemu:加载菜单，数据：加载时间：2024/02/22_23:14:39.517，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：33，
+[2024/02/22_23:14:39.546]   详细   script_pyversion.exe[13832]     loadmainmemu:连接设备：[],特殊事件：[]
+[2024/02/22_23:14:39.568]   信息   script_pyversion.exe[13832]     loadmainmemu:战术性延迟0.2秒......
+[2024/02/22_23:15:19.599]   信息   script_pyversion.exe[13832]     用户输入了[4]
+[2024/02/22_23:15:19.624]   信息   script_pyversion.exe[13832]     进入了安装一键root板块（4）。
+[2024/02/22_23:15:19.648]   调试   script_pyversion.exe[13832]     waitfordevice:等待设备连接......
+[2024/02/22_23:15:19.684]   调试   script_pyversion.exe[13832]     waitfordevice:已找到设备，开始执行......
+[2024/02/22_23:15:19.709]   调试   adb[13832]                      runcommand:运行的是一个命令拓展。
+[2024/02/22_23:15:19.807]   调试   adb.exe[4628]                   runcommand:运行的是一个ADB命令。
+[2024/02/22_23:15:19.823]   调试   adb.exe[4628]                   runcommand:开始运行，类型为一般adb命令（已选择设备）。
+[2024/02/22_23:15:19.837]   调试   adb.exe[4628]                   runcommand:运行命令:[adb  devices]
+[2024/02/22_23:15:19.871]   输出   adb.exe[4628]                   runcommand:输出:
+[2024/02/22_23:15:19.883]   输出   adb.exe[4628]                   	List of devices attached
+[2024/02/22_23:15:19.898]   输出   adb.exe[4628]                   	23a1f9d4	device
+[2024/02/22_23:15:19.912]   信息   script_pyversion.exe[13832]     获取型号和版本号......
+[2024/02/22_23:15:20.335]   信息   script_pyversion.exe[13832]     当前连接的设备：Z6_DFB-2.3.0
+[2024/02/22_23:15:20.353]   信息   script_pyversion.exe[13832]     完成，显示警告信息......
+[2024/02/22_23:15:20.370]   信息   script_pyversion.exe[13832]     闪烁......
+[2024/02/22_23:15:21.716]   信息   script_pyversion.exe[13832]     当前为高版本，已经开放......
+[2024/02/22_23:15:21.757]   信息   script_pyversion.exe[13832]     询问用户是否继续......
+[2024/02/22_23:15:21.770]   极详   script_pyversion.exe[13832]     choose:请求用户输入......
+[2024/02/22_23:15:22.825]   极详   script_pyversion.exe[13832]     choose:用户输入了[yes]
+[2024/02/22_23:15:22.843]   极详   script_pyversion.exe[13832]     choose:寻找到了符合要求的项目,将会返回1
+[2024/02/22_23:15:22.858]   信息   script_pyversion.exe[13832]     那么将会开始......
+[2024/02/22_23:15:22.888]   信息   script_pyversion.exe[13832]     将设备重启到9008......
+[2024/02/22_23:15:22.924]   调试   adb[13832]                      runcommand:运行的是一个命令拓展。
+[2024/02/22_23:15:23.010]   调试   adb.exe[4628]                   runcommand:运行的是一个ADB命令。
+[2024/02/22_23:15:23.022]   调试   adb.exe[4628]                   runcommand:开始运行，类型为一般adb命令（已选择设备）。
+[2024/02/22_23:15:23.034]   调试   adb.exe[4628]                   runcommand:运行命令:[adb  reboot edl]
+[2024/02/22_23:15:30.029]   输出   adb.exe[4628]                   runcommand:输出:
+[2024/02/22_23:15:30.052]   输出   adb.exe[4628]                   	(无输出)
+[2024/02/22_23:15:30.074]   信息   script_pyversion.exe[13832]     等待3秒后检测设备......
+[2024/02/22_23:15:33.110]   调试   lsusb[13832]                    runcommand:运行的是一个命令拓展。
+[2024/02/22_23:15:33.387]   调试   lsusb.exe[未知]                   runcommand:开始运行，类型为adb命令/一般命令拓展（未选择设备）。
+[2024/02/22_23:15:33.403]   调试   lsusb.exe[未知]                   runcommand:运行命令:[lsusb]
+[2024/02/22_23:15:33.452]   输出   lsusb.exe[未知]                   	Qualcomm HS-USB QDLoader 9008 (COM7)
+[2024/02/22_23:15:33.469]   信息   script_pyversion.exe[13832]     已找到设备，读取端口号......
+[2024/02/22_23:15:33.485]   信息   script_pyversion.exe[13832]     当前寻找到的端口号：COM7。
+[2024/02/22_23:15:33.498]   信息   script_pyversion.exe[13832]     步骤1/7已完成。
+[2024/02/22_23:15:35.516]   信息   script_pyversion.exe[13832]     发送分区表文件:firmware\prog_emmc_firehose_8937_ddr_hisen.mbn......
+[2024/02/22_23:15:35.549]   调试   QSaharaServer[13832]            runcommand:运行的是一个命令拓展。
+[2024/02/22_23:15:35.864]   调试   QSaharaServer.exe[未知]           runcommand:开始运行，类型为adb命令/一般命令拓展（未选择设备）。
+[2024/02/22_23:15:35.880]   调试   QSaharaServer.exe[未知]           runcommand:运行命令:[QSaharaServer -s 13:firmware\prog_emmc_firehose_8937_ddr_hisen.mbn -p \\.\COM7]
+[2024/02/22_23:15:36.109]   输出   QSaharaServer.exe[未知]           	Binary build date: Apr 27 2018 @ 03:04:33
+[2024/02/22_23:15:36.126]   输出   QSaharaServer.exe[未知]           	QSAHARASERVER CALLED LIKE THIS: 'QSaharaServe'Current working dir: C:\Users\ljy09\Desktop\啥也不是的工具箱-1.1.3
+[2024/02/22_23:15:36.144]   输出   QSaharaServer.exe[未知]           	Sahara mappings:
+[2024/02/22_23:15:36.160]   输出   QSaharaServer.exe[未知]           	2: amss.mbn
+[2024/02/22_23:15:36.173]   输出   QSaharaServer.exe[未知]           	6: apps.mbn
+[2024/02/22_23:15:36.187]   输出   QSaharaServer.exe[未知]           	8: dsp1.mbn
+[2024/02/22_23:15:36.199]   输出   QSaharaServer.exe[未知]           	10: dbl.mbn
+[2024/02/22_23:15:36.212]   输出   QSaharaServer.exe[未知]           	11: osbl.mbn
+[2024/02/22_23:15:36.225]   输出   QSaharaServer.exe[未知]           	12: dsp2.mbn
+[2024/02/22_23:15:36.237]   输出   QSaharaServer.exe[未知]           	16: efs1.mbn
+[2024/02/22_23:15:36.262]   输出   QSaharaServer.exe[未知]           	17: efs2.mbn
+[2024/02/22_23:15:36.283]   输出   QSaharaServer.exe[未知]           	20: efs3.mbn
+[2024/02/22_23:15:36.299]   输出   QSaharaServer.exe[未知]           	21: sbl1.mbn
+[2024/02/22_23:15:36.314]   输出   QSaharaServer.exe[未知]           	22: sbl2.mbn
+[2024/02/22_23:15:36.331]   输出   QSaharaServer.exe[未知]           	23: rpm.mbn
+[2024/02/22_23:15:36.348]   输出   QSaharaServer.exe[未知]           	25: tz.mbn
+[2024/02/22_23:15:36.363]   输出   QSaharaServer.exe[未知]           	28: dsp3.mbn
+[2024/02/22_23:15:36.377]   输出   QSaharaServer.exe[未知]           	29: acdb.mbn
+[2024/02/22_23:15:36.390]   输出   QSaharaServer.exe[未知]           	30: wdt.mbn
+[2024/02/22_23:15:36.402]   输出   QSaharaServer.exe[未知]           	31: mba.mbn
+[2024/02/22_23:15:36.415]   输出   QSaharaServer.exe[未知]           	13: firmware\prog_emmc_firehose_8937_ddr_hisen.mbn
+[2024/02/22_23:15:36.429]   输出   QSaharaServer.exe[未知]           	
+[2024/02/22_23:15:36.441]   输出   QSaharaServer.exe[未知]           	23:15:35: Requested ID 13, file: "C:\Users\ljy09\Desktop\啥也不是的工具箱-1.1.3\firmware\prog_emmc_firehose_8937_ddr_hisen.mbn"
+[2024/02/22_23:15:36.455]   输出   QSaharaServer.exe[未知]           	
+[2024/02/22_23:15:36.467]   输出   QSaharaServer.exe[未知]           	23:15:36: 372664 bytes transferred in 0.188000 seconds (1.8904MBps)
+[2024/02/22_23:15:36.480]   输出   QSaharaServer.exe[未知]           	
+[2024/02/22_23:15:36.493]   输出   QSaharaServer.exe[未知]           	
+[2024/02/22_23:15:36.506]   输出   QSaharaServer.exe[未知]           	
+[2024/02/22_23:15:36.519]   输出   QSaharaServer.exe[未知]           	23:15:36: File transferred successfully
+[2024/02/22_23:15:36.533]   输出   QSaharaServer.exe[未知]           	
+[2024/02/22_23:15:36.546]   输出   QSaharaServer.exe[未知]           	
+[2024/02/22_23:15:36.558]   输出   QSaharaServer.exe[未知]           	NOTE: Target requested image 13 which is DeviceProgrammer. Forcing QUIT. This is by design, ** All is well ** SUCCESS!!
+[2024/02/22_23:15:36.571]   输出   QSaharaServer.exe[未知]           	
+[2024/02/22_23:15:36.592]   输出   QSaharaServer.exe[未知]           	
+[2024/02/22_23:15:36.610]   输出   QSaharaServer.exe[未知]           	23:15:36: Sahara protocol completed
+[2024/02/22_23:15:36.627]   信息   script_pyversion.exe[13832]     步骤2/7已完成。
+[2024/02/22_23:15:38.650]   信息   script_pyversion.exe[13832]     刷入镜像:firmware\Z6_DFB_2.3.0.xml......
+[2024/02/22_23:15:38.684]   调试   fh_loader[13832]                runcommand:运行的是一个命令拓展。
+[2024/02/22_23:15:38.786]   调试   fh_loader.exe[24380]            runcommand:开始运行，类型为adb命令/一般命令拓展（未选择设备）。
+[2024/02/22_23:15:38.802]   调试   fh_loader.exe[24380]            runcommand:运行命令:[fh_loader --port=\\.\COM7 --sendxml=Z6_DFB_2.3.0.xml --search_path=C:\Users\ljy09\Desktop\啥也不是的工具箱-1.1.3\firmware --noprompt --showpercentagecomplete --memoryname=eMMC --setactivepartition=0 --reset]
+[2024/02/22_23:15:41.532]   输出   fh_loader.exe[24380]            	
+[2024/02/22_23:15:41.549]   输出   fh_loader.exe[24380]            	Base Version: 18.02.16.18.26
+[2024/02/22_23:15:41.566]   输出   fh_loader.exe[24380]            	Binary build date: Apr 27 2018 @ 03:04:29
+[2024/02/22_23:15:41.580]   输出   fh_loader.exe[24380]            	Incremental Build version: 18.04.27.03.04.29
+[2024/02/22_23:15:41.595]   输出   fh_loader.exe[24380]            	
+[2024/02/22_23:15:41.608]   输出   fh_loader.exe[24380]            	23:15:38: INFO: FH_LOADER WAS CALLED EXACTLY LIKE THIS
+[2024/02/22_23:15:41.621]   输出   fh_loader.exe[24380]            	************************************************
+[2024/02/22_23:15:41.634]   输出   fh_loader.exe[24380]            	fh_loader --port=\\.\COM7 --sendxml=Z6_DFB_2.3.0.xml --search_path=C:\Users\ljy09\Desktop\啥也不是的工具箱-1.1.3\firmware --noprompt --showpercentagecomplete --memoryname=eMMC --setactivepartition=0 --reset 
+[2024/02/22_23:15:41.662]   输出   fh_loader.exe[24380]            	************************************************
+[2024/02/22_23:15:41.680]   输出   fh_loader.exe[24380]            	
+[2024/02/22_23:15:41.699]   输出   fh_loader.exe[24380]            	23:15:38: INFO: Current working dir (cwd): C:\Users\ljy09\Desktop\啥也不是的工具箱-1.1.3\
+[2024/02/22_23:15:41.718]   输出   fh_loader.exe[24380]            	23:15:38: INFO: Showing network mappings to allow debugging
+[2024/02/22_23:15:41.738]   输出   fh_loader.exe[24380]            	23:15:38: INFO: 
+[2024/02/22_23:15:41.757]   输出   fh_loader.exe[24380]            	
+[2024/02/22_23:15:41.774]   输出   fh_loader.exe[24380]            	
+[2024/02/22_23:15:41.788]   输出   fh_loader.exe[24380]            	
+[2024/02/22_23:15:41.801]   输出   fh_loader.exe[24380]            	23:15:38: INFO: Trying to store 'Z6_DFB_2.3.0.xml' in string table
+[2024/02/22_23:15:41.815]   输出   fh_loader.exe[24380]            	23:15:38: INFO: Looking for file 'Z6_DFB_2.3.0.xml'
+[2024/02/22_23:15:41.828]   输出   fh_loader.exe[24380]            	23:15:38: INFO: User wants to talk to port '\\.\COM7'
+[2024/02/22_23:15:41.840]   输出   fh_loader.exe[24380]            	23:15:38: INFO: Took       0.00000000 seconds to open port
+[2024/02/22_23:15:41.855]   输出   fh_loader.exe[24380]            	23:15:38: INFO: Sorting TAGS to ensure order is <configure>,<erase>, others, <patch>,<power>
+[2024/02/22_23:15:41.871]   输出   fh_loader.exe[24380]            	23:15:38: INFO: If  you don't want this, use --dontsorttags
+[2024/02/22_23:15:41.889]   输出   fh_loader.exe[24380]            	
+[2024/02/22_23:15:41.904]   输出   fh_loader.exe[24380]            	23:15:38: INFO: Looking for file 'Z6_DFB_2.3.0.img'
+[2024/02/22_23:15:41.918]   输出   fh_loader.exe[24380]            	23:15:38: INFO: Looking for file 'misc.img'
+[2024/02/22_23:15:41.932]   输出   fh_loader.exe[24380]            	23:15:38: INFO: 
+[2024/02/22_23:15:41.948]   输出   fh_loader.exe[24380]            	
+[2024/02/22_23:15:41.964]   输出   fh_loader.exe[24380]            	Total to be tansferd with <program> or <read> is 16.25 MB
+[2024/02/22_23:15:41.979]   输出   fh_loader.exe[24380]            	
+[2024/02/22_23:15:41.994]   输出   fh_loader.exe[24380]            	
+[2024/02/22_23:15:42.010]   输出   fh_loader.exe[24380]            	23:15:38: INFO: Sending <configure>
+[2024/02/22_23:15:42.025]   输出   fh_loader.exe[24380]            	
+[2024/02/22_23:15:42.040]   输出   fh_loader.exe[24380]            	23:15:38: INFO: TARGET SAID: 'logbuf@0x08071320 fh@0x0806E188'
+[2024/02/22_23:15:42.056]   输出   fh_loader.exe[24380]            	23:15:38: INFO: fh.attrs.MaxPayloadSizeToTargetInBytes = 1048576
+[2024/02/22_23:15:42.070]   输出   fh_loader.exe[24380]            	23:15:38: INFO: fh.attrs.MaxPayloadSizeToTargetInBytesSupported = 1048576
+[2024/02/22_23:15:42.083]   输出   fh_loader.exe[24380]            	23:15:38: INFO: In handleProgram('Z6_DFB_2.3.0.img')
+[2024/02/22_23:15:42.097]   输出   fh_loader.exe[24380]            	23:15:38: INFO: Looking for file 'Z6_DFB_2.3.0.img'
+[2024/02/22_23:15:42.112]   输出   fh_loader.exe[24380]            	23:15:38: INFO: =======================================================
+[2024/02/22_23:15:42.126]   输出   fh_loader.exe[24380]            	23:15:38: INFO: {<program> FILE: 'C:\Users\ljy09\Desktop\啥也不是的工具箱-1.1.3\firmware\Z6_DFB_2.3.0.img'}
+[2024/02/22_23:15:42.138]   输出   fh_loader.exe[24380]            	23:15:38: INFO: {<program> (16.25 MB) 33280 sectors needed at location 1421568 on LUN 0}
+[2024/02/22_23:15:42.152]   输出   fh_loader.exe[24380]            	23:15:38: INFO: =======================================================
+[2024/02/22_23:15:42.183]   输出   fh_loader.exe[24380]            	
+[2024/02/22_23:15:42.208]   输出   fh_loader.exe[24380]            	
+[2024/02/22_23:15:42.224]   输出   fh_loader.exe[24380]            	23:15:38: INFO: TARGET SAID: 'logbuf@0x08071320 fh@0x0806E188'
+[2024/02/22_23:15:42.244]   输出   fh_loader.exe[24380]            	
+[2024/02/22_23:15:42.260]   输出   fh_loader.exe[24380]            	23:15:38: INFO: TARGET SAID: 'start 1421568, num 33280'
+[2024/02/22_23:15:42.278]   输出   fh_loader.exe[24380]            	
+[2024/02/22_23:15:42.295]   输出   fh_loader.exe[24380]            	23:15:40: INFO: Overall to target  2.047 seconds (5.86 MBps)
+[2024/02/22_23:15:42.312]   输出   fh_loader.exe[24380]            	23:15:40: INFO: {percent files transferred  73.85%}
+[2024/02/22_23:15:42.329]   输出   fh_loader.exe[24380]            	23:15:41: INFO: Overall to target  2.390 seconds (6.80 MBps)
+[2024/02/22_23:15:42.345]   输出   fh_loader.exe[24380]            	23:15:41: INFO: {percent files transferred 100.00%}
+[2024/02/22_23:15:42.360]   输出   fh_loader.exe[24380]            	
+[2024/02/22_23:15:42.373]   输出   fh_loader.exe[24380]            	23:15:41: INFO: TARGET SAID: 'Finished sector address 1454848'
+[2024/02/22_23:15:42.389]   输出   fh_loader.exe[24380]            	23:15:41: INFO: 
+[2024/02/22_23:15:42.402]   输出   fh_loader.exe[24380]            	23:15:41: INFO: =======================================================
+[2024/02/22_23:15:42.418]   输出   fh_loader.exe[24380]            	23:15:41: INFO: ==================== {SUCCESS} ========================
+[2024/02/22_23:15:42.436]   输出   fh_loader.exe[24380]            	23:15:41: INFO: =======================================================
+[2024/02/22_23:15:42.454]   输出   fh_loader.exe[24380]            	
+[2024/02/22_23:15:42.471]   输出   fh_loader.exe[24380]            	
+[2024/02/22_23:15:42.485]   输出   fh_loader.exe[24380]            	23:15:41: INFO: {percent files transferred 100.00%}
+[2024/02/22_23:15:42.498]   输出   fh_loader.exe[24380]            	23:15:41: INFO: In handleProgram('misc.img')
+[2024/02/22_23:15:42.513]   输出   fh_loader.exe[24380]            	23:15:41: INFO: Looking for file 'misc.img'
+[2024/02/22_23:15:42.525]   输出   fh_loader.exe[24380]            	23:15:41: INFO: =======================================================
+[2024/02/22_23:15:42.539]   输出   fh_loader.exe[24380]            	23:15:41: INFO: {<program> FILE: 'C:\Users\ljy09\Desktop\啥也不是的工具箱-1.1.3\firmware\misc.img'}
+[2024/02/22_23:15:42.568]   输出   fh_loader.exe[24380]            	23:15:41: INFO: {<program> (13.00 B) 1 sectors needed at location 5308416 on LUN 0}
+[2024/02/22_23:15:42.588]   输出   fh_loader.exe[24380]            	23:15:41: INFO: =======================================================
+[2024/02/22_23:15:42.607]   输出   fh_loader.exe[24380]            	
+[2024/02/22_23:15:42.627]   输出   fh_loader.exe[24380]            	
+[2024/02/22_23:15:42.643]   输出   fh_loader.exe[24380]            	23:15:41: INFO: TARGET SAID: 'start 5308416, num 1'
+[2024/02/22_23:15:42.658]   输出   fh_loader.exe[24380]            	
+[2024/02/22_23:15:42.673]   输出   fh_loader.exe[24380]            	23:15:41: INFO: FILE ACCESS SLOW!!   512.00 B in  0.015 seconds (  33.33 KBps) --- Overall to target  0.010 seconds (50.00 KBps)
+[2024/02/22_23:15:42.688]   输出   fh_loader.exe[24380]            	23:15:41: INFO: {percent files transferred 100.00%}
+[2024/02/22_23:15:42.702]   输出   fh_loader.exe[24380]            	
+[2024/02/22_23:15:42.732]   输出   fh_loader.exe[24380]            	23:15:41: INFO: TARGET SAID: 'Finished sector address 5308417'
+[2024/02/22_23:15:42.749]   输出   fh_loader.exe[24380]            	23:15:41: INFO: 
+[2024/02/22_23:15:42.774]   输出   fh_loader.exe[24380]            	23:15:41: INFO: =======================================================
+[2024/02/22_23:15:42.792]   输出   fh_loader.exe[24380]            	23:15:41: INFO: ==================== {SUCCESS} ========================
+[2024/02/22_23:15:42.808]   输出   fh_loader.exe[24380]            	23:15:41: INFO: =======================================================
+[2024/02/22_23:15:42.824]   输出   fh_loader.exe[24380]            	
+[2024/02/22_23:15:42.838]   输出   fh_loader.exe[24380]            	
+[2024/02/22_23:15:42.852]   输出   fh_loader.exe[24380]            	23:15:41: INFO: {percent files transferred 100.00%}
+[2024/02/22_23:15:42.868]   输出   fh_loader.exe[24380]            	23:15:41: INFO: Sending <setbootablestoragedrive>
+[2024/02/22_23:15:42.883]   输出   fh_loader.exe[24380]            	
+[2024/02/22_23:15:42.896]   输出   fh_loader.exe[24380]            	23:15:41: INFO: TARGET SAID: 'Set bootable drive to 0.'
+[2024/02/22_23:15:42.910]   输出   fh_loader.exe[24380]            	23:15:41: INFO: Sending <power>
+[2024/02/22_23:15:42.924]   输出   fh_loader.exe[24380]            	23:15:41: INFO: ==============================================================
+[2024/02/22_23:15:42.935]   输出   fh_loader.exe[24380]            	23:15:41: INFO: Files used and their paths
+[2024/02/22_23:15:42.949]   输出   fh_loader.exe[24380]            	23:15:41: INFO:   1 'C:\Users\ljy09\Desktop\啥也不是的工具箱-1.1.3\port_trace.txt'
+[2024/02/22_23:15:42.961]   输出   fh_loader.exe[24380]            	23:15:41: INFO:   2 'C:\Users\ljy09\Desktop\啥也不是的工具箱-1.1.3\firmware\Z6_DFB_2.3.0.xml'
+[2024/02/22_23:15:42.975]   输出   fh_loader.exe[24380]            	23:15:41: INFO:   3 'C:\Users\ljy09\Desktop\啥也不是的工具箱-1.1.3\firmware\Z6_DFB_2.3.0.img'
+[2024/02/22_23:15:42.988]   输出   fh_loader.exe[24380]            	23:15:41: INFO:   4 'C:\Users\ljy09\Desktop\啥也不是的工具箱-1.1.3\firmware\misc.img'
+[2024/02/22_23:15:43.001]   输出   fh_loader.exe[24380]            	
+[2024/02/22_23:15:43.013]   输出   fh_loader.exe[24380]            	23:15:41: INFO:      _             (done)
+[2024/02/22_23:15:43.027]   输出   fh_loader.exe[24380]            	23:15:41: INFO:     | |                 
+[2024/02/22_23:15:43.041]   输出   fh_loader.exe[24380]            	23:15:41: INFO:   __| | ___  _ __   ___ 
+[2024/02/22_23:15:43.054]   输出   fh_loader.exe[24380]            	23:15:41: INFO:  / _` |/ _ \| '_ \ / _ \
+[2024/02/22_23:15:43.074]   输出   fh_loader.exe[24380]            	23:15:41: INFO: | (_| | (_) | | | |  __/
+[2024/02/22_23:15:43.096]   输出   fh_loader.exe[24380]            	23:15:41: INFO:  \__,_|\___/|_| |_|\___|
+[2024/02/22_23:15:43.116]   输出   fh_loader.exe[24380]            	23:15:41: INFO: {All Finished Successfully}
+[2024/02/22_23:15:43.131]   输出   fh_loader.exe[24380]            	
+[2024/02/22_23:15:43.145]   输出   fh_loader.exe[24380]            	23:15:41: INFO: Overall to target  2.671 seconds (6.08 MBps)
+[2024/02/22_23:15:43.160]   输出   fh_loader.exe[24380]            	23:15:41: INFO: {percent files transferred 100.00%}
+[2024/02/22_23:15:43.172]   输出   fh_loader.exe[24380]            	
+[2024/02/22_23:15:43.187]   输出   fh_loader.exe[24380]            	Writing log to 'C:\Users\ljy09\Desktop\啥也不是的工具箱-1.1.3\port_trace.txt', might take a minute
+[2024/02/22_23:15:43.201]   输出   fh_loader.exe[24380]            	
+[2024/02/22_23:15:43.214]   输出   fh_loader.exe[24380]            	
+[2024/02/22_23:15:43.229]   输出   fh_loader.exe[24380]            	Log is 'C:\Users\ljy09\Desktop\啥也不是的工具箱-1.1.3\port_trace.txt'
+[2024/02/22_23:15:43.242]   信息   script_pyversion.exe[13832]     步骤3/7已完成。
+[2024/02/22_23:15:45.261]   信息   script_pyversion.exe[13832]     等待设备启动......
+[2024/02/22_23:15:45.279]   调试   script_pyversion.exe[13832]     waitfordevice:等待设备连接......
+[2024/02/22_23:16:07.571]   调试   script_pyversion.exe[13832]     waitfordevice:已找到设备，开始执行......
+[2024/02/22_23:16:07.584]   信息   script_pyversion.exe[13832]     获取magisk版本......
+[2024/02/22_23:16:07.608]   调试   adb[13832]                      runcommand:运行的是一个命令拓展。
+[2024/02/22_23:16:07.722]   调试   adb.exe[4628]                   runcommand:运行的是shell命令。
+[2024/02/22_23:16:07.739]   调试   adb.exe[4628]                   runcommand:运行的是一个ADB命令。
+[2024/02/22_23:16:07.752]   调试   adb.exe[4628]                   runcommand:开始运行，类型为adb shell命令（已选择设备）。
+[2024/02/22_23:16:07.765]   调试   adb.exe[4628]                   runcommand:运行的shell命令:[ magisk -v]，写入[cache\running_shell_command.txt]
+[2024/02/22_23:16:07.784]   调试   adb.exe[4628]                   runcommand:运行命令:[adb  shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/22_23:16:07.865]   输出   adb.exe[4628]                   runcommand:输出:
+[2024/02/22_23:16:07.884]   输出   adb.exe[4628]                   	23.0:MAGISK
+[2024/02/22_23:16:07.896]   信息   script_pyversion.exe[13832]     Magisk 23.0 安装成功！
+[2024/02/22_23:16:07.910]   信息   script_pyversion.exe[13832]     等待设备启动（45秒）......
+[2024/02/22_23:16:20.486]   信息   script_pyversion.exe[13832]     用一般pm法安装magisk......
+[2024/02/22_23:16:20.505]   信息   script_pyversion.exe[13832]     进行1/3次尝试......
+[2024/02/22_23:16:20.537]   调试   adb[13832]                      runcommand:运行的是一个命令拓展。
+[2024/02/22_23:16:20.663]   调试   adb.exe[4628]                   runcommand:运行的是shell命令。
+[2024/02/22_23:16:20.677]   调试   adb.exe[4628]                   runcommand:运行的是一个ADB命令。
+[2024/02/22_23:16:20.694]   调试   adb.exe[4628]                   runcommand:开始运行，类型为adb shell命令（已选择设备）。
+[2024/02/22_23:16:20.709]   调试   adb.exe[4628]                   runcommand:运行的shell命令:[ pm install magisk.apk]，写入[cache\running_shell_command.txt]
+[2024/02/22_23:16:20.722]   调试   adb.exe[4628]                   runcommand:运行命令:[adb  shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/22_23:16:22.831]   输出   adb.exe[4628]                   runcommand:输出:
+[2024/02/22_23:16:22.855]   输出   adb.exe[4628]                   	[INSTALL_FAILED]: pm install not allowed by XTC!
+[2024/02/22_23:16:22.872]   警告   script_pyversion.exe[13832]     安装失败......再次尝试
+[2024/02/22_23:16:22.890]   信息   script_pyversion.exe[13832]     进行2/3次尝试......
+[2024/02/22_23:16:22.921]   调试   adb[13832]                      runcommand:运行的是一个命令拓展。
+[2024/02/22_23:16:23.017]   调试   adb.exe[4628]                   runcommand:运行的是shell命令。
+[2024/02/22_23:16:23.028]   调试   adb.exe[4628]                   runcommand:运行的是一个ADB命令。
+[2024/02/22_23:16:23.042]   调试   adb.exe[4628]                   runcommand:开始运行，类型为adb shell命令（已选择设备）。
+[2024/02/22_23:16:23.056]   调试   adb.exe[4628]                   runcommand:运行的shell命令:[ pm install magisk.apk]，写入[cache\running_shell_command.txt]
+[2024/02/22_23:16:23.068]   调试   adb.exe[4628]                   runcommand:运行命令:[adb  shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/22_23:16:24.215]   输出   adb.exe[4628]                   runcommand:输出:
+[2024/02/22_23:16:24.238]   输出   adb.exe[4628]                   	[INSTALL_FAILED]: pm install not allowed by XTC!
+[2024/02/22_23:16:24.255]   警告   script_pyversion.exe[13832]     安装失败......再次尝试
+[2024/02/22_23:16:24.272]   信息   script_pyversion.exe[13832]     进行3/3次尝试......
+[2024/02/22_23:16:24.300]   调试   adb[13832]                      runcommand:运行的是一个命令拓展。
+[2024/02/22_23:16:24.397]   调试   adb.exe[4628]                   runcommand:运行的是shell命令。
+[2024/02/22_23:16:24.424]   调试   adb.exe[4628]                   runcommand:运行的是一个ADB命令。
+[2024/02/22_23:16:24.436]   调试   adb.exe[4628]                   runcommand:开始运行，类型为adb shell命令（已选择设备）。
+[2024/02/22_23:16:24.463]   调试   adb.exe[4628]                   runcommand:运行的shell命令:[ pm install magisk.apk]，写入[cache\running_shell_command.txt]
+[2024/02/22_23:16:24.483]   调试   adb.exe[4628]                   runcommand:运行命令:[adb  shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/22_23:16:25.637]   输出   adb.exe[4628]                   runcommand:输出:
+[2024/02/22_23:16:25.659]   输出   adb.exe[4628]                   	[INSTALL_FAILED]: pm install not allowed by XTC!
+[2024/02/22_23:16:25.671]   警告   script_pyversion.exe[13832]     安装失败......再次尝试
+[2024/02/22_23:16:25.687]   信息   script_pyversion.exe[13832]     pm install失败，将会尝试以三步法安装Magisk......
+[2024/02/22_23:16:25.702]   信息   script_pyversion.exe[13832]     进行1/3次尝试......
+[2024/02/22_23:16:25.714]   信息   script_pyversion.exe[13832]     复制Magisk到cache\current_installation.apk......
+[2024/02/22_23:16:25.769]   调试   script_pyversion.exe[13832]     runcommand:运行的是一个一般Windows命令。
+[2024/02/22_23:16:25.783]   输出   script_pyversion.exe[13832]     runcommand:运行命令[copy magisk.apk cache\current_installation.apk]......
+[2024/02/22_23:16:25.798]   输出   script_pyversion.exe[13832]     runcommand:输出
+[2024/02/22_23:16:25.811]   输出   copy[未知]                        	已复制         1 个文件。
+[2024/02/22_23:16:25.839]   信息   script_pyversion.exe[13832]     步骤4（1/5）已完成。
+[2024/02/22_23:16:25.870]   信息   script_pyversion.exe[13832]     将文件传输进手表......
+[2024/02/22_23:16:25.891]   调试   script_pyversion.exe[13832]     waitfordevice:等待设备连接......
+[2024/02/22_23:16:25.933]   调试   script_pyversion.exe[13832]     waitfordevice:已找到设备，开始执行......
+[2024/02/22_23:16:25.964]   调试   adb[13832]                      runcommand:运行的是一个命令拓展。
+[2024/02/22_23:16:26.074]   调试   adb.exe[4628]                   runcommand:运行的是一个ADB命令。
+[2024/02/22_23:16:26.090]   调试   adb.exe[4628]                   runcommand:开始运行，类型为一般adb命令（已选择设备）。
+[2024/02/22_23:16:26.107]   调试   adb.exe[4628]                   runcommand:运行命令:[adb  push cache\current_installation.apk /sdcard/current_installation.apk]
+[2024/02/22_23:16:26.384]   输出   adb.exe[4628]                   runcommand:输出:
+[2024/02/22_23:16:26.409]   输出   adb.exe[4628]                   	cache\current_installation.apk: 1 file pushed, 0 skipped. 101.4 MB/s (6874374 bytes in 0.065s)
+[2024/02/22_23:16:26.428]   信息   script_pyversion.exe[13832]     传输完成！
+[2024/02/22_23:16:26.444]   信息   script_pyversion.exe[13832]     步骤4（2/5）已完成。
+[2024/02/22_23:16:26.460]   信息   script_pyversion.exe[13832]     创建安装进程......
+[2024/02/22_23:16:26.488]   调试   adb[13832]                      runcommand:运行的是一个命令拓展。
+[2024/02/22_23:16:26.586]   调试   adb.exe[4628]                   runcommand:运行的是shell命令。
+[2024/02/22_23:16:26.603]   调试   adb.exe[4628]                   runcommand:运行的是一个ADB命令。
+[2024/02/22_23:16:26.618]   调试   adb.exe[4628]                   runcommand:开始运行，类型为adb shell命令（已选择设备）。
+[2024/02/22_23:16:26.630]   调试   adb.exe[4628]                   runcommand:运行的shell命令:[ pm install-create]，写入[cache\running_shell_command.txt]
+[2024/02/22_23:16:26.646]   调试   adb.exe[4628]                   runcommand:运行命令:[adb  shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/22_23:16:27.911]   输出   adb.exe[4628]                   runcommand:输出:
+[2024/02/22_23:16:27.934]   输出   adb.exe[4628]                   	Success: created install session [2022796195]
+[2024/02/22_23:16:27.951]   信息   script_pyversion.exe[13832]     进程创建成功，获取进程编号......
+[2024/02/22_23:16:27.980]   信息   script_pyversion.exe[13832]     进程创建完成！
+[2024/02/22_23:16:28.019]   信息   script_pyversion.exe[13832]     步骤4（3/5）已完成。
+[2024/02/22_23:16:28.036]   信息   script_pyversion.exe[13832]     写入安装包......
+[2024/02/22_23:16:28.066]   调试   adb[13832]                      runcommand:运行的是一个命令拓展。
+[2024/02/22_23:16:28.183]   调试   adb.exe[4628]                   runcommand:运行的是shell命令。
+[2024/02/22_23:16:28.196]   调试   adb.exe[4628]                   runcommand:运行的是一个ADB命令。
+[2024/02/22_23:16:28.208]   调试   adb.exe[4628]                   runcommand:开始运行，类型为adb shell命令（已选择设备）。
+[2024/02/22_23:16:28.221]   调试   adb.exe[4628]                   runcommand:运行的shell命令:[ pm install-write 2022796195 com.justnothing /sdcard/current_installation.apk]，写入[cache\running_shell_command.txt]
+[2024/02/22_23:16:28.232]   调试   adb.exe[4628]                   runcommand:运行命令:[adb  shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/22_23:16:29.668]   输出   adb.exe[4628]                   runcommand:输出:
+[2024/02/22_23:16:29.693]   输出   adb.exe[4628]                   	Success: streamed 6874374 bytes
+[2024/02/22_23:16:29.708]   信息   script_pyversion.exe[13832]     完成，本次写入了6874374字节。
+[2024/02/22_23:16:29.726]   信息   script_pyversion.exe[13832]     步骤4（4/5）已完成。
+[2024/02/22_23:16:29.742]   信息   script_pyversion.exe[13832]     最后一步：确认安装
+[2024/02/22_23:16:29.797]   调试   adb[13832]                      runcommand:运行的是一个命令拓展。
+[2024/02/22_23:16:29.931]   调试   adb.exe[4628]                   runcommand:运行的是shell命令。
+[2024/02/22_23:16:29.947]   调试   adb.exe[4628]                   runcommand:运行的是一个ADB命令。
+[2024/02/22_23:16:29.963]   调试   adb.exe[4628]                   runcommand:开始运行，类型为adb shell命令（已选择设备）。
+[2024/02/22_23:16:29.980]   调试   adb.exe[4628]                   runcommand:运行的shell命令:[ pm install-commit 2022796195]，写入[cache\running_shell_command.txt]
+[2024/02/22_23:16:30.014]   调试   adb.exe[4628]                   runcommand:运行命令:[adb  shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/22_23:16:32.044]   输出   adb.exe[4628]                   runcommand:输出:
+[2024/02/22_23:16:32.069]   输出   adb.exe[4628]                   	Failure [INSTALL_FAILED_ALREADY_EXISTS: Attempt to re-install com.topjohnwu.magisk without first uninstalling.]
+[2024/02/22_23:16:32.100]   调试   adb[13832]                      runcommand:运行的是一个命令拓展。
+[2024/02/22_23:16:32.195]   调试   adb.exe[4628]                   runcommand:运行的是shell命令。
+[2024/02/22_23:16:32.211]   调试   adb.exe[4628]                   runcommand:运行的是一个ADB命令。
+[2024/02/22_23:16:32.226]   调试   adb.exe[4628]                   runcommand:开始运行，类型为adb shell命令（已选择设备）。
+[2024/02/22_23:16:32.240]   调试   adb.exe[4628]                   runcommand:运行的shell命令:[ rm /sdcard/current_installation.apk]，写入[cache\running_shell_command.txt]
+[2024/02/22_23:16:32.253]   调试   adb.exe[4628]                   runcommand:运行命令:[adb  shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/22_23:16:32.359]   输出   adb.exe[4628]                   runcommand:输出:
+[2024/02/22_23:16:32.383]   输出   adb.exe[4628]                   	(无输出)
+[2024/02/22_23:16:32.398]   警告   adb.exe[4628]                   runcommand:运行shell命令时没有检测到输出
+[2024/02/22_23:16:32.414]   警告   script_pyversion.exe[13832]     安装失败！
+[2024/02/22_23:16:32.428]   信息   script_pyversion.exe[13832]     magisk已经安装，跳过
+[2024/02/22_23:16:32.441]   信息   script_pyversion.exe[13832]     步骤4/7已完成。
+[2024/02/22_23:16:32.454]   信息   script_pyversion.exe[13832]     设置屏幕密度为160......
+[2024/02/22_23:16:32.480]   调试   adb[13832]                      runcommand:运行的是一个命令拓展。
+[2024/02/22_23:16:32.577]   调试   adb.exe[4628]                   runcommand:运行的是shell命令。
+[2024/02/22_23:16:32.594]   调试   adb.exe[4628]                   runcommand:运行的是一个ADB命令。
+[2024/02/22_23:16:32.609]   调试   adb.exe[4628]                   runcommand:开始运行，类型为adb shell命令（已选择设备）。
+[2024/02/22_23:16:32.623]   调试   adb.exe[4628]                   runcommand:运行的shell命令:[ wm density 160]，写入[cache\running_shell_command.txt]
+[2024/02/22_23:16:32.636]   调试   adb.exe[4628]                   runcommand:运行命令:[adb  shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/22_23:16:33.812]   输出   adb.exe[4628]                   runcommand:输出:
+[2024/02/22_23:16:33.837]   输出   adb.exe[4628]                   	(无输出)
+[2024/02/22_23:16:33.853]   警告   adb.exe[4628]                   runcommand:运行shell命令时没有检测到输出
+[2024/02/22_23:16:33.870]   信息   script_pyversion.exe[13832]     将改版本号模块传输进手表......
+[2024/02/22_23:16:33.897]   调试   adb[13832]                      runcommand:运行的是一个命令拓展。
+[2024/02/22_23:16:33.991]   调试   adb.exe[4628]                   runcommand:运行的是一个ADB命令。
+[2024/02/22_23:16:34.006]   调试   adb.exe[4628]                   runcommand:开始运行，类型为一般adb命令（已选择设备）。
+[2024/02/22_23:16:34.021]   调试   adb.exe[4628]                   runcommand:运行命令:[adb  push module.zip /sdcard/]
+[2024/02/22_23:16:34.088]   输出   adb.exe[4628]                   runcommand:输出:
+[2024/02/22_23:16:34.105]   输出   adb.exe[4628]                   	module.zip: 1 file pushed, 0 skipped. 20.5 MB/s (6133 bytes in 0.000s)
+[2024/02/22_23:16:34.135]   调试   adb[13832]                      runcommand:运行的是一个命令拓展。
+[2024/02/22_23:16:34.234]   调试   adb.exe[4628]                   runcommand:运行的是一个ADB命令。
+[2024/02/22_23:16:34.251]   调试   adb.exe[4628]                   runcommand:开始运行，类型为一般adb命令（已选择设备）。
+[2024/02/22_23:16:34.267]   调试   adb.exe[4628]                   runcommand:运行命令:[adb  push magisk\ /sdcard/]
+[2024/02/22_23:16:34.555]   输出   adb.exe[4628]                   runcommand:输出:
+[2024/02/22_23:16:34.570]   输出   adb.exe[4628]                   	magisk\: 11 files pushed, 0 skipped. 13.1 MB/s (2862715 bytes in 0.208s)
+[2024/02/22_23:16:34.587]   信息   script_pyversion.exe[13832]     步骤5/7已完成。
+[2024/02/22_23:16:34.604]   信息   script_pyversion.exe[13832]     请求用户操作......
+[2024/02/22_23:16:36.609]   信息   script_pyversion.exe[13832]     重置分辨率......
+[2024/02/22_23:16:36.645]   调试   adb[13832]                      runcommand:运行的是一个命令拓展。
+[2024/02/22_23:16:36.745]   调试   adb.exe[4628]                   runcommand:运行的是shell命令。
+[2024/02/22_23:16:36.760]   调试   adb.exe[4628]                   runcommand:运行的是一个ADB命令。
+[2024/02/22_23:16:36.775]   调试   adb.exe[4628]                   runcommand:开始运行，类型为adb shell命令（已选择设备）。
+[2024/02/22_23:16:36.797]   调试   adb.exe[4628]                   runcommand:运行的shell命令:[ wm density reset]，写入[cache\running_shell_command.txt]
+[2024/02/22_23:16:36.814]   调试   adb.exe[4628]                   runcommand:运行命令:[adb  shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/22_23:16:38.107]   输出   adb.exe[4628]                   runcommand:输出:
+[2024/02/22_23:16:38.130]   输出   adb.exe[4628]                   	(无输出)
+[2024/02/22_23:16:38.146]   警告   adb.exe[4628]                   runcommand:运行shell命令时没有检测到输出
+[2024/02/22_23:16:38.160]   信息   script_pyversion.exe[13832]     修补Magisk目录......
+[2024/02/22_23:16:38.186]   调试   adb[13832]                      runcommand:运行的是一个命令拓展。
+[2024/02/22_23:16:38.282]   调试   adb.exe[4628]                   runcommand:运行的是shell命令。
+[2024/02/22_23:16:38.299]   调试   adb.exe[4628]                   runcommand:运行的是一个ADB命令。
+[2024/02/22_23:16:38.314]   调试   adb.exe[4628]                   runcommand:开始运行，类型为adb shell命令（已选择设备）。
+[2024/02/22_23:16:38.327]   调试   adb.exe[4628]                   runcommand:运行的shell命令:[ su -c cp -R /sdcard/magisk /data/adb/]，写入[cache\running_shell_command.txt]
+[2024/02/22_23:16:38.339]   调试   adb.exe[4628]                   runcommand:运行命令:[adb  shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/22_23:16:43.486]   输出   adb.exe[4628]                   runcommand:输出:
+[2024/02/22_23:16:43.511]   输出   adb.exe[4628]                   	(无输出)
+[2024/02/22_23:16:43.526]   警告   adb.exe[4628]                   runcommand:运行shell命令时没有检测到输出
+[2024/02/22_23:16:43.541]   调试   script_pyversion.exe[13832]     复制/sdcard/magisk到/data/adb/......
+[2024/02/22_23:16:43.557]   调试   script_pyversion.exe[13832]     设置/data/adb/magisk/和其所有文件权限为744（rwxr--r--）......
+[2024/02/22_23:16:43.590]   调试   adb[13832]                      runcommand:运行的是一个命令拓展。
+[2024/02/22_23:16:43.705]   调试   adb.exe[4628]                   runcommand:运行的是shell命令。
+[2024/02/22_23:16:43.720]   调试   adb.exe[4628]                   runcommand:运行的是一个ADB命令。
+[2024/02/22_23:16:43.736]   调试   adb.exe[4628]                   runcommand:开始运行，类型为adb shell命令（已选择设备）。
+[2024/02/22_23:16:43.754]   调试   adb.exe[4628]                   runcommand:运行的shell命令:[ su -c chmod 744 -R /data/adb/magisk/]，写入[cache\running_shell_command.txt]
+[2024/02/22_23:16:43.771]   调试   adb.exe[4628]                   runcommand:运行命令:[adb  shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/22_23:16:43.883]   输出   adb.exe[4628]                   runcommand:输出:
+[2024/02/22_23:16:43.905]   输出   adb.exe[4628]                   	(无输出)
+[2024/02/22_23:16:43.918]   警告   adb.exe[4628]                   runcommand:运行shell命令时没有检测到输出
+[2024/02/22_23:16:43.941]   调试   adb[13832]                      runcommand:运行的是一个命令拓展。
+[2024/02/22_23:16:44.036]   调试   adb.exe[4628]                   runcommand:运行的是shell命令。
+[2024/02/22_23:16:44.053]   调试   adb.exe[4628]                   runcommand:运行的是一个ADB命令。
+[2024/02/22_23:16:44.067]   调试   adb.exe[4628]                   runcommand:开始运行，类型为adb shell命令（已选择设备）。
+[2024/02/22_23:16:44.080]   调试   adb.exe[4628]                   runcommand:运行的shell命令:[ su -c chmod 744 -R /data/adb/magisk/*]，写入[cache\running_shell_command.txt]
+[2024/02/22_23:16:44.093]   调试   adb.exe[4628]                   runcommand:运行命令:[adb  shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/22_23:16:44.246]   输出   adb.exe[4628]                   runcommand:输出:
+[2024/02/22_23:16:44.271]   输出   adb.exe[4628]                   	(无输出)
+[2024/02/22_23:16:44.287]   警告   adb.exe[4628]                   runcommand:运行shell命令时没有检测到输出
+[2024/02/22_23:16:44.303]   调试   script_pyversion.exe[13832]     移除原来的/data/adb/......
+[2024/02/22_23:16:44.328]   调试   adb[13832]                      runcommand:运行的是一个命令拓展。
+[2024/02/22_23:16:44.424]   调试   adb.exe[4628]                   runcommand:运行的是shell命令。
+[2024/02/22_23:16:44.438]   调试   adb.exe[4628]                   runcommand:运行的是一个ADB命令。
+[2024/02/22_23:16:44.451]   调试   adb.exe[4628]                   runcommand:开始运行，类型为adb shell命令（已选择设备）。
+[2024/02/22_23:16:44.464]   调试   adb.exe[4628]                   runcommand:运行的shell命令:[ su -c rm /sdcard/magisk/*]，写入[cache\running_shell_command.txt]
+[2024/02/22_23:16:44.480]   调试   adb.exe[4628]                   runcommand:运行命令:[adb  shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/22_23:16:44.657]   输出   adb.exe[4628]                   runcommand:输出:
+[2024/02/22_23:16:44.681]   输出   adb.exe[4628]                   	rm: /sdcard/magisk/chromeos: Is a directory
+[2024/02/22_23:16:44.700]   输出   adb.exe[4628]                   	rm: /sdcard/magisk/modules: Is a directory
+[2024/02/22_23:16:44.721]   信息   script_pyversion.exe[13832]     重启设备......
+[2024/02/22_23:16:44.753]   调试   adb[13832]                      runcommand:运行的是一个命令拓展。
+[2024/02/22_23:16:44.874]   调试   adb.exe[4628]                   runcommand:运行的是一个ADB命令。
+[2024/02/22_23:16:44.891]   调试   adb.exe[4628]                   runcommand:开始运行，类型为一般adb命令（已选择设备）。
+[2024/02/22_23:16:44.906]   调试   adb.exe[4628]                   runcommand:运行命令:[adb  reboot]
+[2024/02/22_23:16:50.392]   输出   adb.exe[4628]                   runcommand:输出:
+[2024/02/22_23:16:50.409]   输出   adb.exe[4628]                   	(无输出)
+[2024/02/22_23:16:50.425]   信息   script_pyversion.exe[13832]     步骤6/7已完成。
+[2024/02/22_23:16:52.445]   信息   script_pyversion.exe[13832]     等待设备重启完毕（60秒）......
+[2024/02/22_23:17:17.220]   信息   script_pyversion.exe[13832]     安装改版本号模块......
+[2024/02/22_23:17:17.239]   信息   script_pyversion.exe[13832]     进行1/3次尝试......
+[2024/02/22_23:17:17.277]   调试   adb[13832]                      runcommand:运行的是一个命令拓展。
+[2024/02/22_23:17:17.405]   调试   adb.exe[4628]                   runcommand:运行的是shell命令。
+[2024/02/22_23:17:17.422]   调试   adb.exe[4628]                   runcommand:运行的是一个ADB命令。
+[2024/02/22_23:17:17.438]   调试   adb.exe[4628]                   runcommand:开始运行，类型为adb shell命令（已选择设备）。
+[2024/02/22_23:17:17.454]   调试   adb.exe[4628]                   runcommand:运行的shell命令:[ su -c magisk --install-module /sdcard/module.zip]，写入[cache\running_shell_command.txt]
+[2024/02/22_23:17:17.469]   调试   adb.exe[4628]                   runcommand:运行命令:[adb  shell < cache\running_shell_command.txt > cache\command_output.txt 2>&1]
+[2024/02/22_23:17:18.443]   输出   adb.exe[4628]                   runcommand:输出:
+[2024/02/22_23:17:18.470]   输出   adb.exe[4628]                   	*******************************
+[2024/02/22_23:17:18.485]   输出   adb.exe[4628]                   	   Magisk Module:         
+[2024/02/22_23:17:18.502]   输出   adb.exe[4628]                   	   By 真的啥也不是啊
+[2024/02/22_23:17:18.519]   输出   adb.exe[4628]                   	*******************************
+[2024/02/22_23:17:18.535]   输出   adb.exe[4628]                   	- 正在释放文件
+[2024/02/22_23:17:18.550]   输出   adb.exe[4628]                   	- Setting permissions
+[2024/02/22_23:17:18.564]   输出   adb.exe[4628]                   	- Done
+[2024/02/22_23:17:18.577]   信息   script_pyversion.exe[13832]     安装成功！
+[2024/02/22_23:17:18.591]   信息   script_pyversion.exe[13832]     重启设备......
+[2024/02/22_23:17:18.615]   调试   adb[13832]                      runcommand:运行的是一个命令拓展。
+[2024/02/22_23:17:18.709]   调试   adb.exe[4628]                   runcommand:运行的是一个ADB命令。
+[2024/02/22_23:17:18.726]   调试   adb.exe[4628]                   runcommand:开始运行，类型为一般adb命令（已选择设备）。
+[2024/02/22_23:17:18.742]   调试   adb.exe[4628]                   runcommand:运行命令:[adb  reboot]
+[2024/02/22_23:17:24.549]   输出   adb.exe[4628]                   runcommand:输出:
+[2024/02/22_23:17:24.591]   输出   adb.exe[4628]                   	(无输出)
+[2024/02/22_23:17:24.611]   信息   script_pyversion.exe[13832]     步骤7/7已完成。
+[2024/02/22_23:17:24.628]   信息   script_pyversion.exe[13832]     全部执行完成，将会在按任意键后返回菜单......
+[2024/02/22_23:17:26.259]   信息   script_pyversion.exe[13832]     将输入错误的次数重置为0
+[2024/02/22_23:17:26.316]   详细   script_pyversion.exe[13832]     loadmainmemu:加载菜单，数据：加载时间：2024/02/22_23:17:26.297，最近更新：2024/02/05_16:46:02，版本号1.1.4，启动次数：33，
+[2024/02/22_23:17:26.336]   详细   script_pyversion.exe[13832]     loadmainmemu:连接设备：[],特殊事件：[]
+[2024/02/22_23:17:26.374]   信息   script_pyversion.exe[13832]     loadmainmemu:战术性延迟0.2秒......
